@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:58:17.743Z",
+  "generatedAt": "2026-11-29T14:00:35.727Z",
   "fx": {
     "asOf": "2026-11-27",
     "rates": {
@@ -115,6 +115,85 @@
           "currentPriceEurCents": 811,
           "referencePriceCents": 299900,
           "referencePriceEurCents": 811
+        }
+      ]
+    },
+    {
+      "productId": 40360,
+      "brand": "Balea",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 193.33,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Kinder Duschgel & Shampoo 2in1 Power Level, 300 ml",
+          "url": "https://www.dm.de/p/d/3146477/balea-kinder-duschgel-und-shampoo-2in1-power-level",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:16.904Z",
+          "lastSeenAt": "2026-11-28T16:50:36.300Z",
+          "currentPriceCents": 75,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 75,
+          "referencePriceEurCents": 75
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Gel za prhanje in šampon za lase Power Level, 300 ml",
+          "url": "https://www.dm.si/p/d/3146477/balea-gel-za-prhanje-in-sampon-za-lase-power-level",
+          "isPromo": false,
+          "observedAt": "2026-10-29T15:12:12.737Z",
+          "lastSeenAt": "2026-11-28T16:50:21.776Z",
+          "currentPriceCents": 110,
+          "currentPriceEurCents": 110,
+          "referencePriceCents": 110,
+          "referencePriceEurCents": 110
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Duschgel & Shampoo Kids 2in1 Power Level, 300 ml",
+          "url": "https://www.dm.at/p/d/3146477/balea-duschgel-und-shampoo-kids-2in1-power-level",
+          "isPromo": false,
+          "observedAt": "2026-10-29T15:12:24.663Z",
+          "lastSeenAt": "2026-11-28T16:50:28.955Z",
+          "currentPriceCents": 95,
+          "currentPriceEurCents": 95,
+          "referencePriceCents": 95,
+          "referencePriceEurCents": 95
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Dječji gel za tuširanje i šampon 2u1, 300 ml",
+          "url": "https://www.dm.hr/p/d/3146477/balea-djecji-gel-za-tusiranje-i-sampon-2u1",
+          "isPromo": false,
+          "observedAt": "2026-11-28T16:50:25.107Z",
+          "lastSeenAt": "2026-11-28T16:50:25.107Z",
+          "currentPriceCents": 220,
+          "currentPriceEurCents": 220,
+          "referencePriceCents": 220,
+          "referencePriceEurCents": 220
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Tusfürdő és sampon 2in1 Power Level, 300 ml",
+          "url": "https://www.dm.hu/p/d/3146477/balea-tusfurdo-es-sampon-2in1-power-level",
+          "isPromo": false,
+          "observedAt": "2026-11-28T16:50:38.943Z",
+          "lastSeenAt": "2026-11-28T16:50:38.943Z",
+          "currentPriceCents": 27900,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 27900,
+          "referencePriceEurCents": 75
         }
       ]
     },
@@ -1641,43 +1720,6 @@
           "currentPriceEurCents": 135,
           "referencePriceCents": 49900,
           "referencePriceEurCents": 135
-        }
-      ]
-    },
-    {
-      "productId": 7199,
-      "brand": "Weißer Riese",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 103.18,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Tekući deterdžent za pranje rublja Universal, 50..., 2,25 l",
-          "url": "https://www.dm.hr/p/d/1895217/wei-er-riese-tekuci-deterdzent-za-pranje-rublja-universal-50-pranja",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:41.759Z",
-          "lastSeenAt": "2026-11-01T15:04:35.210Z",
-          "currentPriceCents": 1595,
-          "currentPriceEurCents": 1595,
-          "referencePriceCents": 1595,
-          "referencePriceEurCents": 1595
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Universalwaschmittel Gel, 50 Wl",
-          "url": "https://www.dm.at/p/d/1895217/weisser-riese-universalwaschmittel-gel",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:22.891Z",
-          "lastSeenAt": "2026-11-01T15:04:38.857Z",
-          "currentPriceCents": 785,
-          "currentPriceEurCents": 785,
-          "referencePriceCents": 785,
-          "referencePriceEurCents": 785
         }
       ]
     }

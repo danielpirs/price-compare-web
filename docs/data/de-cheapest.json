@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:58:17.743Z",
+  "generatedAt": "2026-11-29T14:00:35.727Z",
   "fx": {
     "asOf": "2026-11-27",
     "rates": {
@@ -773,6 +773,85 @@
       ]
     },
     {
+      "productId": 40360,
+      "brand": "Balea",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 193.33,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Kinder Duschgel & Shampoo 2in1 Power Level, 300 ml",
+          "url": "https://www.dm.de/p/d/3146477/balea-kinder-duschgel-und-shampoo-2in1-power-level",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:16.904Z",
+          "lastSeenAt": "2026-11-28T16:50:36.300Z",
+          "currentPriceCents": 75,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 75,
+          "referencePriceEurCents": 75
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Gel za prhanje in šampon za lase Power Level, 300 ml",
+          "url": "https://www.dm.si/p/d/3146477/balea-gel-za-prhanje-in-sampon-za-lase-power-level",
+          "isPromo": false,
+          "observedAt": "2026-10-29T15:12:12.737Z",
+          "lastSeenAt": "2026-11-28T16:50:21.776Z",
+          "currentPriceCents": 110,
+          "currentPriceEurCents": 110,
+          "referencePriceCents": 110,
+          "referencePriceEurCents": 110
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Duschgel & Shampoo Kids 2in1 Power Level, 300 ml",
+          "url": "https://www.dm.at/p/d/3146477/balea-duschgel-und-shampoo-kids-2in1-power-level",
+          "isPromo": false,
+          "observedAt": "2026-10-29T15:12:24.663Z",
+          "lastSeenAt": "2026-11-28T16:50:28.955Z",
+          "currentPriceCents": 95,
+          "currentPriceEurCents": 95,
+          "referencePriceCents": 95,
+          "referencePriceEurCents": 95
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Dječji gel za tuširanje i šampon 2u1, 300 ml",
+          "url": "https://www.dm.hr/p/d/3146477/balea-djecji-gel-za-tusiranje-i-sampon-2u1",
+          "isPromo": false,
+          "observedAt": "2026-11-28T16:50:25.107Z",
+          "lastSeenAt": "2026-11-28T16:50:25.107Z",
+          "currentPriceCents": 220,
+          "currentPriceEurCents": 220,
+          "referencePriceCents": 220,
+          "referencePriceEurCents": 220
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Tusfürdő és sampon 2in1 Power Level, 300 ml",
+          "url": "https://www.dm.hu/p/d/3146477/balea-tusfurdo-es-sampon-2in1-power-level",
+          "isPromo": false,
+          "observedAt": "2026-11-28T16:50:38.943Z",
+          "lastSeenAt": "2026-11-28T16:50:38.943Z",
+          "currentPriceCents": 27900,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 27900,
+          "referencePriceEurCents": 75
+        }
+      ]
+    },
+    {
       "productId": 5206,
       "brand": "Profissimo",
       "isCountryExtreme": true,
@@ -834,6 +913,43 @@
           "currentPriceEurCents": 95,
           "referencePriceCents": 95,
           "referencePriceEurCents": 95
+        }
+      ]
+    },
+    {
+      "productId": 39160,
+      "brand": "Tabac Original",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 187.63,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Deospray Natural, 100 ml",
+          "url": "https://www.dm.at/p/d/1016800/tabac-original-deospray-natural",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:38:09.044Z",
+          "lastSeenAt": "2026-11-28T16:50:30.406Z",
+          "currentPriceCents": 1395,
+          "currentPriceEurCents": 1395,
+          "referencePriceCents": 1395,
+          "referencePriceEurCents": 1395
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Deo Naturalspray, 100 ml",
+          "url": "https://www.dm.de/p/d/1016800/tabac-original-deo-naturalspray",
+          "isPromo": false,
+          "observedAt": "2026-11-28T16:50:36.300Z",
+          "lastSeenAt": "2026-11-28T16:50:36.300Z",
+          "currentPriceCents": 485,
+          "currentPriceEurCents": 485,
+          "referencePriceCents": 485,
+          "referencePriceEurCents": 485
         }
       ]
     },
@@ -1308,43 +1424,6 @@
           "currentPriceEurCents": 270,
           "referencePriceCents": 99900,
           "referencePriceEurCents": 270
-        }
-      ]
-    },
-    {
-      "productId": 39160,
-      "brand": "Tabac Original",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 181.82,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Deospray Natural, 100 ml",
-          "url": "https://www.dm.at/p/d/1016800/tabac-original-deospray-natural",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:38:09.044Z",
-          "lastSeenAt": "2026-10-29T15:12:27.046Z",
-          "currentPriceCents": 1395,
-          "currentPriceEurCents": 1395,
-          "referencePriceCents": 1395,
-          "referencePriceEurCents": 1395
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Deo Naturalspray, 100 ml",
-          "url": "https://www.dm.de/p/d/1016800/tabac-original-deo-naturalspray",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:44:16.760Z",
-          "lastSeenAt": "2026-10-29T15:12:37.043Z",
-          "currentPriceCents": 495,
-          "currentPriceEurCents": 495,
-          "referencePriceCents": 495,
-          "referencePriceEurCents": 495
         }
       ]
     },
@@ -1917,85 +1996,6 @@
           "isPromo": false,
           "observedAt": "2026-11-20T16:56:12.746Z",
           "lastSeenAt": "2026-11-20T16:56:35.048Z",
-          "currentPriceCents": 89900,
-          "currentPriceEurCents": 243,
-          "referencePriceCents": 89900,
-          "referencePriceEurCents": 243
-        }
-      ]
-    },
-    {
-      "productId": 1013,
-      "brand": "Profissimo",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 155.79,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Filter za kavo, velikost 4, 120 kos",
-          "url": "https://www.dm.si/p/d/1199165/profissimo-filter-za-kavo-velikost-4",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:49:14.641Z",
-          "lastSeenAt": "2026-11-24T19:29:04.676Z",
-          "currentPriceCents": 145,
-          "currentPriceEurCents": 145,
-          "referencePriceCents": 145,
-          "referencePriceEurCents": 145
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Kaffeefilter Größe 4, 120 St",
-          "url": "https://www.dm.at/p/d/1199165/profissimo-kaffeefilter-groesse-4",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:40:44.075Z",
-          "lastSeenAt": "2026-11-24T19:29:12.759Z",
-          "currentPriceCents": 115,
-          "currentPriceEurCents": 115,
-          "referencePriceCents": 115,
-          "referencePriceEurCents": 115
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Filtar za kavu – veličina 4, 120 kom.",
-          "url": "https://www.dm.hr/p/d/1199165/profissimo-filtar-za-kavu-velicina-4",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:17.918Z",
-          "lastSeenAt": "2026-11-24T19:29:08.778Z",
-          "currentPriceCents": 125,
-          "currentPriceEurCents": 125,
-          "referencePriceCents": 125,
-          "referencePriceEurCents": 125
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Kaffeefilter Größe 4, 120 St",
-          "url": "https://www.dm.de/p/d/1199165/profissimo-kaffeefilter-groesse-4",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:44.209Z",
-          "lastSeenAt": "2026-11-24T19:29:18.805Z",
-          "currentPriceCents": 95,
-          "currentPriceEurCents": 95,
-          "referencePriceCents": 95,
-          "referencePriceEurCents": 95
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Kávéfilter 4-es méret, 120 db",
-          "url": "https://www.dm.hu/p/d/1199165/profissimo-kavefilter-4-es-meret",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:19.940Z",
-          "lastSeenAt": "2026-11-24T19:29:23.149Z",
           "currentPriceCents": 89900,
           "currentPriceEurCents": 243,
           "referencePriceCents": 89900,

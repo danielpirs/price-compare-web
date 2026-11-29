@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:58:17.743Z",
+  "generatedAt": "2026-11-29T14:00:35.727Z",
   "fx": {
     "asOf": "2026-11-27",
     "rates": {
@@ -1841,6 +1841,77 @@
       ]
     },
     {
+      "productId": 40360,
+      "name": "Kinder Duschgel & Shampoo 2in1 Power Level, 300 ml",
+      "brand": "Balea",
+      "percentDiff": 193.33,
+      "cheapest": {
+        "countryCode": "DE",
+        "shopId": "dm-de",
+        "priceCents": 75,
+        "currency": "EUR",
+        "priceEurCents": 75,
+        "isPromo": false,
+        "observedAt": "2026-08-31T20:40:16.904Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HR",
+        "shopId": "dm-hr",
+        "priceCents": 220,
+        "currency": "EUR",
+        "priceEurCents": 220,
+        "isPromo": false,
+        "observedAt": "2026-11-28T16:50:25.107Z"
+      },
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 75,
+          "currency": "EUR",
+          "priceEurCents": 75,
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:16.904Z"
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 110,
+          "currency": "EUR",
+          "priceEurCents": 110,
+          "isPromo": false,
+          "observedAt": "2026-10-29T15:12:12.737Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 95,
+          "currency": "EUR",
+          "priceEurCents": 95,
+          "isPromo": false,
+          "observedAt": "2026-10-29T15:12:24.663Z"
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 220,
+          "currency": "EUR",
+          "priceEurCents": 220,
+          "isPromo": false,
+          "observedAt": "2026-11-28T16:50:25.107Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 27900,
+          "currency": "HUF",
+          "priceEurCents": 75,
+          "isPromo": false,
+          "observedAt": "2026-11-28T16:50:38.943Z"
+        }
+      ]
+    },
+    {
       "productId": 27011,
       "name": "Hygienereiniger Waschmaschine Citrus, 250 g",
       "brand": "Frosch",
@@ -2111,6 +2182,50 @@
           "priceEurCents": 275,
           "isPromo": false,
           "observedAt": "2026-08-31T20:40:11.101Z"
+        }
+      ]
+    },
+    {
+      "productId": 39160,
+      "name": "Deospray Natural, 100 ml",
+      "brand": "Tabac Original",
+      "percentDiff": 187.63,
+      "cheapest": {
+        "countryCode": "DE",
+        "shopId": "dm-de",
+        "priceCents": 485,
+        "currency": "EUR",
+        "priceEurCents": 485,
+        "isPromo": false,
+        "observedAt": "2026-11-28T16:50:36.300Z"
+      },
+      "mostExpensive": {
+        "countryCode": "AT",
+        "shopId": "dm-at",
+        "priceCents": 1395,
+        "currency": "EUR",
+        "priceEurCents": 1395,
+        "isPromo": false,
+        "observedAt": "2026-08-30T22:38:09.044Z"
+      },
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 1395,
+          "currency": "EUR",
+          "priceEurCents": 1395,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:38:09.044Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 485,
+          "currency": "EUR",
+          "priceEurCents": 485,
+          "isPromo": false,
+          "observedAt": "2026-11-28T16:50:36.300Z"
         }
       ]
     },
@@ -2776,50 +2891,6 @@
           "priceEurCents": 97,
           "isPromo": false,
           "observedAt": "2026-09-01T12:30:01.877Z"
-        }
-      ]
-    },
-    {
-      "productId": 39160,
-      "name": "Deospray Natural, 100 ml",
-      "brand": "Tabac Original",
-      "percentDiff": 181.82,
-      "cheapest": {
-        "countryCode": "DE",
-        "shopId": "dm-de",
-        "priceCents": 495,
-        "currency": "EUR",
-        "priceEurCents": 495,
-        "isPromo": false,
-        "observedAt": "2026-08-31T20:44:16.760Z"
-      },
-      "mostExpensive": {
-        "countryCode": "AT",
-        "shopId": "dm-at",
-        "priceCents": 1395,
-        "currency": "EUR",
-        "priceEurCents": 1395,
-        "isPromo": false,
-        "observedAt": "2026-08-30T22:38:09.044Z"
-      },
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 1395,
-          "currency": "EUR",
-          "priceEurCents": 1395,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:38:09.044Z"
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 495,
-          "currency": "EUR",
-          "priceEurCents": 495,
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:44:16.760Z"
         }
       ]
     },
@@ -5188,68 +5259,6 @@
       ]
     },
     {
-      "productId": 11878,
-      "name": "natural umjetne trepavice, 1 kom.",
-      "brand": "s-he colour&style",
-      "percentDiff": 154.86,
-      "cheapest": {
-        "countryCode": "AT",
-        "shopId": "dm-at",
-        "priceCents": 175,
-        "currency": "EUR",
-        "priceEurCents": 175,
-        "isPromo": true,
-        "observedAt": "2026-09-29T10:39:18.230Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 164900,
-        "currency": "HUF",
-        "priceEurCents": 446,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:30:30.838Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 195,
-          "currency": "EUR",
-          "priceEurCents": 195,
-          "isPromo": true,
-          "observedAt": "2026-09-29T10:39:12.620Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 295,
-          "currency": "EUR",
-          "priceEurCents": 295,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:28.786Z"
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 175,
-          "currency": "EUR",
-          "priceEurCents": 175,
-          "isPromo": true,
-          "observedAt": "2026-09-29T10:39:18.230Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 164900,
-          "currency": "HUF",
-          "priceEurCents": 446,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:30.838Z"
-        }
-      ]
-    },
-    {
       "productId": 27382,
       "name": "Mizellenwasser All-in-1 Normale & Empfindliche..., 100 ml",
       "brand": "Garnier Skin Active",
@@ -5361,6 +5370,68 @@
           "priceEurCents": 216,
           "isPromo": false,
           "observedAt": "2026-09-01T12:32:16.800Z"
+        }
+      ]
+    },
+    {
+      "productId": 7293,
+      "name": "Miss Soleil jednokratne britvice colour collection, 4 kom.",
+      "brand": "BIC",
+      "percentDiff": 153.66,
+      "cheapest": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 75900,
+        "currency": "HUF",
+        "priceEurCents": 205,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:32:59.257Z"
+      },
+      "mostExpensive": {
+        "countryCode": "SI",
+        "shopId": "dm-si",
+        "priceCents": 520,
+        "currency": "EUR",
+        "priceEurCents": 520,
+        "isPromo": false,
+        "observedAt": "2026-11-29T13:18:36.695Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 450,
+          "currency": "EUR",
+          "priceEurCents": 450,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:42.747Z"
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 520,
+          "currency": "EUR",
+          "priceEurCents": 520,
+          "isPromo": false,
+          "observedAt": "2026-11-29T13:18:36.695Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 345,
+          "currency": "EUR",
+          "priceEurCents": 345,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:41.260Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 75900,
+          "currency": "HUF",
+          "priceEurCents": 205,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:59.257Z"
         }
       ]
     },
@@ -8788,68 +8859,6 @@
       ]
     },
     {
-      "productId": 7293,
-      "name": "Miss Soleil jednokratne britvice colour collection, 4 kom.",
-      "brand": "BIC",
-      "percentDiff": 139.02,
-      "cheapest": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 75900,
-        "currency": "HUF",
-        "priceEurCents": 205,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:32:59.257Z"
-      },
-      "mostExpensive": {
-        "countryCode": "SI",
-        "shopId": "dm-si",
-        "priceCents": 490,
-        "currency": "EUR",
-        "priceEurCents": 490,
-        "isPromo": false,
-        "observedAt": "2026-08-30T22:33:49.766Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 450,
-          "currency": "EUR",
-          "priceEurCents": 450,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:42.747Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 490,
-          "currency": "EUR",
-          "priceEurCents": 490,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:49.766Z"
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 345,
-          "currency": "EUR",
-          "priceEurCents": 345,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:41.260Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 75900,
-          "currency": "HUF",
-          "priceEurCents": 205,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:59.257Z"
-        }
-      ]
-    },
-    {
       "productId": 10274,
       "name": "Dopunska hrana za pse – štapići s govedinom, 8 kom.",
       "brand": "DEIN BESTES",
@@ -9147,50 +9156,6 @@
           "priceEurCents": 795,
           "isPromo": false,
           "observedAt": "2026-11-17T13:17:47.520Z"
-        }
-      ]
-    },
-    {
-      "productId": 2183,
-      "name": "Parfumska voda za ženske Born To Shine, 40 ml",
-      "brand": "POLICE",
-      "percentDiff": 138.11,
-      "cheapest": {
-        "countryCode": "SI",
-        "shopId": "dm-si",
-        "priceCents": 795,
-        "currency": "EUR",
-        "priceEurCents": 795,
-        "isPromo": true,
-        "observedAt": "2026-10-29T15:12:12.737Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 699900,
-        "currency": "HUF",
-        "priceEurCents": 1893,
-        "isPromo": false,
-        "observedAt": "2026-10-29T15:12:42.006Z"
-      },
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 795,
-          "currency": "EUR",
-          "priceEurCents": 795,
-          "isPromo": true,
-          "observedAt": "2026-10-29T15:12:12.737Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 699900,
-          "currency": "HUF",
-          "priceEurCents": 1893,
-          "isPromo": false,
-          "observedAt": "2026-10-29T15:12:42.006Z"
         }
       ]
     },
@@ -11696,6 +11661,50 @@
           "priceEurCents": 151,
           "isPromo": false,
           "observedAt": "2026-09-01T12:31:17.754Z"
+        }
+      ]
+    },
+    {
+      "productId": 15648,
+      "name": "Elastični obliži Animal, 20 kos",
+      "brand": "Mivolis",
+      "percentDiff": 129.41,
+      "cheapest": {
+        "countryCode": "SI",
+        "shopId": "dm-si",
+        "priceCents": 85,
+        "currency": "EUR",
+        "priceEurCents": 85,
+        "isPromo": true,
+        "observedAt": "2026-11-20T16:56:17.681Z"
+      },
+      "mostExpensive": {
+        "countryCode": "AT",
+        "shopId": "dm-at",
+        "priceCents": 195,
+        "currency": "EUR",
+        "priceEurCents": 195,
+        "isPromo": false,
+        "observedAt": "2026-09-21T15:05:28.118Z"
+      },
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 85,
+          "currency": "EUR",
+          "priceEurCents": 85,
+          "isPromo": true,
+          "observedAt": "2026-11-20T16:56:17.681Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 195,
+          "currency": "EUR",
+          "priceEurCents": 195,
+          "isPromo": false,
+          "observedAt": "2026-09-21T15:05:28.118Z"
         }
       ]
     }
