@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-11-29T14:00:35.727Z",
+  "generatedAt": "2026-11-30T16:41:07.957Z",
   "fx": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-11-30",
     "rates": {
-      "USD": 1.0957,
-      "JPY": 174.81,
-      "CZK": 24.435,
-      "DKK": 7.4737,
-      "GBP": 0.83504,
-      "HUF": 369.73,
-      "PLN": 4.4678,
-      "RON": 5.3437,
-      "SEK": 11.208,
-      "CHF": 0.9157,
+      "USD": 1.0894,
+      "JPY": 173.91,
+      "CZK": 24.409,
+      "DKK": 7.4736,
+      "GBP": 0.8349,
+      "HUF": 369.65,
+      "PLN": 4.474,
+      "RON": 5.3445,
+      "SEK": 11.232,
+      "CHF": 0.9153,
       "ISK": 137.2,
-      "NOK": 10.685,
-      "TRY": 55.6474,
-      "AUD": 1.6431,
-      "BRL": 6.0246,
-      "CAD": 1.5608,
-      "CNY": 7.2912,
-      "HKD": 8.5774,
-      "IDR": 20136.83,
-      "ILS": 3.6261,
-      "INR": 101.904,
-      "KRW": 1462.65,
-      "MXN": 21.3794,
-      "MYR": 4.517,
-      "NZD": 1.999,
-      "PHP": 69.828,
-      "SGD": 1.4132,
-      "THB": 37.177,
-      "ZAR": 18.9949
+      "NOK": 10.7135,
+      "TRY": 55.3554,
+      "AUD": 1.6479,
+      "BRL": 6.0563,
+      "CAD": 1.5554,
+      "CNY": 7.2472,
+      "HKD": 8.5326,
+      "IDR": 20038.75,
+      "ILS": 3.6069,
+      "INR": 100.5595,
+      "KRW": 1449.87,
+      "MXN": 21.4597,
+      "MYR": 4.4938,
+      "NZD": 2.007,
+      "PHP": 69.451,
+      "SGD": 1.4071,
+      "THB": 36.925,
+      "ZAR": 19.0111
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -152,85 +152,6 @@
           "currentPriceEurCents": 65,
           "referencePriceCents": 65,
           "referencePriceEurCents": 65
-        }
-      ]
-    },
-    {
-      "productId": 15471,
-      "brand": "Balea",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 224,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Koncentrat s hialuronom, 7 kos",
-          "url": "https://www.dm.si/p/d/1708626/balea-koncentrat-s-hialuronom",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:42.628Z",
-          "lastSeenAt": "2026-10-31T14:30:28.446Z",
-          "currentPriceCents": 135,
-          "currentPriceEurCents": 135,
-          "referencePriceCents": 135,
-          "referencePriceEurCents": 135
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Konzentrat Hyaluron, 7 St",
-          "url": "https://www.dm.at/p/d/1708626/balea-konzentrat-hyaluron",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:45.712Z",
-          "lastSeenAt": "2026-10-31T14:30:43.946Z",
-          "currentPriceCents": 145,
-          "currentPriceEurCents": 145,
-          "referencePriceCents": 145,
-          "referencePriceEurCents": 145
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Hyaluron Konzentrat, 7 St",
-          "url": "https://www.dm.de/p/d/1708626/balea-hyaluron-konzentrat",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:43:17.685Z",
-          "lastSeenAt": "2026-10-31T14:30:51.410Z",
-          "currentPriceCents": 75,
-          "currentPriceEurCents": 75,
-          "referencePriceCents": 75,
-          "referencePriceEurCents": 75
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Hidratáló koncentrátum hialuronnal 7 db kapszula..., 7 db",
-          "url": "https://www.dm.hu/p/d/1708626/balea-hidratalo-koncentratum-hialuronnal-7-db-kapszula-7-alkalomra",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:37.751Z",
-          "lastSeenAt": "2026-10-31T14:30:56.768Z",
-          "currentPriceCents": 89900,
-          "currentPriceEurCents": 243,
-          "referencePriceCents": 89900,
-          "referencePriceEurCents": 243
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Koncentrat za hidrataciju s hijaluronom, 7 kom.",
-          "url": "https://www.dm.hr/p/d/1708626/balea-koncentrat-za-hidrataciju-s-hijaluronom",
-          "isPromo": false,
-          "observedAt": "2026-10-01T15:25:53.408Z",
-          "lastSeenAt": "2026-10-31T14:30:34.622Z",
-          "currentPriceCents": 115,
-          "currentPriceEurCents": 115,
-          "referencePriceCents": 115,
-          "referencePriceEurCents": 115
         }
       ]
     },
@@ -468,43 +389,6 @@
           "currentPriceEurCents": 811,
           "referencePriceCents": 299900,
           "referencePriceEurCents": 811
-        }
-      ]
-    },
-    {
-      "productId": 27426,
-      "brand": "4711",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 213.48,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Deo Zerstäuber Echt Kölnisch Wasser, 75 ml",
-          "url": "https://www.dm.at/p/d/1015890/4711-deo-zerstaeuber-echt-koelnisch-wasser",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:01.644Z",
-          "lastSeenAt": "2026-10-31T14:30:41.774Z",
-          "currentPriceCents": 1395,
-          "currentPriceEurCents": 1395,
-          "referencePriceCents": 1395,
-          "referencePriceEurCents": 1395
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Deo Naturalspray Echt Kölnisch Wasser, 75 ml",
-          "url": "https://www.dm.de/p/d/1015890/4711-deo-naturalspray-echt-koelnisch-wasser",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:43:05.412Z",
-          "lastSeenAt": "2026-10-31T14:30:51.410Z",
-          "currentPriceCents": 445,
-          "currentPriceEurCents": 445,
-          "referencePriceCents": 445,
-          "referencePriceEurCents": 445
         }
       ]
     },
@@ -1033,85 +917,6 @@
       ]
     },
     {
-      "productId": 7733,
-      "brand": "Balea",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 185.88,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Koncentrat s vitaminom C, 7 kom.",
-          "url": "https://www.dm.hr/p/d/1618811/balea-koncentrat-s-vitaminom-c",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:45.205Z",
-          "lastSeenAt": "2026-10-31T14:30:36.732Z",
-          "currentPriceCents": 115,
-          "currentPriceEurCents": 115,
-          "referencePriceCents": 115,
-          "referencePriceEurCents": 115
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Koncentrat za nego obraza z vitaminom C, 7 kos",
-          "url": "https://www.dm.si/p/d/1618811/balea-koncentrat-za-nego-obraza-z-vitaminom-c",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:52.544Z",
-          "lastSeenAt": "2026-10-31T14:30:28.446Z",
-          "currentPriceCents": 135,
-          "currentPriceEurCents": 135,
-          "referencePriceCents": 135,
-          "referencePriceEurCents": 135
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Vitamin C Konzentrat, 7 St",
-          "url": "https://www.dm.at/p/d/1618811/balea-vitamin-c-konzentrat",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:49.054Z",
-          "lastSeenAt": "2026-10-31T14:30:43.946Z",
-          "currentPriceCents": 145,
-          "currentPriceEurCents": 145,
-          "referencePriceCents": 145,
-          "referencePriceEurCents": 145
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Konzentrat Vitamin C, 7 St",
-          "url": "https://www.dm.de/p/d/1618811/balea-konzentrat-vitamin-c",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:16.762Z",
-          "lastSeenAt": "2026-10-31T14:30:53.187Z",
-          "currentPriceCents": 85,
-          "currentPriceEurCents": 85,
-          "referencePriceCents": 85,
-          "referencePriceEurCents": 85
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "C-vitaminos arckoncentrátum, 7 db",
-          "url": "https://www.dm.hu/p/d/1618811/balea-c-vitaminos-arckoncentratum",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:07.865Z",
-          "lastSeenAt": "2026-10-31T14:30:54.836Z",
-          "currentPriceCents": 89900,
-          "currentPriceEurCents": 243,
-          "referencePriceCents": 89900,
-          "referencePriceEurCents": 243
-        }
-      ]
-    },
-    {
       "productId": 2456,
       "brand": "Denkmit",
       "isCountryExtreme": true,
@@ -1503,43 +1308,6 @@
           "currentPriceEurCents": 1082,
           "referencePriceCents": 399900,
           "referencePriceEurCents": 1082
-        }
-      ]
-    },
-    {
-      "productId": 28843,
-      "brand": "GUHL",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 172.55,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Schaumtönungsfestiger - Nr. 30 Dunkelbraun, 100 ml",
-          "url": "https://www.dm.at/p/d/1703500/guhl-schaumtoenungsfestiger-nr-30-dunkelbraun",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:21.239Z",
-          "lastSeenAt": "2026-10-31T14:30:41.774Z",
-          "currentPriceCents": 695,
-          "currentPriceEurCents": 695,
-          "referencePriceCents": 695,
-          "referencePriceEurCents": 695
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Haartönung Schaumfestiger 30 Dunkelbraun, 100 ml",
-          "url": "https://www.dm.de/p/d/1703500/guhl-haartoenung-schaumfestiger-30-dunkelbraun",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:44:31.956Z",
-          "lastSeenAt": "2026-10-31T14:30:45.309Z",
-          "currentPriceCents": 255,
-          "currentPriceEurCents": 255,
-          "referencePriceCents": 255,
-          "referencePriceEurCents": 255
         }
       ]
     },
@@ -2000,6 +1768,266 @@
           "currentPriceEurCents": 243,
           "referencePriceCents": 89900,
           "referencePriceEurCents": 243
+        }
+      ]
+    },
+    {
+      "productId": 1013,
+      "brand": "Profissimo",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 155.79,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Filter za kavo, velikost 4, 120 kos",
+          "url": "https://www.dm.si/p/d/1199165/profissimo-filter-za-kavo-velikost-4",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:49:14.641Z",
+          "lastSeenAt": "2026-11-24T19:29:04.676Z",
+          "currentPriceCents": 145,
+          "currentPriceEurCents": 145,
+          "referencePriceCents": 145,
+          "referencePriceEurCents": 145
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Kaffeefilter Größe 4, 120 St",
+          "url": "https://www.dm.at/p/d/1199165/profissimo-kaffeefilter-groesse-4",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:40:44.075Z",
+          "lastSeenAt": "2026-11-24T19:29:12.759Z",
+          "currentPriceCents": 115,
+          "currentPriceEurCents": 115,
+          "referencePriceCents": 115,
+          "referencePriceEurCents": 115
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Filtar za kavu – veličina 4, 120 kom.",
+          "url": "https://www.dm.hr/p/d/1199165/profissimo-filtar-za-kavu-velicina-4",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:17.918Z",
+          "lastSeenAt": "2026-11-24T19:29:08.778Z",
+          "currentPriceCents": 125,
+          "currentPriceEurCents": 125,
+          "referencePriceCents": 125,
+          "referencePriceEurCents": 125
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Kaffeefilter Größe 4, 120 St",
+          "url": "https://www.dm.de/p/d/1199165/profissimo-kaffeefilter-groesse-4",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:44.209Z",
+          "lastSeenAt": "2026-11-24T19:29:18.805Z",
+          "currentPriceCents": 95,
+          "currentPriceEurCents": 95,
+          "referencePriceCents": 95,
+          "referencePriceEurCents": 95
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Kávéfilter 4-es méret, 120 db",
+          "url": "https://www.dm.hu/p/d/1199165/profissimo-kavefilter-4-es-meret",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:19.940Z",
+          "lastSeenAt": "2026-11-24T19:29:23.149Z",
+          "currentPriceCents": 89900,
+          "currentPriceEurCents": 243,
+          "referencePriceCents": 89900,
+          "referencePriceEurCents": 243
+        }
+      ]
+    },
+    {
+      "productId": 1880,
+      "brand": "Balea",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 155.79,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Nežna krema za umivanje, 150 ml",
+          "url": "https://www.dm.si/p/d/1199603/balea-nezna-krema-za-umivanje",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:55:05.597Z",
+          "lastSeenAt": "2026-11-29T13:18:33.729Z",
+          "currentPriceCents": 210,
+          "currentPriceEurCents": 210,
+          "referencePriceCents": 210,
+          "referencePriceEurCents": 210
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Blaga krema za pranje lica, 150 ml",
+          "url": "https://www.dm.hr/p/d/1199603/balea-blaga-krema-za-pranje-lica",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:45.205Z",
+          "lastSeenAt": "2026-11-29T13:18:39.833Z",
+          "currentPriceCents": 125,
+          "currentPriceEurCents": 125,
+          "referencePriceCents": 125,
+          "referencePriceEurCents": 125
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Waschcreme sanft, 150 ml",
+          "url": "https://www.dm.at/p/d/1199603/balea-waschcreme-sanft",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:50.292Z",
+          "lastSeenAt": "2026-11-29T13:18:45.627Z",
+          "currentPriceCents": 195,
+          "currentPriceEurCents": 195,
+          "referencePriceCents": 195,
+          "referencePriceEurCents": 195
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Waschcreme sanft, 150 ml",
+          "url": "https://www.dm.de/p/d/1199603/balea-waschcreme-sanft",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:59.460Z",
+          "lastSeenAt": "2026-11-29T13:18:48.587Z",
+          "currentPriceCents": 95,
+          "currentPriceEurCents": 95,
+          "referencePriceCents": 95,
+          "referencePriceEurCents": 95
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Kímélő arclemosó krém, mandulaolajjal és..., 150 ml",
+          "url": "https://www.dm.hu/p/d/1199603/balea-kimelo-arclemoso-krem-mandulaolajjal-es-e-vitamin-gyongyokkel",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:25.549Z",
+          "lastSeenAt": "2026-11-29T13:18:53.534Z",
+          "currentPriceCents": 89900,
+          "currentPriceEurCents": 243,
+          "referencePriceCents": 89900,
+          "referencePriceEurCents": 243
+        }
+      ]
+    },
+    {
+      "productId": 4742,
+      "brand": "Dr. Beckmann",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 155.64,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Geruchs-Entferner, 500 ml",
+          "url": "https://www.dm.at/p/d/1711396/dr-beckmann-geruchs-entferner",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:48:26.874Z",
+          "lastSeenAt": "2026-11-06T12:04:17.965Z",
+          "currentPriceCents": 455,
+          "currentPriceEurCents": 455,
+          "referencePriceCents": 455,
+          "referencePriceEurCents": 455
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Sredstvo za odstranjevanje neprijetnih vonjav, 500 ml",
+          "url": "https://www.dm.si/p/d/1711396/dr-beckmann-sredstvo-za-odstranjevanje-neprijetnih-vonjav",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:11.027Z",
+          "lastSeenAt": "2026-11-06T12:04:05.052Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Geruchsentferner, 500 ml",
+          "url": "https://www.dm.de/p/d/1711396/dr-beckmann-geruchsentferner",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:56.477Z",
+          "lastSeenAt": "2026-11-06T12:04:31.813Z",
+          "currentPriceCents": 275,
+          "currentPriceEurCents": 275,
+          "referencePriceCents": 275,
+          "referencePriceEurCents": 275
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Szageltávolító folyadék ruhákhoz, 0,5 l",
+          "url": "https://www.dm.hu/p/d/1711396/dr-beckmann-szageltavolito-folyadek-ruhakhoz",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:10.517Z",
+          "lastSeenAt": "2026-11-06T12:04:35.434Z",
+          "currentPriceCents": 259900,
+          "currentPriceEurCents": 703,
+          "referencePriceCents": 259900,
+          "referencePriceEurCents": 703
+        }
+      ]
+    },
+    {
+      "productId": 27382,
+      "brand": "Garnier Skin Active",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 154.84,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Mizellenwasser All-in-1 Normale & Empfindliche..., 100 ml",
+          "url": "https://www.dm.at/p/d/1575805/garnier-skin-active-mizellenwasser-all-in-1-normale-und-empfindliche-haut",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:01.644Z",
+          "lastSeenAt": "2026-11-17T13:18:00.415Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Mizellenwasser All-in-1, Reisegröße, 100 ml",
+          "url": "https://www.dm.de/p/d/1575805/garnier-skin-active-mizellenwasser-all-in-1-reisegroesse",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:55.786Z",
+          "lastSeenAt": "2026-11-17T13:18:06.311Z",
+          "currentPriceCents": 155,
+          "currentPriceEurCents": 155,
+          "referencePriceCents": 155,
+          "referencePriceEurCents": 155
         }
       ]
     }
