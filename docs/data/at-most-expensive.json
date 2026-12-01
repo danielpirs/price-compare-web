@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-11-30T16:41:07.957Z",
+  "generatedAt": "2026-12-01T23:35:18.216Z",
   "fx": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "rates": {
-      "USD": 1.0894,
-      "JPY": 173.91,
-      "CZK": 24.409,
-      "DKK": 7.4736,
-      "GBP": 0.8349,
-      "HUF": 369.65,
-      "PLN": 4.474,
-      "RON": 5.3445,
-      "SEK": 11.232,
-      "CHF": 0.9153,
+      "USD": 1.0907,
+      "JPY": 174.37,
+      "CZK": 24.357,
+      "DKK": 7.4737,
+      "GBP": 0.83543,
+      "HUF": 368.55,
+      "PLN": 4.4425,
+      "RON": 5.343,
+      "SEK": 11.196,
+      "CHF": 0.9193,
       "ISK": 137.2,
-      "NOK": 10.7135,
-      "TRY": 55.3554,
-      "AUD": 1.6479,
-      "BRL": 6.0563,
-      "CAD": 1.5554,
-      "CNY": 7.2472,
-      "HKD": 8.5326,
-      "IDR": 20038.75,
-      "ILS": 3.6069,
-      "INR": 100.5595,
-      "KRW": 1449.87,
-      "MXN": 21.4597,
-      "MYR": 4.4938,
-      "NZD": 2.007,
-      "PHP": 69.451,
-      "SGD": 1.4071,
-      "THB": 36.925,
-      "ZAR": 19.0111
+      "NOK": 10.6863,
+      "TRY": 55.4438,
+      "AUD": 1.6403,
+      "BRL": 6.0606,
+      "CAD": 1.555,
+      "CNY": 7.2691,
+      "HKD": 8.5486,
+      "IDR": 20026.07,
+      "ILS": 3.5377,
+      "INR": 100.8933,
+      "KRW": 1447.85,
+      "MXN": 21.358,
+      "MYR": 4.5079,
+      "NZD": 2.0037,
+      "PHP": 69.547,
+      "SGD": 1.4085,
+      "THB": 36.904,
+      "ZAR": 18.9137
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -43,7 +43,7 @@
       "productId": 3114,
       "brand": "SEINZ.",
       "isCountryExtreme": true,
-      "overallPercentDiff": 340.3,
+      "overallPercentDiff": 333.82,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -98,9 +98,9 @@
           "observedAt": "2026-10-09T15:16:31.469Z",
           "lastSeenAt": "2026-11-08T15:09:24.786Z",
           "currentPriceCents": 24900,
-          "currentPriceEurCents": 67,
+          "currentPriceEurCents": 68,
           "referencePriceCents": 24900,
-          "referencePriceEurCents": 67
+          "referencePriceEurCents": 68
         }
       ]
     },
@@ -163,9 +163,9 @@
           "observedAt": "2026-09-01T12:32:16.800Z",
           "lastSeenAt": "2026-11-13T12:09:04.712Z",
           "currentPriceCents": 69900,
-          "currentPriceEurCents": 189,
+          "currentPriceEurCents": 190,
           "referencePriceCents": 69900,
-          "referencePriceEurCents": 189
+          "referencePriceEurCents": 190
         }
       ]
     },
@@ -224,7 +224,7 @@
       "productId": 39854,
       "brand": "Varta",
       "isCountryExtreme": true,
-      "overallPercentDiff": 221.76,
+      "overallPercentDiff": 220.28,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -251,9 +251,46 @@
           "observedAt": "2026-09-01T12:31:00.665Z",
           "lastSeenAt": "2026-11-25T14:15:57.962Z",
           "currentPriceCents": 79900,
-          "currentPriceEurCents": 216,
+          "currentPriceEurCents": 217,
           "referencePriceCents": 79900,
-          "referencePriceEurCents": 216
+          "referencePriceEurCents": 217
+        }
+      ]
+    },
+    {
+      "productId": 27426,
+      "brand": "4711",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 213.48,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Deo Zerstäuber Echt Kölnisch Wasser, 75 ml",
+          "url": "https://www.dm.at/p/d/1015890/4711-deo-zerstaeuber-echt-koelnisch-wasser",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:01.644Z",
+          "lastSeenAt": "2026-11-30T21:21:49.934Z",
+          "currentPriceCents": 1395,
+          "currentPriceEurCents": 1395,
+          "referencePriceCents": 1395,
+          "referencePriceEurCents": 1395
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Deo Naturalspray Echt Kölnisch Wasser, 75 ml",
+          "url": "https://www.dm.de/p/d/1015890/4711-deo-naturalspray-echt-koelnisch-wasser",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:43:05.412Z",
+          "lastSeenAt": "2026-11-30T21:21:57.065Z",
+          "currentPriceCents": 445,
+          "currentPriceEurCents": 445,
+          "referencePriceCents": 445,
+          "referencePriceEurCents": 445
         }
       ]
     },
@@ -369,75 +406,10 @@
       ]
     },
     {
-      "productId": 1643,
-      "brand": "Denkmit",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 200,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Maramice za dezinfekciju, 15 kom.",
-          "url": "https://www.dm.hr/p/d/1291053/denkmit-maramice-za-dezinfekciju",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:53:35.169Z",
-          "lastSeenAt": "2026-11-01T15:04:32.808Z",
-          "currentPriceCents": 95,
-          "currentPriceEurCents": 95,
-          "referencePriceCents": 95,
-          "referencePriceEurCents": 95
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Desinfektionstücher, 15 St",
-          "url": "https://www.dm.at/p/d/1291053/denkmit-desinfektionstuecher",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:36.315Z",
-          "lastSeenAt": "2026-11-01T15:04:38.857Z",
-          "currentPriceCents": 225,
-          "currentPriceEurCents": 225,
-          "referencePriceCents": 225,
-          "referencePriceEurCents": 225
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Desinfektionstücher, Reisegröße, 15 St",
-          "url": "https://www.dm.de/p/d/1291053/denkmit-desinfektionstuecher-reisegroesse",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:59.460Z",
-          "lastSeenAt": "2026-11-01T15:04:46.135Z",
-          "currentPriceCents": 75,
-          "currentPriceEurCents": 75,
-          "referencePriceCents": 75,
-          "referencePriceEurCents": 75
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Fertőtlenítő kendő, 15 db",
-          "url": "https://www.dm.hu/p/d/1291053/denkmit-fertotlenito-kendo",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:05.211Z",
-          "lastSeenAt": "2026-11-01T15:04:50.279Z",
-          "currentPriceCents": 49900,
-          "currentPriceEurCents": 135,
-          "referencePriceCents": 49900,
-          "referencePriceEurCents": 135
-        }
-      ]
-    },
-    {
       "productId": 15502,
       "brand": "Balea",
       "isCountryExtreme": true,
-      "overallPercentDiff": 198.35,
+      "overallPercentDiff": 197.13,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -492,9 +464,9 @@
           "observedAt": "2026-09-01T12:30:04.184Z",
           "lastSeenAt": "2026-11-07T14:53:41.614Z",
           "currentPriceCents": 89900,
-          "currentPriceEurCents": 243,
+          "currentPriceEurCents": 244,
           "referencePriceCents": 89900,
-          "referencePriceEurCents": 243
+          "referencePriceEurCents": 244
         }
       ]
     },
@@ -573,10 +545,47 @@
       ]
     },
     {
+      "productId": 28843,
+      "brand": "GUHL",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 172.55,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Schaumtönungsfestiger 30 Dunkelbraun, 100 ml",
+          "url": "https://www.dm.at/p/d/1703500/guhl-schaumtoenungsfestiger-30-dunkelbraun",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:21.239Z",
+          "lastSeenAt": "2026-11-30T21:21:49.934Z",
+          "currentPriceCents": 695,
+          "currentPriceEurCents": 695,
+          "referencePriceCents": 695,
+          "referencePriceEurCents": 695
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Haartönung Schaumfestiger 30 Dunkelbraun, 100 ml",
+          "url": "https://www.dm.de/p/d/1703500/guhl-haartoenung-schaumfestiger-30-dunkelbraun",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:44:31.956Z",
+          "lastSeenAt": "2026-11-30T21:21:52.516Z",
+          "currentPriceCents": 255,
+          "currentPriceEurCents": 255,
+          "referencePriceCents": 255,
+          "referencePriceEurCents": 255
+        }
+      ]
+    },
+    {
       "productId": 7190,
       "brand": "ebelin",
       "isCountryExtreme": true,
-      "overallPercentDiff": 176.12,
+      "overallPercentDiff": 172.06,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -645,9 +654,9 @@
           "observedAt": "2026-09-01T12:32:02.558Z",
           "lastSeenAt": "2026-11-07T14:53:41.614Z",
           "currentPriceCents": 24900,
-          "currentPriceEurCents": 67,
+          "currentPriceEurCents": 68,
           "referencePriceCents": 24900,
-          "referencePriceEurCents": 67
+          "referencePriceEurCents": 68
         }
       ]
     },
@@ -717,132 +726,81 @@
       ]
     },
     {
-      "productId": 3190,
-      "brand": "Balea med",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 162.38,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Šampon za kosu Ultra Sensitive, 250 ml",
-          "url": "https://www.dm.hr/p/d/1569035/balea-med-sampon-za-kosu-ultra-sensitive",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:03:54.638Z",
-          "lastSeenAt": "2026-11-05T12:15:47.698Z",
-          "currentPriceCents": 210,
-          "currentPriceEurCents": 210,
-          "referencePriceCents": 210,
-          "referencePriceEurCents": 210
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Shampoo Ultra Sensitiv, 250 ml",
-          "url": "https://www.dm.at/p/d/1569035/balea-med-shampoo-ultra-sensitiv",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:56:02.008Z",
-          "lastSeenAt": "2026-11-05T12:15:55.225Z",
-          "currentPriceCents": 265,
-          "currentPriceEurCents": 265,
-          "referencePriceCents": 265,
-          "referencePriceEurCents": 265
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Shampoo Ultra Sensitive, 250 ml",
-          "url": "https://www.dm.de/p/d/1569035/balea-med-shampoo-ultra-sensitive",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:16.904Z",
-          "lastSeenAt": "2026-11-05T12:15:56.360Z",
-          "currentPriceCents": 175,
-          "currentPriceEurCents": 175,
-          "referencePriceCents": 175,
-          "referencePriceEurCents": 175
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Ultra szenzitív sampon érzékeny fejbőrre, 250 ml",
-          "url": "https://www.dm.hu/p/d/1569035/balea-med-ultra-szenzitiv-sampon-erzekeny-fejborre",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:41.384Z",
-          "lastSeenAt": "2026-11-05T12:16:03.730Z",
-          "currentPriceCents": 37500,
-          "currentPriceEurCents": 101,
-          "referencePriceCents": 37500,
-          "referencePriceEurCents": 101
-        }
-      ]
-    },
-    {
-      "productId": 1815,
-      "brand": "Balea",
+      "productId": 215,
+      "brand": "ebelin",
       "isCountryExtreme": true,
       "overallPercentDiff": 160,
       "gapToExtremePercent": 0,
       "countries": [
         {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Tekoče milo za roke Ginseng & Green Mandarin,..., 500 ml",
-          "url": "https://www.dm.si/p/d/3110756/balea-tekoce-milo-za-roke-ginseng-green-mandarin-polnilo",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:54:39.862Z",
-          "lastSeenAt": "2026-11-01T15:04:30.499Z",
-          "currentPriceCents": 95,
-          "currentPriceEurCents": 95,
-          "referencePriceCents": 95,
-          "referencePriceEurCents": 95
-        },
-        {
           "countryCode": "HR",
           "shopId": "dm-hr",
           "currency": "EUR",
-          "name": "Tekući sapun Aroma – ginseng i zelena mandarina, 500 ml",
-          "url": "https://www.dm.hr/p/d/3110756/balea-tekuci-sapun-aroma-ginseng-i-zelena-mandarina",
+          "name": "Elastični češalj, 1 kom.",
+          "url": "https://www.dm.hr/p/d/1109728/ebelin-elasticni-cesalj",
           "isPromo": false,
-          "observedAt": "2026-08-28T15:55:25.946Z",
-          "lastSeenAt": "2026-11-01T15:04:32.808Z",
+          "observedAt": "2026-08-28T15:42:13.227Z",
+          "lastSeenAt": "2026-11-30T21:21:46.164Z",
           "currentPriceCents": 75,
           "currentPriceEurCents": 75,
           "referencePriceCents": 75,
           "referencePriceEurCents": 75
         },
         {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Frizerski glavnik, prožen, 1 kos",
+          "url": "https://www.dm.si/p/d/1109728/ebelin-frizerski-glavnik-prozen",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:21.479Z",
+          "lastSeenAt": "2026-11-30T21:21:40.786Z",
+          "currentPriceCents": 165,
+          "currentPriceEurCents": 165,
+          "referencePriceCents": 165,
+          "referencePriceEurCents": 165
+        },
+        {
           "countryCode": "AT",
           "shopId": "dm-at",
           "currency": "EUR",
-          "name": "Flüssigseife Ginseng & Green Mandarin Nachfüllpack, 500 ml",
-          "url": "https://www.dm.at/p/d/3110756/balea-fluessigseife-ginseng-und-green-mandarin-nachfuellpack",
+          "name": "Frisierkamm Elastik, 1 St",
+          "url": "https://www.dm.at/p/d/1109728/ebelin-frisierkamm-elastik",
           "isPromo": false,
-          "observedAt": "2026-08-28T16:55:19.530Z",
-          "lastSeenAt": "2026-11-01T15:04:38.857Z",
+          "observedAt": "2026-08-30T22:37:17.430Z",
+          "lastSeenAt": "2026-11-30T21:21:49.934Z",
           "currentPriceCents": 195,
           "currentPriceEurCents": 195,
           "referencePriceCents": 195,
           "referencePriceEurCents": 195
         },
         {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Frisierkamm Elastik klein, 1 St",
+          "url": "https://www.dm.de/p/d/1109728/ebelin-frisierkamm-elastik-klein",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:44:19.424Z",
+          "lastSeenAt": "2026-11-30T21:21:54.190Z",
+          "currentPriceCents": 95,
+          "currentPriceEurCents": 95,
+          "referencePriceCents": 95,
+          "referencePriceEurCents": 95
+        },
+        {
           "countryCode": "HU",
           "shopId": "dm-hu",
           "currency": "HUF",
-          "name": "Aroma folyékony szappan utántöltő, Ginseng &..., 500 ml",
-          "url": "https://www.dm.hu/p/d/3110756/balea-aroma-folyekony-szappan-utantolto-ginseng-green-mandarin",
+          "name": "Elasztikus hajformázó fésű, kicsi, 1 db",
+          "url": "https://www.dm.hu/p/d/1109728/ebelin-elasztikus-hajformazo-fesu-kicsi",
           "isPromo": false,
-          "observedAt": "2026-09-01T12:30:28.210Z",
-          "lastSeenAt": "2026-11-01T15:04:51.921Z",
-          "currentPriceCents": 30900,
-          "currentPriceEurCents": 84,
-          "referencePriceCents": 30900,
-          "referencePriceEurCents": 84
+          "observedAt": "2026-09-01T12:32:11.497Z",
+          "lastSeenAt": "2026-11-30T21:22:00.001Z",
+          "currentPriceCents": 52900,
+          "currentPriceEurCents": 144,
+          "referencePriceCents": 52900,
+          "referencePriceEurCents": 144
         }
       ]
     },
@@ -922,6 +880,71 @@
           "currentPriceEurCents": 78,
           "referencePriceCents": 28900,
           "referencePriceEurCents": 78
+        }
+      ]
+    },
+    {
+      "productId": 3190,
+      "brand": "Balea med",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 159.8,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Šampon za kosu Ultra Sensitive, 250 ml",
+          "url": "https://www.dm.hr/p/d/1569035/balea-med-sampon-za-kosu-ultra-sensitive",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:03:54.638Z",
+          "lastSeenAt": "2026-11-05T12:15:47.698Z",
+          "currentPriceCents": 210,
+          "currentPriceEurCents": 210,
+          "referencePriceCents": 210,
+          "referencePriceEurCents": 210
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Shampoo Ultra Sensitiv, 250 ml",
+          "url": "https://www.dm.at/p/d/1569035/balea-med-shampoo-ultra-sensitiv",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:56:02.008Z",
+          "lastSeenAt": "2026-11-05T12:15:55.225Z",
+          "currentPriceCents": 265,
+          "currentPriceEurCents": 265,
+          "referencePriceCents": 265,
+          "referencePriceEurCents": 265
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Shampoo Ultra Sensitive, 250 ml",
+          "url": "https://www.dm.de/p/d/1569035/balea-med-shampoo-ultra-sensitive",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:16.904Z",
+          "lastSeenAt": "2026-11-05T12:15:56.360Z",
+          "currentPriceCents": 175,
+          "currentPriceEurCents": 175,
+          "referencePriceCents": 175,
+          "referencePriceEurCents": 175
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Ultra szenzitív sampon érzékeny fejbőrre, 250 ml",
+          "url": "https://www.dm.hu/p/d/1569035/balea-med-ultra-szenzitiv-sampon-erzekeny-fejborre",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:41.384Z",
+          "lastSeenAt": "2026-11-05T12:16:03.730Z",
+          "currentPriceCents": 37500,
+          "currentPriceEurCents": 102,
+          "referencePriceCents": 37500,
+          "referencePriceEurCents": 102
         }
       ]
     },
@@ -1038,57 +1061,6 @@
           "currentPriceEurCents": 155,
           "referencePriceCents": 155,
           "referencePriceEurCents": 155
-        }
-      ]
-    },
-    {
-      "productId": 4236,
-      "brand": "LANGHAARMÄDCHEN",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 153.85,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Shampoo Hydrate&Shine, 300 ml",
-          "url": "https://www.dm.at/p/d/3125097/langhaarmaedchen-shampoo-hydrate-und-shine",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:37:10.215Z",
-          "lastSeenAt": "2026-11-01T15:04:38.857Z",
-          "currentPriceCents": 495,
-          "currentPriceEurCents": 495,
-          "referencePriceCents": 495,
-          "referencePriceEurCents": 495
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Shampoo Hydrate & Shine, 300 ml",
-          "url": "https://www.dm.de/p/d/3125097/langhaarmaedchen-shampoo-hydrate-und-shine",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:00.398Z",
-          "lastSeenAt": "2026-11-01T15:04:41.632Z",
-          "currentPriceCents": 495,
-          "currentPriceEurCents": 495,
-          "referencePriceCents": 495,
-          "referencePriceEurCents": 495
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Hidratáló sampon Hydrate & Shine, fénytelen, fakó..., 300 ml",
-          "url": "https://www.dm.hu/p/d/3125097/langhaarmadchen-hidratalo-sampon-hydrate-shine-fenytelen-fako-es-szaraz-hajra",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:07.326Z",
-          "lastSeenAt": "2026-11-01T15:04:51.921Z",
-          "currentPriceCents": 71900,
-          "currentPriceEurCents": 195,
-          "referencePriceCents": 71900,
-          "referencePriceEurCents": 195
         }
       ]
     },
@@ -1385,7 +1357,7 @@
           "currentPriceCents": 9900,
           "currentPriceEurCents": 27,
           "referencePriceCents": 24900,
-          "referencePriceEurCents": 67
+          "referencePriceEurCents": 68
         }
       ]
     },
@@ -1515,43 +1487,6 @@
       ]
     },
     {
-      "productId": 27938,
-      "brand": "Schaebens",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 141.67,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Gesichtsmaske Feuchtigkeit (2 x 5 ml), 10 ml",
-          "url": "https://www.dm.at/p/d/1017127/schaebens-gesichtsmaske-feuchtigkeit-2-x-5-ml",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:08.243Z",
-          "lastSeenAt": "2026-11-01T15:04:38.857Z",
-          "currentPriceCents": 145,
-          "currentPriceEurCents": 145,
-          "referencePriceCents": 145,
-          "referencePriceEurCents": 145
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Gesichtsmaske Feuchtigkeit Sofort-Effekt (2 x 5..., 10 ml",
-          "url": "https://www.dm.de/p/d/1017127/schaebens-gesichtsmaske-feuchtigkeit-sofort-effekt-2-x-5-ml",
-          "isPromo": false,
-          "observedAt": "2026-10-02T14:43:08.651Z",
-          "lastSeenAt": "2026-11-01T15:04:44.297Z",
-          "currentPriceCents": 60,
-          "currentPriceEurCents": 60,
-          "referencePriceCents": 60,
-          "referencePriceEurCents": 60
-        }
-      ]
-    },
-    {
       "productId": 27946,
       "brand": "Schaebens",
       "isCountryExtreme": true,
@@ -1622,6 +1557,71 @@
           "currentPriceEurCents": 60,
           "referencePriceCents": 60,
           "referencePriceEurCents": 60
+        }
+      ]
+    },
+    {
+      "productId": 10196,
+      "brand": "ebelin",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 139.24,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Ovalna masažna četka za kosu od bambusa, 1 kom.",
+          "url": "https://www.dm.hr/p/d/1545643/ebelin-ovalna-masazna-cetka-za-kosu-od-bambusa",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:01.290Z",
+          "lastSeenAt": "2026-11-26T21:27:08.419Z",
+          "currentPriceCents": 795,
+          "currentPriceEurCents": 795,
+          "referencePriceCents": 795,
+          "referencePriceEurCents": 795
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Masažna krtača za lase iz bambusa, 1 kos",
+          "url": "https://www.dm.si/p/d/1545643/ebelin-masazna-krtaca-za-lase-iz-bambusa",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:56.419Z",
+          "lastSeenAt": "2026-11-26T21:27:05.310Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Haarbürste Massage Bambus, 1 St",
+          "url": "https://www.dm.at/p/d/1545643/ebelin-haarbuerste-massage-bambus",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:30.278Z",
+          "lastSeenAt": "2026-11-26T21:27:11.985Z",
+          "currentPriceCents": 945,
+          "currentPriceEurCents": 945,
+          "referencePriceCents": 945,
+          "referencePriceEurCents": 945
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Haarbürste Bambus Massage, 1 St",
+          "url": "https://www.dm.de/p/d/1545643/ebelin-haarbuerste-bambus-massage",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:48.945Z",
+          "lastSeenAt": "2026-11-26T21:27:16.593Z",
+          "currentPriceCents": 845,
+          "currentPriceEurCents": 845,
+          "referencePriceCents": 845,
+          "referencePriceEurCents": 845
         }
       ]
     }

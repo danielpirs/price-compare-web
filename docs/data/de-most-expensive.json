@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-11-30T16:41:07.957Z",
+  "generatedAt": "2026-12-01T23:35:18.216Z",
   "fx": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "rates": {
-      "USD": 1.0894,
-      "JPY": 173.91,
-      "CZK": 24.409,
-      "DKK": 7.4736,
-      "GBP": 0.8349,
-      "HUF": 369.65,
-      "PLN": 4.474,
-      "RON": 5.3445,
-      "SEK": 11.232,
-      "CHF": 0.9153,
+      "USD": 1.0907,
+      "JPY": 174.37,
+      "CZK": 24.357,
+      "DKK": 7.4737,
+      "GBP": 0.83543,
+      "HUF": 368.55,
+      "PLN": 4.4425,
+      "RON": 5.343,
+      "SEK": 11.196,
+      "CHF": 0.9193,
       "ISK": 137.2,
-      "NOK": 10.7135,
-      "TRY": 55.3554,
-      "AUD": 1.6479,
-      "BRL": 6.0563,
-      "CAD": 1.5554,
-      "CNY": 7.2472,
-      "HKD": 8.5326,
-      "IDR": 20038.75,
-      "ILS": 3.6069,
-      "INR": 100.5595,
-      "KRW": 1449.87,
-      "MXN": 21.4597,
-      "MYR": 4.4938,
-      "NZD": 2.007,
-      "PHP": 69.451,
-      "SGD": 1.4071,
-      "THB": 36.925,
-      "ZAR": 19.0111
+      "NOK": 10.6863,
+      "TRY": 55.4438,
+      "AUD": 1.6403,
+      "BRL": 6.0606,
+      "CAD": 1.555,
+      "CNY": 7.2691,
+      "HKD": 8.5486,
+      "IDR": 20026.07,
+      "ILS": 3.5377,
+      "INR": 100.8933,
+      "KRW": 1447.85,
+      "MXN": 21.358,
+      "MYR": 4.5079,
+      "NZD": 2.0037,
+      "PHP": 69.547,
+      "SGD": 1.4085,
+      "THB": 36.904,
+      "ZAR": 18.9137
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -131,7 +131,7 @@
       "productId": 3575,
       "brand": "Visiomax",
       "isCountryExtreme": true,
-      "overallPercentDiff": 127.11,
+      "overallPercentDiff": 126.32,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -186,9 +186,9 @@
           "observedAt": "2026-09-01T12:30:07.326Z",
           "lastSeenAt": "2026-11-18T17:13:25.550Z",
           "currentPriceCents": 104900,
-          "currentPriceEurCents": 284,
+          "currentPriceEurCents": 285,
           "referencePriceCents": 104900,
-          "referencePriceEurCents": 284
+          "referencePriceEurCents": 285
         }
       ]
     },
@@ -390,9 +390,9 @@
           "observedAt": "2026-09-01T12:31:32.921Z",
           "lastSeenAt": "2026-11-05T12:16:05.537Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 297,
+          "currentPriceEurCents": 298,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 297
+          "referencePriceEurCents": 298
         }
       ]
     },
@@ -400,7 +400,7 @@
       "productId": 7641,
       "brand": "alverde NATURKOSMETIK MEN",
       "isCountryExtreme": true,
-      "overallPercentDiff": 93.18,
+      "overallPercentDiff": 91.73,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -441,9 +441,46 @@
           "observedAt": "2026-09-01T12:31:17.754Z",
           "lastSeenAt": "2026-11-27T21:11:50.939Z",
           "currentPriceCents": 48900,
-          "currentPriceEurCents": 132,
+          "currentPriceEurCents": 133,
           "referencePriceCents": 48900,
-          "referencePriceEurCents": 132
+          "referencePriceEurCents": 133
+        }
+      ]
+    },
+    {
+      "productId": 29755,
+      "brand": "dmBio",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 90,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Schoko Lolli Vollmilch, 15 g",
+          "url": "https://www.dm.at/p/d/3048955/dmbio-schoko-lolli-vollmilch",
+          "isPromo": false,
+          "observedAt": "2026-11-30T21:21:48.499Z",
+          "lastSeenAt": "2026-11-30T21:21:48.499Z",
+          "currentPriceCents": 50,
+          "currentPriceEurCents": 50,
+          "referencePriceCents": 50,
+          "referencePriceEurCents": 50
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Vollmilch Schokololly Kürbis, 15 g",
+          "url": "https://www.dm.de/p/d/3048955/dmbio-vollmilch-schokololly-kuerbis",
+          "isPromo": false,
+          "observedAt": "2026-10-01T15:25:56.584Z",
+          "lastSeenAt": "2026-11-30T21:21:57.065Z",
+          "currentPriceCents": 95,
+          "currentPriceEurCents": 95,
+          "referencePriceCents": 95,
+          "referencePriceEurCents": 95
         }
       ]
     },
@@ -618,7 +655,7 @@
       "productId": 41878,
       "brand": "Balea",
       "isCountryExtreme": true,
-      "overallPercentDiff": 82.87,
+      "overallPercentDiff": 82.03,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -673,9 +710,9 @@
           "observedAt": "2026-10-07T15:32:33.137Z",
           "lastSeenAt": "2026-11-06T12:04:33.350Z",
           "currentPriceCents": 79900,
-          "currentPriceEurCents": 216,
+          "currentPriceEurCents": 217,
           "referencePriceCents": 79900,
-          "referencePriceEurCents": 216
+          "referencePriceEurCents": 217
         }
       ]
     },
@@ -885,6 +922,43 @@
           "isPromo": false,
           "observedAt": "2026-08-31T20:41:03.605Z",
           "lastSeenAt": "2026-11-23T20:09:14.475Z",
+          "currentPriceCents": 495,
+          "currentPriceEurCents": 495,
+          "referencePriceCents": 495,
+          "referencePriceEurCents": 495
+        }
+      ]
+    },
+    {
+      "productId": 2730,
+      "brand": "ebelin",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 67.8,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Trak za privzdigovanje prsi - bež, 5 m",
+          "url": "https://www.dm.si/p/d/3086302/ebelin-trak-za-privzdigovanje-prsi-bez",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:59.311Z",
+          "lastSeenAt": "2026-11-30T21:21:43.394Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Brusttape beige, 5 m",
+          "url": "https://www.dm.de/p/d/3086302/ebelin-brusttape-beige",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:56.477Z",
+          "lastSeenAt": "2026-11-30T21:21:57.065Z",
           "currentPriceCents": 495,
           "currentPriceEurCents": 495,
           "referencePriceCents": 495,
@@ -1271,7 +1345,7 @@
       "productId": 57534,
       "brand": "WILKINSON SWORD",
       "isCountryExtreme": true,
-      "overallPercentDiff": 58.7,
+      "overallPercentDiff": 58.07,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1284,9 +1358,9 @@
           "observedAt": "2026-09-01T12:31:07.865Z",
           "lastSeenAt": "2026-11-20T16:56:35.048Z",
           "currentPriceCents": 278500,
-          "currentPriceEurCents": 753,
+          "currentPriceEurCents": 756,
           "referencePriceCents": 278500,
-          "referencePriceEurCents": 753
+          "referencePriceEurCents": 756
         },
         {
           "countryCode": "DE",
@@ -1338,108 +1412,6 @@
           "currentPriceEurCents": 2995,
           "referencePriceCents": 2995,
           "referencePriceEurCents": 2995
-        }
-      ]
-    },
-    {
-      "productId": 17954,
-      "brand": "Ritex",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 56.18,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "BIO lubrikant, 50 ml",
-          "url": "https://www.dm.si/p/d/1426264/ritex-bio-lubrikant",
-          "isPromo": false,
-          "observedAt": "2026-09-28T16:44:03.713Z",
-          "lastSeenAt": "2026-11-27T21:11:33.827Z",
-          "currentPriceCents": 445,
-          "currentPriceEurCents": 445,
-          "referencePriceCents": 445,
-          "referencePriceEurCents": 445
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "BIO Gleitgel, 50 ml",
-          "url": "https://www.dm.de/p/d/1426264/ritex-bio-gleitgel",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:43:25.833Z",
-          "lastSeenAt": "2026-11-27T21:11:46.091Z",
-          "currentPriceCents": 695,
-          "currentPriceEurCents": 695,
-          "referencePriceCents": 695,
-          "referencePriceEurCents": 695
-        }
-      ]
-    },
-    {
-      "productId": 9581,
-      "brand": "Balea MEN",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 56.08,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Balzam za nego kože po britju ULTRA SENSITIVE, 100 ml",
-          "url": "https://www.dm.si/p/d/1626208/balea-men-balzam-za-nego-koze-po-britju-ultra-sensitive",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:25.774Z",
-          "lastSeenAt": "2026-11-03T11:53:39.659Z",
-          "currentPriceCents": 225,
-          "currentPriceEurCents": 225,
-          "referencePriceCents": 225,
-          "referencePriceEurCents": 225
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "After Shave Balsam Ultra Sensitive, 100 ml",
-          "url": "https://www.dm.at/p/d/1626208/balea-men-after-shave-balsam-ultra-sensitive",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:09.884Z",
-          "lastSeenAt": "2026-11-03T11:53:51.823Z",
-          "currentPriceCents": 285,
-          "currentPriceEurCents": 285,
-          "referencePriceCents": 285,
-          "referencePriceEurCents": 285
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "After Shave Balsam Ultra Sensitive, 100 ml",
-          "url": "https://www.dm.de/p/d/1626208/balea-men-after-shave-balsam-ultra-sensitive",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:08.108Z",
-          "lastSeenAt": "2026-11-03T11:54:09.342Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Ultra szenzitív after shave balzsam nagyon..., 100 ml",
-          "url": "https://www.dm.hu/p/d/1626208/balea-men-ultra-szenzitiv-after-shave-balzsam-nagyon-erzekeny-borre",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:05.211Z",
-          "lastSeenAt": "2026-11-03T11:54:12.279Z",
-          "currentPriceCents": 69900,
-          "currentPriceEurCents": 189,
-          "referencePriceCents": 69900,
-          "referencePriceEurCents": 189
         }
       ]
     }

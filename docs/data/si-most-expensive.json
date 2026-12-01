@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-11-30T16:41:07.957Z",
+  "generatedAt": "2026-12-01T23:35:18.216Z",
   "fx": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "rates": {
-      "USD": 1.0894,
-      "JPY": 173.91,
-      "CZK": 24.409,
-      "DKK": 7.4736,
-      "GBP": 0.8349,
-      "HUF": 369.65,
-      "PLN": 4.474,
-      "RON": 5.3445,
-      "SEK": 11.232,
-      "CHF": 0.9153,
+      "USD": 1.0907,
+      "JPY": 174.37,
+      "CZK": 24.357,
+      "DKK": 7.4737,
+      "GBP": 0.83543,
+      "HUF": 368.55,
+      "PLN": 4.4425,
+      "RON": 5.343,
+      "SEK": 11.196,
+      "CHF": 0.9193,
       "ISK": 137.2,
-      "NOK": 10.7135,
-      "TRY": 55.3554,
-      "AUD": 1.6479,
-      "BRL": 6.0563,
-      "CAD": 1.5554,
-      "CNY": 7.2472,
-      "HKD": 8.5326,
-      "IDR": 20038.75,
-      "ILS": 3.6069,
-      "INR": 100.5595,
-      "KRW": 1449.87,
-      "MXN": 21.4597,
-      "MYR": 4.4938,
-      "NZD": 2.007,
-      "PHP": 69.451,
-      "SGD": 1.4071,
-      "THB": 36.925,
-      "ZAR": 19.0111
+      "NOK": 10.6863,
+      "TRY": 55.4438,
+      "AUD": 1.6403,
+      "BRL": 6.0606,
+      "CAD": 1.555,
+      "CNY": 7.2691,
+      "HKD": 8.5486,
+      "IDR": 20026.07,
+      "ILS": 3.5377,
+      "INR": 100.8933,
+      "KRW": 1447.85,
+      "MXN": 21.358,
+      "MYR": 4.5079,
+      "NZD": 2.0037,
+      "PHP": 69.547,
+      "SGD": 1.4085,
+      "THB": 36.904,
+      "ZAR": 18.9137
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -200,9 +200,9 @@
           "observedAt": "2026-09-01T12:30:17.495Z",
           "lastSeenAt": "2026-11-27T21:11:52.608Z",
           "currentPriceCents": 89900,
-          "currentPriceEurCents": 243,
+          "currentPriceEurCents": 244,
           "referencePriceCents": 89900,
-          "referencePriceEurCents": 243
+          "referencePriceEurCents": 244
         }
       ]
     },
@@ -600,7 +600,7 @@
       "productId": 7970,
       "brand": "Gillette Venus",
       "isCountryExtreme": true,
-      "overallPercentDiff": 157.04,
+      "overallPercentDiff": 156.55,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -641,9 +641,9 @@
           "observedAt": "2026-09-01T12:30:13.724Z",
           "lastSeenAt": "2026-11-08T15:09:24.786Z",
           "currentPriceCents": 196900,
-          "currentPriceEurCents": 533,
+          "currentPriceEurCents": 534,
           "referencePriceCents": 196900,
-          "referencePriceEurCents": 533
+          "referencePriceEurCents": 534
         }
       ]
     },
@@ -651,7 +651,7 @@
       "productId": 7293,
       "brand": "BIC",
       "isCountryExtreme": true,
-      "overallPercentDiff": 153.66,
+      "overallPercentDiff": 152.43,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -706,9 +706,9 @@
           "observedAt": "2026-09-01T12:32:59.257Z",
           "lastSeenAt": "2026-11-29T13:18:55.086Z",
           "currentPriceCents": 75900,
-          "currentPriceEurCents": 205,
+          "currentPriceEurCents": 206,
           "referencePriceCents": 75900,
-          "referencePriceEurCents": 205
+          "referencePriceEurCents": 206
         }
       ]
     },
@@ -753,7 +753,7 @@
       "productId": 1190,
       "brand": "Balea PROFESSIONAL",
       "isCountryExtreme": true,
-      "overallPercentDiff": 148.25,
+      "overallPercentDiff": 146.53,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -782,7 +782,58 @@
           "currentPriceCents": 29900,
           "currentPriceEurCents": 81,
           "referencePriceCents": 52900,
-          "referencePriceEurCents": 143
+          "referencePriceEurCents": 144
+        }
+      ]
+    },
+    {
+      "productId": 10884,
+      "brand": "WILKINSON SWORD",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 145.34,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Extra 2 Beauty jednokratni brijač, 7 kom.",
+          "url": "https://www.dm.hr/p/d/2030477/wilkinson-sword-extra-2-beauty-jednokratni-brijac",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:04.766Z",
+          "lastSeenAt": "2026-11-29T13:18:39.833Z",
+          "currentPriceCents": 350,
+          "currentPriceEurCents": 350,
+          "referencePriceCents": 350,
+          "referencePriceEurCents": 350
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Damski brivnik za enkratno uporabo Extra2 My..., 7 kos",
+          "url": "https://www.dm.si/p/d/2030477/wilkinson-sword-damski-brivnik-za-enkratno-uporabo-extra2-my-intuition",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:06.418Z",
+          "lastSeenAt": "2026-11-29T13:18:33.729Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Eldobható borotva Xtra 2 My Intuition Essentials, 5 db",
+          "url": "https://www.dm.hu/p/d/2030477/wilkinson-sword-eldobhato-borotva-xtra-2-my-intuition-essentials",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:45.278Z",
+          "lastSeenAt": "2026-11-29T13:18:55.086Z",
+          "currentPriceCents": 59500,
+          "currentPriceEurCents": 161,
+          "referencePriceCents": 59500,
+          "referencePriceEurCents": 161
         }
       ]
     },
@@ -790,7 +841,7 @@
       "productId": 7521,
       "brand": "Balea MEN",
       "isCountryExtreme": true,
-      "overallPercentDiff": 146.67,
+      "overallPercentDiff": 143.42,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -859,60 +910,60 @@
           "observedAt": "2026-09-01T12:32:02.558Z",
           "lastSeenAt": "2026-11-04T12:04:38.957Z",
           "currentPriceCents": 27900,
-          "currentPriceEurCents": 75,
+          "currentPriceEurCents": 76,
           "referencePriceCents": 27900,
-          "referencePriceEurCents": 75
+          "referencePriceEurCents": 76
         }
       ]
     },
     {
-      "productId": 10884,
-      "brand": "WILKINSON SWORD",
+      "productId": 16676,
+      "brand": "bruno banani",
       "isCountryExtreme": true,
-      "overallPercentDiff": 145.34,
+      "overallPercentDiff": 142.79,
       "gapToExtremePercent": 0,
       "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Extra 2 Beauty jednokratni brijač, 7 kom.",
-          "url": "https://www.dm.hr/p/d/2030477/wilkinson-sword-extra-2-beauty-jednokratni-brijac",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:04.766Z",
-          "lastSeenAt": "2026-11-29T13:18:39.833Z",
-          "currentPriceCents": 350,
-          "currentPriceEurCents": 350,
-          "referencePriceCents": 350,
-          "referencePriceEurCents": 350
-        },
         {
           "countryCode": "SI",
           "shopId": "dm-si",
           "currency": "EUR",
-          "name": "Damski brivnik za enkratno uporabo Extra2 My..., 7 kos",
-          "url": "https://www.dm.si/p/d/2030477/wilkinson-sword-damski-brivnik-za-enkratno-uporabo-extra2-my-intuition",
+          "name": "Toaletna voda za ženske Sunset Blossom, 30 ml",
+          "url": "https://www.dm.si/p/d/3059217/bruno-banani-toaletna-voda-za-zenske-sunset-blossom",
           "isPromo": false,
-          "observedAt": "2026-08-30T22:35:06.418Z",
-          "lastSeenAt": "2026-11-29T13:18:33.729Z",
-          "currentPriceCents": 395,
-          "currentPriceEurCents": 395,
-          "referencePriceCents": 395,
-          "referencePriceEurCents": 395
+          "observedAt": "2026-10-24T12:39:06.301Z",
+          "lastSeenAt": "2026-11-23T20:09:03.595Z",
+          "currentPriceCents": 2610,
+          "currentPriceEurCents": 2610,
+          "referencePriceCents": 2610,
+          "referencePriceEurCents": 2610
         },
         {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Eldobható borotva Xtra 2 My Intuition Essentials, 5 db",
-          "url": "https://www.dm.hu/p/d/2030477/wilkinson-sword-eldobhato-borotva-xtra-2-my-intuition-essentials",
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Eau de Toilette Sunset Blossom, 30 ml",
+          "url": "https://www.dm.at/p/d/3059217/bruno-banani-eau-de-toilette-sunset-blossom",
           "isPromo": false,
-          "observedAt": "2026-09-01T12:30:45.278Z",
-          "lastSeenAt": "2026-11-29T13:18:55.086Z",
-          "currentPriceCents": 59500,
-          "currentPriceEurCents": 161,
-          "referencePriceCents": 59500,
-          "referencePriceEurCents": 161
+          "observedAt": "2026-11-23T20:09:19.025Z",
+          "lastSeenAt": "2026-11-23T20:09:19.025Z",
+          "currentPriceCents": 1395,
+          "currentPriceEurCents": 1395,
+          "referencePriceCents": 1395,
+          "referencePriceEurCents": 1395
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Sunset Blossom Eau de Toilette Damen, 30 ml",
+          "url": "https://www.dm.de/p/d/3059217/bruno-banani-sunset-blossom-eau-de-toilette-damen",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:43:17.685Z",
+          "lastSeenAt": "2026-11-23T20:09:14.475Z",
+          "currentPriceCents": 1075,
+          "currentPriceEurCents": 1075,
+          "referencePriceCents": 1075,
+          "referencePriceEurCents": 1075
         }
       ]
     },
@@ -920,7 +971,7 @@
       "productId": 6347,
       "brand": "ebelin",
       "isCountryExtreme": true,
-      "overallPercentDiff": 143.83,
+      "overallPercentDiff": 142.33,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -989,60 +1040,9 @@
           "observedAt": "2026-09-01T12:30:55.609Z",
           "lastSeenAt": "2026-11-28T16:50:41.608Z",
           "currentPriceCents": 59900,
-          "currentPriceEurCents": 162,
+          "currentPriceEurCents": 163,
           "referencePriceCents": 59900,
-          "referencePriceEurCents": 162
-        }
-      ]
-    },
-    {
-      "productId": 16676,
-      "brand": "bruno banani",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 142.79,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Toaletna voda za ženske Sunset Blossom, 30 ml",
-          "url": "https://www.dm.si/p/d/3059217/bruno-banani-toaletna-voda-za-zenske-sunset-blossom",
-          "isPromo": false,
-          "observedAt": "2026-10-24T12:39:06.301Z",
-          "lastSeenAt": "2026-11-23T20:09:03.595Z",
-          "currentPriceCents": 2610,
-          "currentPriceEurCents": 2610,
-          "referencePriceCents": 2610,
-          "referencePriceEurCents": 2610
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Eau de Toilette Sunset Blossom, 30 ml",
-          "url": "https://www.dm.at/p/d/3059217/bruno-banani-eau-de-toilette-sunset-blossom",
-          "isPromo": false,
-          "observedAt": "2026-11-23T20:09:19.025Z",
-          "lastSeenAt": "2026-11-23T20:09:19.025Z",
-          "currentPriceCents": 1395,
-          "currentPriceEurCents": 1395,
-          "referencePriceCents": 1395,
-          "referencePriceEurCents": 1395
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Sunset Blossom Eau de Toilette Damen, 30 ml",
-          "url": "https://www.dm.de/p/d/3059217/bruno-banani-sunset-blossom-eau-de-toilette-damen",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:43:17.685Z",
-          "lastSeenAt": "2026-11-23T20:09:14.475Z",
-          "currentPriceCents": 1075,
-          "currentPriceEurCents": 1075,
-          "referencePriceCents": 1075,
-          "referencePriceEurCents": 1075
+          "referencePriceEurCents": 163
         }
       ]
     },
@@ -1156,9 +1156,9 @@
           "observedAt": "2026-10-19T15:34:35.501Z",
           "lastSeenAt": "2026-11-18T17:13:25.550Z",
           "currentPriceCents": 599900,
-          "currentPriceEurCents": 1623,
+          "currentPriceEurCents": 1628,
           "referencePriceCents": 599900,
-          "referencePriceEurCents": 1623
+          "referencePriceEurCents": 1628
         },
         {
           "countryCode": "SI",
@@ -1277,9 +1277,9 @@
           "observedAt": "2026-09-01T12:30:45.278Z",
           "lastSeenAt": "2026-11-18T17:13:27.543Z",
           "currentPriceCents": 119900,
-          "currentPriceEurCents": 324,
+          "currentPriceEurCents": 325,
           "referencePriceCents": 119900,
-          "referencePriceEurCents": 324
+          "referencePriceEurCents": 325
         }
       ]
     },
@@ -1324,7 +1324,7 @@
       "productId": 17313,
       "brand": "Gillette Venus",
       "isCountryExtreme": true,
-      "overallPercentDiff": 134.91,
+      "overallPercentDiff": 134.29,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1351,9 +1351,46 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-11-05T12:16:05.537Z",
           "currentPriceCents": 140900,
-          "currentPriceEurCents": 381,
+          "currentPriceEurCents": 382,
           "referencePriceCents": 140900,
-          "referencePriceEurCents": 381
+          "referencePriceEurCents": 382
+        }
+      ]
+    },
+    {
+      "productId": 9815,
+      "brand": "MAX FACTOR",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 131.78,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Rdečilo za lica Creme Puff 05 Lovely Pink, 1,5 g",
+          "url": "https://www.dm.si/p/d/1569822/max-factor-rdecilo-za-lica-creme-puff-05-lovely-pink",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:08.864Z",
+          "lastSeenAt": "2026-11-19T12:58:01.289Z",
+          "currentPriceCents": 1495,
+          "currentPriceEurCents": 1495,
+          "referencePriceCents": 1495,
+          "referencePriceEurCents": 1495
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Blush Facefinity 05 Lovely Pink, 1,5 g",
+          "url": "https://www.dm.de/p/d/1569822/max-factor-blush-facefinity-05-lovely-pink",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:48.945Z",
+          "lastSeenAt": "2026-11-19T12:58:10.608Z",
+          "currentPriceCents": 645,
+          "currentPriceEurCents": 645,
+          "referencePriceCents": 645,
+          "referencePriceEurCents": 645
         }
       ]
     },
@@ -1361,7 +1398,7 @@
       "productId": 11353,
       "brand": "BIC",
       "isCountryExtreme": true,
-      "overallPercentDiff": 132.19,
+      "overallPercentDiff": 131.53,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1402,46 +1439,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-11-27T21:11:52.608Z",
           "currentPriceCents": 129900,
-          "currentPriceEurCents": 351,
+          "currentPriceEurCents": 352,
           "referencePriceCents": 129900,
-          "referencePriceEurCents": 351
-        }
-      ]
-    },
-    {
-      "productId": 9815,
-      "brand": "MAX FACTOR",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 131.78,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Rdečilo za lica Creme Puff 05 Lovely Pink, 1,5 g",
-          "url": "https://www.dm.si/p/d/1569822/max-factor-rdecilo-za-lica-creme-puff-05-lovely-pink",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:08.864Z",
-          "lastSeenAt": "2026-11-19T12:58:01.289Z",
-          "currentPriceCents": 1495,
-          "currentPriceEurCents": 1495,
-          "referencePriceCents": 1495,
-          "referencePriceEurCents": 1495
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Blush Facefinity 05 Lovely Pink, 1,5 g",
-          "url": "https://www.dm.de/p/d/1569822/max-factor-blush-facefinity-05-lovely-pink",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:48.945Z",
-          "lastSeenAt": "2026-11-19T12:58:10.608Z",
-          "currentPriceCents": 645,
-          "currentPriceEurCents": 645,
-          "referencePriceCents": 645,
-          "referencePriceEurCents": 645
+          "referencePriceEurCents": 352
         }
       ]
     },
@@ -1511,6 +1511,71 @@
       ]
     },
     {
+      "productId": 1387,
+      "brand": "Profissimo",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 129.41,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Ščetka za čiščenje WC školjke, več različic, 1 kos",
+          "url": "https://www.dm.si/p/d/3070015/profissimo-scetka-za-ciscenje-wc-skoljke-vec-razlicic",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:51:49.097Z",
+          "lastSeenAt": "2026-11-30T21:21:40.786Z",
+          "currentPriceCents": 195,
+          "currentPriceEurCents": 195,
+          "referencePriceCents": 195,
+          "referencePriceEurCents": 195
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Četka za WC, više vrsta, 1 kom.",
+          "url": "https://www.dm.hr/p/d/3070015/profissimo-cetka-za-wc-vise-vrsta",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:39.340Z",
+          "lastSeenAt": "2026-11-30T21:21:44.792Z",
+          "currentPriceCents": 125,
+          "currentPriceEurCents": 125,
+          "referencePriceCents": 125,
+          "referencePriceEurCents": 125
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "WC-Bürste grau/creme, 1 St",
+          "url": "https://www.dm.de/p/d/3070015/profissimo-wc-buerste-grau-creme",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:45.137Z",
+          "lastSeenAt": "2026-11-30T21:21:52.516Z",
+          "currentPriceCents": 85,
+          "currentPriceEurCents": 85,
+          "referencePriceCents": 85,
+          "referencePriceEurCents": 85
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "WC-tisztító kefe peremtisztító résszel, többféle, 1 db",
+          "url": "https://www.dm.hu/p/d/3070015/profissimo-wc-tisztito-kefe-peremtisztito-resszel-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:07.099Z",
+          "lastSeenAt": "2026-11-30T21:22:00.001Z",
+          "currentPriceCents": 59900,
+          "currentPriceEurCents": 163,
+          "referencePriceCents": 59900,
+          "referencePriceEurCents": 163
+        }
+      ]
+    },
+    {
       "productId": 9928,
       "brand": "Old Spice",
       "isCountryExtreme": true,
@@ -1569,9 +1634,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-11-20T16:56:33.557Z",
           "currentPriceCents": 339900,
-          "currentPriceEurCents": 920,
+          "currentPriceEurCents": 922,
           "referencePriceCents": 339900,
-          "referencePriceEurCents": 920
+          "referencePriceEurCents": 922
         }
       ]
     },
@@ -1767,85 +1832,6 @@
           "currentPriceEurCents": 175,
           "referencePriceCents": 175,
           "referencePriceEurCents": 175
-        }
-      ]
-    },
-    {
-      "productId": 6566,
-      "brand": "Dontodent",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 120,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Konac za zube Sensitive Floss, 50 m",
-          "url": "https://www.dm.hr/p/d/1301879/dontodent-konac-za-zube-sensitive-floss",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:38.262Z",
-          "lastSeenAt": "2026-11-09T18:43:47.165Z",
-          "currentPriceCents": 115,
-          "currentPriceEurCents": 115,
-          "referencePriceCents": 115,
-          "referencePriceEurCents": 115
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Zobna nitka SENSITIVE FLOSS z aromo mete, 50 m",
-          "url": "https://www.dm.si/p/d/1301879/dontodent-zobna-nitka-sensitive-floss-z-aromo-mete",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:17.085Z",
-          "lastSeenAt": "2026-11-09T18:43:50.198Z",
-          "currentPriceCents": 165,
-          "currentPriceEurCents": 165,
-          "referencePriceCents": 165,
-          "referencePriceEurCents": 165
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Zahnseide sensitive Floss, 50 m",
-          "url": "https://www.dm.at/p/d/1301879/dontodent-zahnseide-sensitive-floss",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:56.392Z",
-          "lastSeenAt": "2026-11-09T18:43:54.058Z",
-          "currentPriceCents": 115,
-          "currentPriceEurCents": 115,
-          "referencePriceCents": 115,
-          "referencePriceEurCents": 115
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Zahnseide sensitive Floss, 1 St",
-          "url": "https://www.dm.de/p/d/1301879/dontodent-zahnseide-sensitive-floss",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:34.304Z",
-          "lastSeenAt": "2026-11-09T18:44:01.162Z",
-          "currentPriceCents": 75,
-          "currentPriceEurCents": 75,
-          "referencePriceCents": 75,
-          "referencePriceEurCents": 75
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Szenzitív, táguló fogselyem, mentaaromával, 50 m, 1 db",
-          "url": "https://www.dm.hu/p/d/1301879/dontodent-szenzitiv-tagulo-fogselyem-mentaaromaval-50-m",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:41.384Z",
-          "lastSeenAt": "2026-11-09T18:44:06.381Z",
-          "currentPriceCents": 52900,
-          "currentPriceEurCents": 143,
-          "referencePriceCents": 52900,
-          "referencePriceEurCents": 143
         }
       ]
     }

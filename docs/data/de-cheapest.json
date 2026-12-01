@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-11-30T16:41:07.957Z",
+  "generatedAt": "2026-12-01T23:35:18.216Z",
   "fx": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "rates": {
-      "USD": 1.0894,
-      "JPY": 173.91,
-      "CZK": 24.409,
-      "DKK": 7.4736,
-      "GBP": 0.8349,
-      "HUF": 369.65,
-      "PLN": 4.474,
-      "RON": 5.3445,
-      "SEK": 11.232,
-      "CHF": 0.9153,
+      "USD": 1.0907,
+      "JPY": 174.37,
+      "CZK": 24.357,
+      "DKK": 7.4737,
+      "GBP": 0.83543,
+      "HUF": 368.55,
+      "PLN": 4.4425,
+      "RON": 5.343,
+      "SEK": 11.196,
+      "CHF": 0.9193,
       "ISK": 137.2,
-      "NOK": 10.7135,
-      "TRY": 55.3554,
-      "AUD": 1.6479,
-      "BRL": 6.0563,
-      "CAD": 1.5554,
-      "CNY": 7.2472,
-      "HKD": 8.5326,
-      "IDR": 20038.75,
-      "ILS": 3.6069,
-      "INR": 100.5595,
-      "KRW": 1449.87,
-      "MXN": 21.4597,
-      "MYR": 4.4938,
-      "NZD": 2.007,
-      "PHP": 69.451,
-      "SGD": 1.4071,
-      "THB": 36.925,
-      "ZAR": 19.0111
+      "NOK": 10.6863,
+      "TRY": 55.4438,
+      "AUD": 1.6403,
+      "BRL": 6.0606,
+      "CAD": 1.555,
+      "CNY": 7.2691,
+      "HKD": 8.5486,
+      "IDR": 20026.07,
+      "ILS": 3.5377,
+      "INR": 100.8933,
+      "KRW": 1447.85,
+      "MXN": 21.358,
+      "MYR": 4.5079,
+      "NZD": 2.0037,
+      "PHP": 69.547,
+      "SGD": 1.4085,
+      "THB": 36.904,
+      "ZAR": 18.9137
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -98,9 +98,9 @@
           "observedAt": "2026-09-01T12:32:16.800Z",
           "lastSeenAt": "2026-11-13T12:09:04.712Z",
           "currentPriceCents": 69900,
-          "currentPriceEurCents": 189,
+          "currentPriceEurCents": 190,
           "referencePriceCents": 69900,
-          "referencePriceEurCents": 189
+          "referencePriceEurCents": 190
         }
       ]
     },
@@ -156,10 +156,89 @@
       ]
     },
     {
+      "productId": 15471,
+      "brand": "Balea",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 225.33,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Koncentrat s hialuronom, 7 kos",
+          "url": "https://www.dm.si/p/d/1708626/balea-koncentrat-s-hialuronom",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:42.628Z",
+          "lastSeenAt": "2026-11-30T21:21:40.786Z",
+          "currentPriceCents": 135,
+          "currentPriceEurCents": 135,
+          "referencePriceCents": 135,
+          "referencePriceEurCents": 135
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Konzentrat Hyaluron, 7 St",
+          "url": "https://www.dm.at/p/d/1708626/balea-konzentrat-hyaluron",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:45.712Z",
+          "lastSeenAt": "2026-11-30T21:21:51.475Z",
+          "currentPriceCents": 145,
+          "currentPriceEurCents": 145,
+          "referencePriceCents": 145,
+          "referencePriceEurCents": 145
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Hyaluron Konzentrat, 7 St",
+          "url": "https://www.dm.de/p/d/1708626/balea-hyaluron-konzentrat",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:43:17.685Z",
+          "lastSeenAt": "2026-11-30T21:21:55.591Z",
+          "currentPriceCents": 75,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 75,
+          "referencePriceEurCents": 75
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Hidratáló koncentrátum hialuronnal 7 db kapszula..., 7 db",
+          "url": "https://www.dm.hu/p/d/1708626/balea-hidratalo-koncentratum-hialuronnal-7-db-kapszula-7-alkalomra",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:37.751Z",
+          "lastSeenAt": "2026-11-30T21:22:00.001Z",
+          "currentPriceCents": 89900,
+          "currentPriceEurCents": 244,
+          "referencePriceCents": 89900,
+          "referencePriceEurCents": 244
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Koncentrat za hidrataciju s hijaluronom, 7 kom.",
+          "url": "https://www.dm.hr/p/d/1708626/balea-koncentrat-za-hidrataciju-s-hijaluronom",
+          "isPromo": false,
+          "observedAt": "2026-10-01T15:25:53.408Z",
+          "lastSeenAt": "2026-11-30T21:21:44.792Z",
+          "currentPriceCents": 115,
+          "currentPriceEurCents": 115,
+          "referencePriceCents": 115,
+          "referencePriceEurCents": 115
+        }
+      ]
+    },
+    {
       "productId": 7017,
       "brand": "Balea",
       "isCountryExtreme": true,
-      "overallPercentDiff": 217.65,
+      "overallPercentDiff": 218.82,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -228,9 +307,9 @@
           "observedAt": "2026-09-01T12:31:46.773Z",
           "lastSeenAt": "2026-11-23T20:09:23.543Z",
           "currentPriceCents": 99900,
-          "currentPriceEurCents": 270,
+          "currentPriceEurCents": 271,
           "referencePriceCents": 99900,
-          "referencePriceEurCents": 270
+          "referencePriceEurCents": 271
         }
       ]
     },
@@ -238,7 +317,7 @@
       "productId": 10916,
       "brand": "Denkmit",
       "isCountryExtreme": true,
-      "overallPercentDiff": 217.65,
+      "overallPercentDiff": 218.82,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -307,9 +386,9 @@
           "observedAt": "2026-09-01T12:32:54.339Z",
           "lastSeenAt": "2026-11-16T18:29:00.372Z",
           "currentPriceCents": 99900,
-          "currentPriceEurCents": 270,
+          "currentPriceEurCents": 271,
           "referencePriceCents": 99900,
-          "referencePriceEurCents": 270
+          "referencePriceEurCents": 271
         }
       ]
     },
@@ -386,9 +465,46 @@
           "observedAt": "2026-10-18T12:36:09.737Z",
           "lastSeenAt": "2026-11-17T13:18:13.918Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 811,
+          "currentPriceEurCents": 814,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 811
+          "referencePriceEurCents": 814
+        }
+      ]
+    },
+    {
+      "productId": 27426,
+      "brand": "4711",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 213.48,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Deo Zerstäuber Echt Kölnisch Wasser, 75 ml",
+          "url": "https://www.dm.at/p/d/1015890/4711-deo-zerstaeuber-echt-koelnisch-wasser",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:01.644Z",
+          "lastSeenAt": "2026-11-30T21:21:49.934Z",
+          "currentPriceCents": 1395,
+          "currentPriceEurCents": 1395,
+          "referencePriceCents": 1395,
+          "referencePriceEurCents": 1395
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Deo Naturalspray Echt Kölnisch Wasser, 75 ml",
+          "url": "https://www.dm.de/p/d/1015890/4711-deo-naturalspray-echt-koelnisch-wasser",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:43:05.412Z",
+          "lastSeenAt": "2026-11-30T21:21:57.065Z",
+          "currentPriceCents": 445,
+          "currentPriceEurCents": 445,
+          "referencePriceCents": 445,
+          "referencePriceEurCents": 445
         }
       ]
     },
@@ -592,71 +708,6 @@
       ]
     },
     {
-      "productId": 1643,
-      "brand": "Denkmit",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 200,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Maramice za dezinfekciju, 15 kom.",
-          "url": "https://www.dm.hr/p/d/1291053/denkmit-maramice-za-dezinfekciju",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:53:35.169Z",
-          "lastSeenAt": "2026-11-01T15:04:32.808Z",
-          "currentPriceCents": 95,
-          "currentPriceEurCents": 95,
-          "referencePriceCents": 95,
-          "referencePriceEurCents": 95
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Desinfektionstücher, 15 St",
-          "url": "https://www.dm.at/p/d/1291053/denkmit-desinfektionstuecher",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:36.315Z",
-          "lastSeenAt": "2026-11-01T15:04:38.857Z",
-          "currentPriceCents": 225,
-          "currentPriceEurCents": 225,
-          "referencePriceCents": 225,
-          "referencePriceEurCents": 225
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Desinfektionstücher, Reisegröße, 15 St",
-          "url": "https://www.dm.de/p/d/1291053/denkmit-desinfektionstuecher-reisegroesse",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:59.460Z",
-          "lastSeenAt": "2026-11-01T15:04:46.135Z",
-          "currentPriceCents": 75,
-          "currentPriceEurCents": 75,
-          "referencePriceCents": 75,
-          "referencePriceEurCents": 75
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Fertőtlenítő kendő, 15 db",
-          "url": "https://www.dm.hu/p/d/1291053/denkmit-fertotlenito-kendo",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:05.211Z",
-          "lastSeenAt": "2026-11-01T15:04:50.279Z",
-          "currentPriceCents": 49900,
-          "currentPriceEurCents": 135,
-          "referencePriceCents": 49900,
-          "referencePriceEurCents": 135
-        }
-      ]
-    },
-    {
       "productId": 40360,
       "brand": "Balea",
       "isCountryExtreme": true,
@@ -729,9 +780,9 @@
           "observedAt": "2026-11-28T16:50:38.943Z",
           "lastSeenAt": "2026-11-28T16:50:38.943Z",
           "currentPriceCents": 27900,
-          "currentPriceEurCents": 75,
+          "currentPriceEurCents": 76,
           "referencePriceCents": 27900,
-          "referencePriceEurCents": 75
+          "referencePriceEurCents": 76
         }
       ]
     },
@@ -739,7 +790,7 @@
       "productId": 5206,
       "brand": "Profissimo",
       "isCountryExtreme": true,
-      "overallPercentDiff": 190.77,
+      "overallPercentDiff": 192.31,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -780,9 +831,9 @@
           "observedAt": "2026-09-01T12:29:59.422Z",
           "lastSeenAt": "2026-11-24T19:29:23.149Z",
           "currentPriceCents": 69900,
-          "currentPriceEurCents": 189,
+          "currentPriceEurCents": 190,
           "referencePriceCents": 69900,
-          "referencePriceEurCents": 189
+          "referencePriceEurCents": 190
         },
         {
           "countryCode": "AT",
@@ -841,7 +892,7 @@
       "productId": 5271,
       "brand": "Balea",
       "isCountryExtreme": true,
-      "overallPercentDiff": 185.88,
+      "overallPercentDiff": 187.06,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -910,9 +961,88 @@
           "observedAt": "2026-09-01T12:32:16.800Z",
           "lastSeenAt": "2026-11-10T12:35:05.271Z",
           "currentPriceCents": 89900,
-          "currentPriceEurCents": 243,
+          "currentPriceEurCents": 244,
           "referencePriceCents": 89900,
-          "referencePriceEurCents": 243
+          "referencePriceEurCents": 244
+        }
+      ]
+    },
+    {
+      "productId": 7733,
+      "brand": "Balea",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 187.06,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Koncentrat s vitaminom C, 7 kom.",
+          "url": "https://www.dm.hr/p/d/1618811/balea-koncentrat-s-vitaminom-c",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:45.205Z",
+          "lastSeenAt": "2026-11-30T21:21:47.504Z",
+          "currentPriceCents": 115,
+          "currentPriceEurCents": 115,
+          "referencePriceCents": 115,
+          "referencePriceEurCents": 115
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Koncentrat za nego obraza z vitaminom C, 7 kos",
+          "url": "https://www.dm.si/p/d/1618811/balea-koncentrat-za-nego-obraza-z-vitaminom-c",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:52.544Z",
+          "lastSeenAt": "2026-11-30T21:21:40.786Z",
+          "currentPriceCents": 135,
+          "currentPriceEurCents": 135,
+          "referencePriceCents": 135,
+          "referencePriceEurCents": 135
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Vitamin C Konzentrat, 7 St",
+          "url": "https://www.dm.at/p/d/1618811/balea-vitamin-c-konzentrat",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:49.054Z",
+          "lastSeenAt": "2026-11-30T21:21:51.475Z",
+          "currentPriceCents": 145,
+          "currentPriceEurCents": 145,
+          "referencePriceCents": 145,
+          "referencePriceEurCents": 145
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Konzentrat Vitamin C, 7 St",
+          "url": "https://www.dm.de/p/d/1618811/balea-konzentrat-vitamin-c",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:16.762Z",
+          "lastSeenAt": "2026-11-30T21:21:57.065Z",
+          "currentPriceCents": 85,
+          "currentPriceEurCents": 85,
+          "referencePriceCents": 85,
+          "referencePriceEurCents": 85
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "C-vitaminos arckoncentrátum, 7 db",
+          "url": "https://www.dm.hu/p/d/1618811/balea-c-vitaminos-arckoncentratum",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:07.865Z",
+          "lastSeenAt": "2026-11-30T21:21:58.549Z",
+          "currentPriceCents": 89900,
+          "currentPriceEurCents": 244,
+          "referencePriceCents": 89900,
+          "referencePriceEurCents": 244
         }
       ]
     },
@@ -920,7 +1050,7 @@
       "productId": 2456,
       "brand": "Denkmit",
       "isCountryExtreme": true,
-      "overallPercentDiff": 184.21,
+      "overallPercentDiff": 185.26,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -989,9 +1119,9 @@
           "observedAt": "2026-09-01T12:32:16.800Z",
           "lastSeenAt": "2026-11-11T16:08:05.457Z",
           "currentPriceCents": 99900,
-          "currentPriceEurCents": 270,
+          "currentPriceEurCents": 271,
           "referencePriceCents": 99900,
-          "referencePriceEurCents": 270
+          "referencePriceEurCents": 271
         }
       ]
     },
@@ -999,7 +1129,7 @@
       "productId": 11162,
       "brand": "Denkmit",
       "isCountryExtreme": true,
-      "overallPercentDiff": 184.21,
+      "overallPercentDiff": 185.26,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1068,9 +1198,9 @@
           "observedAt": "2026-11-06T12:04:37.247Z",
           "lastSeenAt": "2026-11-06T12:04:37.247Z",
           "currentPriceCents": 99900,
-          "currentPriceEurCents": 270,
+          "currentPriceEurCents": 271,
           "referencePriceCents": 99900,
-          "referencePriceEurCents": 270
+          "referencePriceEurCents": 271
         }
       ]
     },
@@ -1078,7 +1208,7 @@
       "productId": 11969,
       "brand": "Denkmit",
       "isCountryExtreme": true,
-      "overallPercentDiff": 184.21,
+      "overallPercentDiff": 185.26,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1147,9 +1277,9 @@
           "observedAt": "2026-11-10T12:35:05.271Z",
           "lastSeenAt": "2026-11-10T12:35:05.271Z",
           "currentPriceCents": 99900,
-          "currentPriceEurCents": 270,
+          "currentPriceEurCents": 271,
           "referencePriceCents": 99900,
-          "referencePriceEurCents": 270
+          "referencePriceEurCents": 271
         }
       ]
     },
@@ -1157,7 +1287,7 @@
       "productId": 66631,
       "brand": "Denkmit",
       "isCountryExtreme": true,
-      "overallPercentDiff": 184.21,
+      "overallPercentDiff": 185.26,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1226,9 +1356,9 @@
           "observedAt": "2026-11-25T14:15:57.962Z",
           "lastSeenAt": "2026-11-25T14:15:57.962Z",
           "currentPriceCents": 99900,
-          "currentPriceEurCents": 270,
+          "currentPriceEurCents": 271,
           "referencePriceCents": 99900,
-          "referencePriceEurCents": 270
+          "referencePriceEurCents": 271
         }
       ]
     },
@@ -1236,7 +1366,7 @@
       "productId": 9912,
       "brand": "L'ORÉAL PARiS",
       "isCountryExtreme": true,
-      "overallPercentDiff": 173.92,
+      "overallPercentDiff": 174.68,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1305,9 +1435,46 @@
           "observedAt": "2026-09-01T12:31:30.809Z",
           "lastSeenAt": "2026-11-12T16:47:03.782Z",
           "currentPriceCents": 399900,
-          "currentPriceEurCents": 1082,
+          "currentPriceEurCents": 1085,
           "referencePriceCents": 399900,
-          "referencePriceEurCents": 1082
+          "referencePriceEurCents": 1085
+        }
+      ]
+    },
+    {
+      "productId": 28843,
+      "brand": "GUHL",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 172.55,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Schaumtönungsfestiger 30 Dunkelbraun, 100 ml",
+          "url": "https://www.dm.at/p/d/1703500/guhl-schaumtoenungsfestiger-30-dunkelbraun",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:21.239Z",
+          "lastSeenAt": "2026-11-30T21:21:49.934Z",
+          "currentPriceCents": 695,
+          "currentPriceEurCents": 695,
+          "referencePriceCents": 695,
+          "referencePriceEurCents": 695
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Haartönung Schaumfestiger 30 Dunkelbraun, 100 ml",
+          "url": "https://www.dm.de/p/d/1703500/guhl-haartoenung-schaumfestiger-30-dunkelbraun",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:44:31.956Z",
+          "lastSeenAt": "2026-11-30T21:21:52.516Z",
+          "currentPriceCents": 255,
+          "currentPriceEurCents": 255,
+          "referencePriceCents": 255,
+          "referencePriceEurCents": 255
         }
       ]
     },
@@ -1315,7 +1482,7 @@
       "productId": 1798,
       "brand": "Dr.Beckmann",
       "isCountryExtreme": true,
-      "overallPercentDiff": 165.76,
+      "overallPercentDiff": 166.78,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1356,9 +1523,9 @@
           "observedAt": "2026-09-01T12:32:54.339Z",
           "lastSeenAt": "2026-11-14T11:25:59.531Z",
           "currentPriceCents": 289900,
-          "currentPriceEurCents": 784,
+          "currentPriceEurCents": 787,
           "referencePriceCents": 289900,
-          "referencePriceEurCents": 784
+          "referencePriceEurCents": 787
         },
         {
           "countryCode": "DE",
@@ -1380,7 +1547,7 @@
       "productId": 6941,
       "brand": "Profissimo",
       "isCountryExtreme": true,
-      "overallPercentDiff": 160,
+      "overallPercentDiff": 161.82,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1449,9 +1616,167 @@
           "observedAt": "2026-09-01T12:30:55.609Z",
           "lastSeenAt": "2026-11-14T11:26:01.094Z",
           "currentPriceCents": 52900,
-          "currentPriceEurCents": 143,
+          "currentPriceEurCents": 144,
           "referencePriceCents": 52900,
-          "referencePriceEurCents": 143
+          "referencePriceEurCents": 144
+        }
+      ]
+    },
+    {
+      "productId": 130,
+      "brand": "Paradies",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 158.41,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Power Alkaline Mignon AA LR 6 baterije, 20 kom.",
+          "url": "https://www.dm.hr/p/d/2482353/paradies-power-alkaline-mignon-aa-lr-6-baterije",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:41:18.167Z",
+          "lastSeenAt": "2026-11-11T16:07:48.455Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Alkalne baterije AA Mignon, LR 6, 1,5 V, 20 kos",
+          "url": "https://www.dm.si/p/d/2482353/paradies-alkalne-baterije-aa-mignon-lr-6-1-5-v",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:57.723Z",
+          "lastSeenAt": "2026-11-11T16:07:49.950Z",
+          "currentPriceCents": 345,
+          "currentPriceEurCents": 345,
+          "referencePriceCents": 345,
+          "referencePriceEurCents": 345
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Batterien AA Power Alkaline, 1 St",
+          "url": "https://www.dm.at/p/d/2482353/paradies-batterien-aa-power-alkaline",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:37:56.104Z",
+          "lastSeenAt": "2026-11-11T16:07:55.131Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Mignon AA LR6, 1 St",
+          "url": "https://www.dm.de/p/d/2482353/paradies-mignon-aa-lr6",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:44:36.189Z",
+          "lastSeenAt": "2026-11-11T16:07:58.520Z",
+          "currentPriceCents": 315,
+          "currentPriceEurCents": 315,
+          "referencePriceCents": 315,
+          "referencePriceEurCents": 315
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Alkáli ceruzaelem AA, LR6 Mignon, 1,5 V, 20 db",
+          "url": "https://www.dm.hu/p/d/2482353/paradies-alkali-ceruzaelem-aa-lr6-mignon-1-5-v",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:51.781Z",
+          "lastSeenAt": "2026-11-11T16:08:03.442Z",
+          "currentPriceCents": 299900,
+          "currentPriceEurCents": 814,
+          "referencePriceCents": 299900,
+          "referencePriceEurCents": 814
+        }
+      ]
+    },
+    {
+      "productId": 9553,
+      "brand": "Paradies",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 158.41,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "AAA baterije Power Alkaline Micro, 20 kom.",
+          "url": "https://www.dm.hr/p/d/2482381/paradies-aaa-baterije-power-alkaline-micro",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:56.123Z",
+          "lastSeenAt": "2026-11-22T16:14:05.093Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Alkalne baterije AAA Micro, LR 03, 1,5 V, večje..., 20 kos",
+          "url": "https://www.dm.si/p/d/2482381/paradies-alkalne-baterije-aaa-micro-lr-03-1-5-v-vecje-pakiranje",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:57.723Z",
+          "lastSeenAt": "2026-11-22T16:13:57.908Z",
+          "currentPriceCents": 345,
+          "currentPriceEurCents": 345,
+          "referencePriceCents": 345,
+          "referencePriceEurCents": 345
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Batterien AAA Power Alkaline, 1 St",
+          "url": "https://www.dm.at/p/d/2482381/paradies-batterien-aaa-power-alkaline",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:14.610Z",
+          "lastSeenAt": "2026-11-22T16:14:01.441Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Batterien Power Alkaline Micro AAA, 20 St",
+          "url": "https://www.dm.de/p/d/2482381/paradies-batterien-power-alkaline-micro-aaa",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:57.904Z",
+          "lastSeenAt": "2026-11-22T16:14:17.478Z",
+          "currentPriceCents": 315,
+          "currentPriceEurCents": 315,
+          "referencePriceCents": 315,
+          "referencePriceEurCents": 315
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Alkáli ceruzaelem AAA, LR 03 Micro, 1,5 V, 20 db",
+          "url": "https://www.dm.hu/p/d/2482381/paradies-alkali-ceruzaelem-aaa-lr-03-micro-1-5-v",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:17.754Z",
+          "lastSeenAt": "2026-11-22T16:14:10.528Z",
+          "currentPriceCents": 299900,
+          "currentPriceEurCents": 814,
+          "referencePriceCents": 299900,
+          "referencePriceEurCents": 814
         }
       ]
     },
@@ -1535,168 +1860,10 @@
       ]
     },
     {
-      "productId": 130,
-      "brand": "Paradies",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 157.46,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Power Alkaline Mignon AA LR 6 baterije, 20 kom.",
-          "url": "https://www.dm.hr/p/d/2482353/paradies-power-alkaline-mignon-aa-lr-6-baterije",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:41:18.167Z",
-          "lastSeenAt": "2026-11-11T16:07:48.455Z",
-          "currentPriceCents": 395,
-          "currentPriceEurCents": 395,
-          "referencePriceCents": 395,
-          "referencePriceEurCents": 395
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Alkalne baterije AA Mignon, LR 6, 1,5 V, 20 kos",
-          "url": "https://www.dm.si/p/d/2482353/paradies-alkalne-baterije-aa-mignon-lr-6-1-5-v",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:57.723Z",
-          "lastSeenAt": "2026-11-11T16:07:49.950Z",
-          "currentPriceCents": 345,
-          "currentPriceEurCents": 345,
-          "referencePriceCents": 345,
-          "referencePriceEurCents": 345
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Batterien AA Power Alkaline, 1 St",
-          "url": "https://www.dm.at/p/d/2482353/paradies-batterien-aa-power-alkaline",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:37:56.104Z",
-          "lastSeenAt": "2026-11-11T16:07:55.131Z",
-          "currentPriceCents": 395,
-          "currentPriceEurCents": 395,
-          "referencePriceCents": 395,
-          "referencePriceEurCents": 395
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Mignon AA LR6, 1 St",
-          "url": "https://www.dm.de/p/d/2482353/paradies-mignon-aa-lr6",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:44:36.189Z",
-          "lastSeenAt": "2026-11-11T16:07:58.520Z",
-          "currentPriceCents": 315,
-          "currentPriceEurCents": 315,
-          "referencePriceCents": 315,
-          "referencePriceEurCents": 315
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Alkáli ceruzaelem AA, LR6 Mignon, 1,5 V, 20 db",
-          "url": "https://www.dm.hu/p/d/2482353/paradies-alkali-ceruzaelem-aa-lr6-mignon-1-5-v",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:51.781Z",
-          "lastSeenAt": "2026-11-11T16:08:03.442Z",
-          "currentPriceCents": 299900,
-          "currentPriceEurCents": 811,
-          "referencePriceCents": 299900,
-          "referencePriceEurCents": 811
-        }
-      ]
-    },
-    {
-      "productId": 9553,
-      "brand": "Paradies",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 157.46,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "AAA baterije Power Alkaline Micro, 20 kom.",
-          "url": "https://www.dm.hr/p/d/2482381/paradies-aaa-baterije-power-alkaline-micro",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:56.123Z",
-          "lastSeenAt": "2026-11-22T16:14:05.093Z",
-          "currentPriceCents": 395,
-          "currentPriceEurCents": 395,
-          "referencePriceCents": 395,
-          "referencePriceEurCents": 395
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Alkalne baterije AAA Micro, LR 03, 1,5 V, večje..., 20 kos",
-          "url": "https://www.dm.si/p/d/2482381/paradies-alkalne-baterije-aaa-micro-lr-03-1-5-v-vecje-pakiranje",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:57.723Z",
-          "lastSeenAt": "2026-11-22T16:13:57.908Z",
-          "currentPriceCents": 345,
-          "currentPriceEurCents": 345,
-          "referencePriceCents": 345,
-          "referencePriceEurCents": 345
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Batterien AAA Power Alkaline, 1 St",
-          "url": "https://www.dm.at/p/d/2482381/paradies-batterien-aaa-power-alkaline",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:14.610Z",
-          "lastSeenAt": "2026-11-22T16:14:01.441Z",
-          "currentPriceCents": 395,
-          "currentPriceEurCents": 395,
-          "referencePriceCents": 395,
-          "referencePriceEurCents": 395
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Batterien Power Alkaline Micro AAA, 20 St",
-          "url": "https://www.dm.de/p/d/2482381/paradies-batterien-power-alkaline-micro-aaa",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:57.904Z",
-          "lastSeenAt": "2026-11-22T16:14:17.478Z",
-          "currentPriceCents": 315,
-          "currentPriceEurCents": 315,
-          "referencePriceCents": 315,
-          "referencePriceEurCents": 315
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Alkáli ceruzaelem AAA, LR 03 Micro, 1,5 V, 20 db",
-          "url": "https://www.dm.hu/p/d/2482381/paradies-alkali-ceruzaelem-aaa-lr-03-micro-1-5-v",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:17.754Z",
-          "lastSeenAt": "2026-11-22T16:14:10.528Z",
-          "currentPriceCents": 299900,
-          "currentPriceEurCents": 811,
-          "referencePriceCents": 299900,
-          "referencePriceEurCents": 811
-        }
-      ]
-    },
-    {
       "productId": 177,
       "brand": "Denkmit",
       "isCountryExtreme": true,
-      "overallPercentDiff": 155.79,
+      "overallPercentDiff": 156.84,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1765,9 +1932,9 @@
           "observedAt": "2026-11-20T16:56:12.746Z",
           "lastSeenAt": "2026-11-20T16:56:35.048Z",
           "currentPriceCents": 89900,
-          "currentPriceEurCents": 243,
+          "currentPriceEurCents": 244,
           "referencePriceCents": 89900,
-          "referencePriceEurCents": 243
+          "referencePriceEurCents": 244
         }
       ]
     },
@@ -1775,7 +1942,7 @@
       "productId": 1013,
       "brand": "Profissimo",
       "isCountryExtreme": true,
-      "overallPercentDiff": 155.79,
+      "overallPercentDiff": 156.84,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1844,190 +2011,9 @@
           "observedAt": "2026-09-01T12:32:19.940Z",
           "lastSeenAt": "2026-11-24T19:29:23.149Z",
           "currentPriceCents": 89900,
-          "currentPriceEurCents": 243,
+          "currentPriceEurCents": 244,
           "referencePriceCents": 89900,
-          "referencePriceEurCents": 243
-        }
-      ]
-    },
-    {
-      "productId": 1880,
-      "brand": "Balea",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 155.79,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Nežna krema za umivanje, 150 ml",
-          "url": "https://www.dm.si/p/d/1199603/balea-nezna-krema-za-umivanje",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:55:05.597Z",
-          "lastSeenAt": "2026-11-29T13:18:33.729Z",
-          "currentPriceCents": 210,
-          "currentPriceEurCents": 210,
-          "referencePriceCents": 210,
-          "referencePriceEurCents": 210
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Blaga krema za pranje lica, 150 ml",
-          "url": "https://www.dm.hr/p/d/1199603/balea-blaga-krema-za-pranje-lica",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:45.205Z",
-          "lastSeenAt": "2026-11-29T13:18:39.833Z",
-          "currentPriceCents": 125,
-          "currentPriceEurCents": 125,
-          "referencePriceCents": 125,
-          "referencePriceEurCents": 125
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Waschcreme sanft, 150 ml",
-          "url": "https://www.dm.at/p/d/1199603/balea-waschcreme-sanft",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:50.292Z",
-          "lastSeenAt": "2026-11-29T13:18:45.627Z",
-          "currentPriceCents": 195,
-          "currentPriceEurCents": 195,
-          "referencePriceCents": 195,
-          "referencePriceEurCents": 195
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Waschcreme sanft, 150 ml",
-          "url": "https://www.dm.de/p/d/1199603/balea-waschcreme-sanft",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:59.460Z",
-          "lastSeenAt": "2026-11-29T13:18:48.587Z",
-          "currentPriceCents": 95,
-          "currentPriceEurCents": 95,
-          "referencePriceCents": 95,
-          "referencePriceEurCents": 95
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Kímélő arclemosó krém, mandulaolajjal és..., 150 ml",
-          "url": "https://www.dm.hu/p/d/1199603/balea-kimelo-arclemoso-krem-mandulaolajjal-es-e-vitamin-gyongyokkel",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:25.549Z",
-          "lastSeenAt": "2026-11-29T13:18:53.534Z",
-          "currentPriceCents": 89900,
-          "currentPriceEurCents": 243,
-          "referencePriceCents": 89900,
-          "referencePriceEurCents": 243
-        }
-      ]
-    },
-    {
-      "productId": 4742,
-      "brand": "Dr. Beckmann",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 155.64,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Geruchs-Entferner, 500 ml",
-          "url": "https://www.dm.at/p/d/1711396/dr-beckmann-geruchs-entferner",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:48:26.874Z",
-          "lastSeenAt": "2026-11-06T12:04:17.965Z",
-          "currentPriceCents": 455,
-          "currentPriceEurCents": 455,
-          "referencePriceCents": 455,
-          "referencePriceEurCents": 455
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Sredstvo za odstranjevanje neprijetnih vonjav, 500 ml",
-          "url": "https://www.dm.si/p/d/1711396/dr-beckmann-sredstvo-za-odstranjevanje-neprijetnih-vonjav",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:11.027Z",
-          "lastSeenAt": "2026-11-06T12:04:05.052Z",
-          "currentPriceCents": 395,
-          "currentPriceEurCents": 395,
-          "referencePriceCents": 395,
-          "referencePriceEurCents": 395
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Geruchsentferner, 500 ml",
-          "url": "https://www.dm.de/p/d/1711396/dr-beckmann-geruchsentferner",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:56.477Z",
-          "lastSeenAt": "2026-11-06T12:04:31.813Z",
-          "currentPriceCents": 275,
-          "currentPriceEurCents": 275,
-          "referencePriceCents": 275,
-          "referencePriceEurCents": 275
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Szageltávolító folyadék ruhákhoz, 0,5 l",
-          "url": "https://www.dm.hu/p/d/1711396/dr-beckmann-szageltavolito-folyadek-ruhakhoz",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:10.517Z",
-          "lastSeenAt": "2026-11-06T12:04:35.434Z",
-          "currentPriceCents": 259900,
-          "currentPriceEurCents": 703,
-          "referencePriceCents": 259900,
-          "referencePriceEurCents": 703
-        }
-      ]
-    },
-    {
-      "productId": 27382,
-      "brand": "Garnier Skin Active",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 154.84,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Mizellenwasser All-in-1 Normale & Empfindliche..., 100 ml",
-          "url": "https://www.dm.at/p/d/1575805/garnier-skin-active-mizellenwasser-all-in-1-normale-und-empfindliche-haut",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:01.644Z",
-          "lastSeenAt": "2026-11-17T13:18:00.415Z",
-          "currentPriceCents": 395,
-          "currentPriceEurCents": 395,
-          "referencePriceCents": 395,
-          "referencePriceEurCents": 395
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Mizellenwasser All-in-1, Reisegröße, 100 ml",
-          "url": "https://www.dm.de/p/d/1575805/garnier-skin-active-mizellenwasser-all-in-1-reisegroesse",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:55.786Z",
-          "lastSeenAt": "2026-11-17T13:18:06.311Z",
-          "currentPriceCents": 155,
-          "currentPriceEurCents": 155,
-          "referencePriceCents": 155,
-          "referencePriceEurCents": 155
+          "referencePriceEurCents": 244
         }
       ]
     }
