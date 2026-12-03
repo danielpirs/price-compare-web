@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-01T23:35:18.216Z",
+  "generatedAt": "2026-12-03T04:43:19.804Z",
   "fx": {
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-02",
     "rates": {
-      "USD": 1.0907,
-      "JPY": 174.37,
-      "CZK": 24.357,
-      "DKK": 7.4737,
-      "GBP": 0.83543,
-      "HUF": 368.55,
-      "PLN": 4.4425,
-      "RON": 5.343,
-      "SEK": 11.196,
-      "CHF": 0.9193,
-      "ISK": 137.2,
-      "NOK": 10.6863,
-      "TRY": 55.4438,
-      "AUD": 1.6403,
-      "BRL": 6.0606,
-      "CAD": 1.555,
-      "CNY": 7.2691,
-      "HKD": 8.5486,
-      "IDR": 20026.07,
-      "ILS": 3.5377,
-      "INR": 100.8933,
-      "KRW": 1447.85,
-      "MXN": 21.358,
-      "MYR": 4.5079,
-      "NZD": 2.0037,
-      "PHP": 69.547,
-      "SGD": 1.4085,
-      "THB": 36.904,
-      "ZAR": 18.9137
+      "USD": 1.0856,
+      "JPY": 175.17,
+      "CZK": 24.337,
+      "DKK": 7.4734,
+      "GBP": 0.83385,
+      "HUF": 368.83,
+      "PLN": 4.4228,
+      "RON": 5.3379,
+      "SEK": 11.228,
+      "CHF": 0.9223,
+      "ISK": 137,
+      "NOK": 10.684,
+      "TRY": 55.2163,
+      "AUD": 1.6386,
+      "BRL": 6.0715,
+      "CAD": 1.5477,
+      "CNY": 7.2306,
+      "HKD": 8.5072,
+      "IDR": 19988.12,
+      "ILS": 3.5439,
+      "INR": 100.949,
+      "KRW": 1441.01,
+      "MXN": 21.2887,
+      "MYR": 4.5194,
+      "NZD": 2.0022,
+      "PHP": 69.466,
+      "SGD": 1.4055,
+      "THB": 36.97,
+      "ZAR": 18.9029
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -43,7 +43,7 @@
       "productId": 2140,
       "brand": "ebelin",
       "isCountryExtreme": true,
-      "overallPercentDiff": 231.67,
+      "overallPercentDiff": 231.11,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -112,9 +112,9 @@
           "observedAt": "2026-09-01T12:31:00.665Z",
           "lastSeenAt": "2026-11-14T11:25:59.531Z",
           "currentPriceCents": 219900,
-          "currentPriceEurCents": 597,
+          "currentPriceEurCents": 596,
           "referencePriceCents": 219900,
-          "referencePriceEurCents": 597
+          "referencePriceEurCents": 596
         }
       ]
     },
@@ -231,57 +231,6 @@
           "currentPriceEurCents": 115,
           "referencePriceCents": 115,
           "referencePriceEurCents": 115
-        }
-      ]
-    },
-    {
-      "productId": 5519,
-      "brand": "Denkmit",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 150.26,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "WC-osvežilec Ocean, 4 kos",
-          "url": "https://www.dm.si/p/d/3138119/denkmit-wc-osvezilec-ocean",
-          "isPromo": false,
-          "observedAt": "2026-08-30T21:47:45.469Z",
-          "lastSeenAt": "2026-11-02T18:17:02.143Z",
-          "currentPriceCents": 195,
-          "currentPriceEurCents": 195,
-          "referencePriceCents": 195,
-          "referencePriceEurCents": 195
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "WC-Reiniger Blauspüler Ocean, 4 St",
-          "url": "https://www.dm.at/p/d/3138119/denkmit-wc-reiniger-blauspueler-ocean",
-          "isPromo": false,
-          "observedAt": "2026-08-30T21:47:49.158Z",
-          "lastSeenAt": "2026-11-02T18:17:21.376Z",
-          "currentPriceCents": 195,
-          "currentPriceEurCents": 195,
-          "referencePriceCents": 195,
-          "referencePriceEurCents": 195
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "WC-illatosító rúd, Óceán, 4 db",
-          "url": "https://www.dm.hu/p/d/3138119/denkmit-wc-illatosito-rud-ocean",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:01.877Z",
-          "lastSeenAt": "2026-11-02T18:17:25.790Z",
-          "currentPriceCents": 179900,
-          "currentPriceEurCents": 488,
-          "referencePriceCents": 179900,
-          "referencePriceEurCents": 488
         }
       ]
     },
@@ -507,7 +456,7 @@
       "productId": 802,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 138.87,
+      "overallPercentDiff": 138.74,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -534,9 +483,9 @@
           "observedAt": "2026-09-01T12:33:11.663Z",
           "lastSeenAt": "2026-11-17T13:18:12.228Z",
           "currentPriceCents": 699900,
-          "currentPriceEurCents": 1899,
+          "currentPriceEurCents": 1898,
           "referencePriceCents": 699900,
-          "referencePriceEurCents": 1899
+          "referencePriceEurCents": 1898
         },
         {
           "countryCode": "SI",
@@ -558,7 +507,7 @@
       "productId": 7039,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 138.87,
+      "overallPercentDiff": 138.74,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -585,9 +534,9 @@
           "observedAt": "2026-09-01T12:33:09.616Z",
           "lastSeenAt": "2026-11-16T18:29:01.872Z",
           "currentPriceCents": 699900,
-          "currentPriceEurCents": 1899,
+          "currentPriceEurCents": 1898,
           "referencePriceCents": 699900,
-          "referencePriceEurCents": 1899
+          "referencePriceEurCents": 1898
         },
         {
           "countryCode": "SI",
@@ -1287,7 +1236,7 @@
       "productId": 16164,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 111.53,
+      "overallPercentDiff": 111.19,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1314,9 +1263,9 @@
           "observedAt": "2026-09-01T12:30:10.466Z",
           "lastSeenAt": "2026-11-12T16:47:01.536Z",
           "currentPriceCents": 229900,
-          "currentPriceEurCents": 624,
+          "currentPriceEurCents": 623,
           "referencePriceCents": 229900,
-          "referencePriceEurCents": 624
+          "referencePriceEurCents": 623
         }
       ]
     },
@@ -1324,7 +1273,7 @@
       "productId": 22534,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 111.53,
+      "overallPercentDiff": 111.19,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1351,9 +1300,9 @@
           "observedAt": "2026-09-01T12:30:13.724Z",
           "lastSeenAt": "2026-11-11T16:08:03.442Z",
           "currentPriceCents": 229900,
-          "currentPriceEurCents": 624,
+          "currentPriceEurCents": 623,
           "referencePriceCents": 229900,
-          "referencePriceEurCents": 624
+          "referencePriceEurCents": 623
         }
       ]
     },
@@ -1361,7 +1310,7 @@
       "productId": 22637,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 111.53,
+      "overallPercentDiff": 111.19,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1388,9 +1337,9 @@
           "observedAt": "2026-09-01T12:30:07.326Z",
           "lastSeenAt": "2026-11-15T15:38:48.145Z",
           "currentPriceCents": 229900,
-          "currentPriceEurCents": 624,
+          "currentPriceEurCents": 623,
           "referencePriceCents": 229900,
-          "referencePriceEurCents": 624
+          "referencePriceEurCents": 623
         }
       ]
     },
@@ -1398,7 +1347,7 @@
       "productId": 22665,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 111.53,
+      "overallPercentDiff": 111.19,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1439,9 +1388,9 @@
           "observedAt": "2026-09-01T12:30:10.466Z",
           "lastSeenAt": "2026-11-16T18:29:01.872Z",
           "currentPriceCents": 229900,
-          "currentPriceEurCents": 624,
+          "currentPriceEurCents": 623,
           "referencePriceCents": 229900,
-          "referencePriceEurCents": 624
+          "referencePriceEurCents": 623
         }
       ]
     },
@@ -1644,7 +1593,7 @@
       "productId": 3252,
       "brand": "Sanft&Sicher",
       "isCountryExtreme": true,
-      "overallPercentDiff": 108.72,
+      "overallPercentDiff": 108.21,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1713,9 +1662,74 @@
           "observedAt": "2026-09-01T12:30:41.384Z",
           "lastSeenAt": "2026-11-03T11:54:14.891Z",
           "currentPriceCents": 149900,
-          "currentPriceEurCents": 407,
+          "currentPriceEurCents": 406,
           "referencePriceCents": 149900,
-          "referencePriceEurCents": 407
+          "referencePriceEurCents": 406
+        }
+      ]
+    },
+    {
+      "productId": 3743,
+      "brand": "DEIN BESTES",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 106,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "HOFLADEN Popolna hrana za odrasle mačke s..., 85 g",
+          "url": "https://www.dm.si/p/d/1586552/dein-bestes-hofladen-popolna-hrana-za-odrasle-macke-s-kokosjimi-jetri",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:08:02.161Z",
+          "lastSeenAt": "2026-11-16T18:28:44.569Z",
+          "currentPriceCents": 50,
+          "currentPriceEurCents": 50,
+          "referencePriceCents": 50,
+          "referencePriceEurCents": 50
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Nassfutter Katze Hofladen Hühnerleber, 85 g",
+          "url": "https://www.dm.at/p/d/1586552/dein-bestes-nassfutter-katze-hofladen-huehnerleber",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:55.121Z",
+          "lastSeenAt": "2026-11-16T18:28:51.701Z",
+          "currentPriceCents": 85,
+          "currentPriceEurCents": 85,
+          "referencePriceCents": 85,
+          "referencePriceEurCents": 85
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Nassfutter Katze mit Hühnerleber, Hofladen, 85 g",
+          "url": "https://www.dm.de/p/d/1586552/dein-bestes-nassfutter-katze-mit-huehnerleber-hofladen",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:31.622Z",
+          "lastSeenAt": "2026-11-16T18:28:57.667Z",
+          "currentPriceCents": 75,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 75,
+          "referencePriceEurCents": 75
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Nedves eledel felnőtt macskáknak, csirkemájban..., 85 g",
+          "url": "https://www.dm.hu/p/d/1586552/dein-bestes-nedves-eledel-felnott-macskaknak-csirkemajban-gazdag",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:25.549Z",
+          "lastSeenAt": "2026-11-16T18:29:01.872Z",
+          "currentPriceCents": 37900,
+          "currentPriceEurCents": 103,
+          "referencePriceCents": 37900,
+          "referencePriceEurCents": 103
         }
       ]
     },
@@ -1723,7 +1737,7 @@
       "productId": 17141,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 106.08,
+      "overallPercentDiff": 105.82,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1750,9 +1764,9 @@
           "observedAt": "2026-09-01T12:30:01.877Z",
           "lastSeenAt": "2026-11-11T16:08:05.457Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 814,
+          "currentPriceEurCents": 813,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 814
+          "referencePriceEurCents": 813
         }
       ]
     },
@@ -1760,7 +1774,7 @@
       "productId": 22638,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 106.08,
+      "overallPercentDiff": 105.82,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1787,9 +1801,9 @@
           "observedAt": "2026-09-01T12:30:10.466Z",
           "lastSeenAt": "2026-11-08T15:09:24.786Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 814,
+          "currentPriceEurCents": 813,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 814
+          "referencePriceEurCents": 813
         }
       ]
     }

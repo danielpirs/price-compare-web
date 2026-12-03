@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-01T23:35:18.216Z",
+  "generatedAt": "2026-12-03T04:43:19.804Z",
   "fx": {
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-02",
     "rates": {
-      "USD": 1.0907,
-      "JPY": 174.37,
-      "CZK": 24.357,
-      "DKK": 7.4737,
-      "GBP": 0.83543,
-      "HUF": 368.55,
-      "PLN": 4.4425,
-      "RON": 5.343,
-      "SEK": 11.196,
-      "CHF": 0.9193,
-      "ISK": 137.2,
-      "NOK": 10.6863,
-      "TRY": 55.4438,
-      "AUD": 1.6403,
-      "BRL": 6.0606,
-      "CAD": 1.555,
-      "CNY": 7.2691,
-      "HKD": 8.5486,
-      "IDR": 20026.07,
-      "ILS": 3.5377,
-      "INR": 100.8933,
-      "KRW": 1447.85,
-      "MXN": 21.358,
-      "MYR": 4.5079,
-      "NZD": 2.0037,
-      "PHP": 69.547,
-      "SGD": 1.4085,
-      "THB": 36.904,
-      "ZAR": 18.9137
+      "USD": 1.0856,
+      "JPY": 175.17,
+      "CZK": 24.337,
+      "DKK": 7.4734,
+      "GBP": 0.83385,
+      "HUF": 368.83,
+      "PLN": 4.4228,
+      "RON": 5.3379,
+      "SEK": 11.228,
+      "CHF": 0.9223,
+      "ISK": 137,
+      "NOK": 10.684,
+      "TRY": 55.2163,
+      "AUD": 1.6386,
+      "BRL": 6.0715,
+      "CAD": 1.5477,
+      "CNY": 7.2306,
+      "HKD": 8.5072,
+      "IDR": 19988.12,
+      "ILS": 3.5439,
+      "INR": 100.949,
+      "KRW": 1441.01,
+      "MXN": 21.2887,
+      "MYR": 4.5194,
+      "NZD": 2.0022,
+      "PHP": 69.466,
+      "SGD": 1.4055,
+      "THB": 36.97,
+      "ZAR": 18.9029
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -112,9 +112,9 @@
           "observedAt": "2026-10-18T12:36:09.737Z",
           "lastSeenAt": "2026-11-17T13:18:13.918Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 814,
+          "currentPriceEurCents": 813,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 814
+          "referencePriceEurCents": 813
         }
       ]
     },
@@ -194,6 +194,85 @@
           "currentPriceEurCents": 76,
           "referencePriceCents": 27900,
           "referencePriceEurCents": 76
+        }
+      ]
+    },
+    {
+      "productId": 7605,
+      "brand": "ebelin",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 187.04,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Odstranjivač kožice oko noktiju, više vrsta, 1 kom.",
+          "url": "https://www.dm.hr/p/d/1345864/ebelin-odstranjivac-kozice-oko-noktiju-vise-vrsta",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:45.205Z",
+          "lastSeenAt": "2026-12-02T13:50:28.026Z",
+          "currentPriceCents": 155,
+          "currentPriceEurCents": 155,
+          "referencePriceCents": 155,
+          "referencePriceEurCents": 155
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Nožek za odstranjevanje in palčka za potiskanje...",
+          "url": "https://www.dm.si/p/d/1345864/ebelin-nozek-za-odstranjevanje-in-palcka-za-potiskanje-obnohtne-kozice-vec-razlicic",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:44.749Z",
+          "lastSeenAt": "2026-12-02T13:50:30.921Z",
+          "currentPriceCents": 125,
+          "currentPriceEurCents": 125,
+          "referencePriceCents": 125,
+          "referencePriceEurCents": 125
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Nagelhautschneider und Hufstäbchen, 1 St",
+          "url": "https://www.dm.at/p/d/1345864/ebelin-nagelhautschneider-und-hufstaebchen",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:00.636Z",
+          "lastSeenAt": "2026-12-02T13:50:37.770Z",
+          "currentPriceCents": 145,
+          "currentPriceEurCents": 145,
+          "referencePriceCents": 145,
+          "referencePriceEurCents": 145
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Nagelhautschneider und Hufstäbchen, 1 St",
+          "url": "https://www.dm.de/p/d/1345864/ebelin-nagelhautschneider-und-hufstaebchen",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:35.778Z",
+          "lastSeenAt": "2026-12-02T13:50:43.847Z",
+          "currentPriceCents": 155,
+          "currentPriceEurCents": 155,
+          "referencePriceCents": 155,
+          "referencePriceEurCents": 155
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "2 az 1-ben körömágybőr-eltávolító és -feltoló,..., 1 db",
+          "url": "https://www.dm.hu/p/d/1345864/ebelin-2-az-1-ben-koromagybor-eltavolito-es-feltolo-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:50.931Z",
+          "lastSeenAt": "2026-12-02T13:50:48.426Z",
+          "currentPriceCents": 19900,
+          "currentPriceEurCents": 54,
+          "referencePriceCents": 19900,
+          "referencePriceEurCents": 54
         }
       ]
     },
@@ -838,6 +917,85 @@
       ]
     },
     {
+      "productId": 6100,
+      "brand": "Dontodent PRO+",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 125.41,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Pro+ pasta za zube Probiotik Aktiv, 75 ml",
+          "url": "https://www.dm.hr/p/d/3042774/dontodent-pro-pro-pasta-za-zube-probiotik-aktiv",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:34.936Z",
+          "lastSeenAt": "2026-12-02T13:50:28.026Z",
+          "currentPriceCents": 275,
+          "currentPriceEurCents": 275,
+          "referencePriceCents": 275,
+          "referencePriceEurCents": 275
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Zobna krema za občutljive in razdražene dlesni..., 75 ml",
+          "url": "https://www.dm.si/p/d/3042774/dontodent-pro-zobna-krema-za-obcutljive-in-razdrazene-dlesni-probiotik-aktiv",
+          "isPromo": false,
+          "observedAt": "2026-11-01T15:04:30.499Z",
+          "lastSeenAt": "2026-12-02T13:50:33.019Z",
+          "currentPriceCents": 195,
+          "currentPriceEurCents": 195,
+          "referencePriceCents": 195,
+          "referencePriceEurCents": 195
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Zahnpasta PRO+ Zahnfleisch Probiotik Aktiv, 75 ml",
+          "url": "https://www.dm.at/p/d/3042774/dontodent-pro-zahnpasta-pro-zahnfleisch-probiotik-aktiv",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:25.759Z",
+          "lastSeenAt": "2026-12-02T13:50:37.770Z",
+          "currentPriceCents": 275,
+          "currentPriceEurCents": 275,
+          "referencePriceCents": 275,
+          "referencePriceEurCents": 275
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Zahnpasta PRO+ Zahnfleisch Probiotik Aktiv, 75 ml",
+          "url": "https://www.dm.de/p/d/3042774/dontodent-pro-zahnpasta-pro-zahnfleisch-probiotik-aktiv",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:41.117Z",
+          "lastSeenAt": "2026-12-02T13:50:42.356Z",
+          "currentPriceCents": 245,
+          "currentPriceEurCents": 245,
+          "referencePriceCents": 245,
+          "referencePriceEurCents": 245
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Fogkrém PRO+ Zahnfleisch Probiotik Aktiv,..., 75 ml",
+          "url": "https://www.dm.hu/p/d/3042774/dontodent-pro-fogkrem-pro-zahnfleisch-probiotik-aktiv-erzekeny-irralt-foginyre",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:30.809Z",
+          "lastSeenAt": "2026-12-02T13:50:45.329Z",
+          "currentPriceCents": 44900,
+          "currentPriceEurCents": 122,
+          "referencePriceCents": 44900,
+          "referencePriceEurCents": 122
+        }
+      ]
+    },
+    {
       "productId": 12425,
       "brand": "Oral-B",
       "isCountryExtreme": true,
@@ -1371,135 +1529,10 @@
       ]
     },
     {
-      "productId": 7648,
-      "brand": "trend !t up",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 103.7,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Powder Blush rumenilo – 090 Purpur, 5 g",
-          "url": "https://www.dm.hr/p/d/3043238/trend-t-up-powder-blush-rumenilo-090-purpur",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:45.205Z",
-          "lastSeenAt": "2026-11-13T12:08:44.682Z",
-          "currentPriceCents": 275,
-          "currentPriceEurCents": 275,
-          "referencePriceCents": 275,
-          "referencePriceEurCents": 275
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Arcpirosító, 090 Purpur, 2 g",
-          "url": "https://www.dm.hu/p/d/3043238/trend-t-up-arcpirosito-090-purpur",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:55.609Z",
-          "lastSeenAt": "2026-11-13T12:09:04.712Z",
-          "currentPriceCents": 49900,
-          "currentPriceEurCents": 135,
-          "referencePriceCents": 49900,
-          "referencePriceEurCents": 135
-        }
-      ]
-    },
-    {
-      "productId": 7214,
-      "brand": "Weißer Riese",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 103.18,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Floral Sensation tekući deterdžent za rublje..., 2,25 l",
-          "url": "https://www.dm.hr/p/d/1895536/wei-er-riese-floral-sensation-tekuci-deterdzent-za-rublje-lotus-50-pranja",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:41.759Z",
-          "lastSeenAt": "2026-11-29T13:18:38.339Z",
-          "currentPriceCents": 1595,
-          "currentPriceEurCents": 1595,
-          "referencePriceCents": 1595,
-          "referencePriceEurCents": 1595
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Tekoči detergent za pranje perila Universal..., 50 pranj",
-          "url": "https://www.dm.si/p/d/1895536/wei-er-riese-tekoci-detergent-za-pranje-perila-universal-floral-sensation-lotus",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:27.343Z",
-          "lastSeenAt": "2026-11-29T13:18:36.695Z",
-          "currentPriceCents": 1295,
-          "currentPriceEurCents": 1295,
-          "referencePriceCents": 1295,
-          "referencePriceEurCents": 1295
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Universalwaschmittel Gel Aromatherapie Floral..., 50 Wl",
-          "url": "https://www.dm.at/p/d/1895536/weisser-riese-universalwaschmittel-gel-aromatherapie-floral-sensation",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:37:48.407Z",
-          "lastSeenAt": "2026-11-29T13:18:44.095Z",
-          "currentPriceCents": 785,
-          "currentPriceEurCents": 785,
-          "referencePriceCents": 785,
-          "referencePriceEurCents": 785
-        }
-      ]
-    },
-    {
-      "productId": 11513,
-      "brand": "octenisept",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 103.01,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Zaštitna i obnavljajuća krema, 50 ml",
-          "url": "https://www.dm.hr/p/d/2486783/octenisept-zastitna-i-obnavljajuca-krema",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:08.143Z",
-          "lastSeenAt": "2026-11-28T16:50:26.808Z",
-          "currentPriceCents": 1350,
-          "currentPriceEurCents": 1350,
-          "referencePriceCents": 1350,
-          "referencePriceEurCents": 1350
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "octenisept Protect & Repair Creme, 50 ml",
-          "url": "https://www.dm.de/p/d/2486783/octenisept-octenisept-protect-und-repair-creme",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:43:41.195Z",
-          "lastSeenAt": "2026-11-28T16:50:34.644Z",
-          "currentPriceCents": 665,
-          "currentPriceEurCents": 665,
-          "referencePriceCents": 665,
-          "referencePriceEurCents": 665
-        }
-      ]
-    },
-    {
       "productId": 456,
       "brand": "Balea",
       "isCountryExtreme": true,
-      "overallPercentDiff": 102.45,
+      "overallPercentDiff": 103.7,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1568,9 +1601,9 @@
           "observedAt": "2026-09-01T12:31:28.672Z",
           "lastSeenAt": "2026-11-12T16:47:03.782Z",
           "currentPriceCents": 59900,
-          "currentPriceEurCents": 163,
+          "currentPriceEurCents": 162,
           "referencePriceCents": 59900,
-          "referencePriceEurCents": 163
+          "referencePriceEurCents": 162
         }
       ]
     },
@@ -1578,7 +1611,7 @@
       "productId": 5791,
       "brand": "Balea",
       "isCountryExtreme": true,
-      "overallPercentDiff": 102.45,
+      "overallPercentDiff": 103.7,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1647,9 +1680,46 @@
           "observedAt": "2026-09-01T12:29:46.464Z",
           "lastSeenAt": "2026-11-05T12:16:05.537Z",
           "currentPriceCents": 59900,
-          "currentPriceEurCents": 163,
+          "currentPriceEurCents": 162,
           "referencePriceCents": 59900,
-          "referencePriceEurCents": 163
+          "referencePriceEurCents": 162
+        }
+      ]
+    },
+    {
+      "productId": 7648,
+      "brand": "trend !t up",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 103.7,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Powder Blush rumenilo – 090 Purpur, 5 g",
+          "url": "https://www.dm.hr/p/d/3043238/trend-t-up-powder-blush-rumenilo-090-purpur",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:45.205Z",
+          "lastSeenAt": "2026-11-13T12:08:44.682Z",
+          "currentPriceCents": 275,
+          "currentPriceEurCents": 275,
+          "referencePriceCents": 275,
+          "referencePriceEurCents": 275
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Arcpirosító, 090 Purpur, 2 g",
+          "url": "https://www.dm.hu/p/d/3043238/trend-t-up-arcpirosito-090-purpur",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:55.609Z",
+          "lastSeenAt": "2026-11-13T12:09:04.712Z",
+          "currentPriceCents": 49900,
+          "currentPriceEurCents": 135,
+          "referencePriceCents": 49900,
+          "referencePriceEurCents": 135
         }
       ]
     }

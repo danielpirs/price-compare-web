@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-01T23:35:18.216Z",
+  "generatedAt": "2026-12-03T04:43:19.804Z",
   "fx": {
-    "asOf": "2026-12-01",
+    "asOf": "2026-12-02",
     "rates": {
-      "USD": 1.0907,
-      "JPY": 174.37,
-      "CZK": 24.357,
-      "DKK": 7.4737,
-      "GBP": 0.83543,
-      "HUF": 368.55,
-      "PLN": 4.4425,
-      "RON": 5.343,
-      "SEK": 11.196,
-      "CHF": 0.9193,
-      "ISK": 137.2,
-      "NOK": 10.6863,
-      "TRY": 55.4438,
-      "AUD": 1.6403,
-      "BRL": 6.0606,
-      "CAD": 1.555,
-      "CNY": 7.2691,
-      "HKD": 8.5486,
-      "IDR": 20026.07,
-      "ILS": 3.5377,
-      "INR": 100.8933,
-      "KRW": 1447.85,
-      "MXN": 21.358,
-      "MYR": 4.5079,
-      "NZD": 2.0037,
-      "PHP": 69.547,
-      "SGD": 1.4085,
-      "THB": 36.904,
-      "ZAR": 18.9137
+      "USD": 1.0856,
+      "JPY": 175.17,
+      "CZK": 24.337,
+      "DKK": 7.4734,
+      "GBP": 0.83385,
+      "HUF": 368.83,
+      "PLN": 4.4228,
+      "RON": 5.3379,
+      "SEK": 11.228,
+      "CHF": 0.9223,
+      "ISK": 137,
+      "NOK": 10.684,
+      "TRY": 55.2163,
+      "AUD": 1.6386,
+      "BRL": 6.0715,
+      "CAD": 1.5477,
+      "CNY": 7.2306,
+      "HKD": 8.5072,
+      "IDR": 19988.12,
+      "ILS": 3.5439,
+      "INR": 100.949,
+      "KRW": 1441.01,
+      "MXN": 21.2887,
+      "MYR": 4.5194,
+      "NZD": 2.0022,
+      "PHP": 69.466,
+      "SGD": 1.4055,
+      "THB": 36.97,
+      "ZAR": 18.9029
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -203,6 +203,85 @@
           "currentPriceEurCents": 244,
           "referencePriceCents": 89900,
           "referencePriceEurCents": 244
+        }
+      ]
+    },
+    {
+      "productId": 7605,
+      "brand": "ebelin",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 187.04,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Odstranjivač kožice oko noktiju, više vrsta, 1 kom.",
+          "url": "https://www.dm.hr/p/d/1345864/ebelin-odstranjivac-kozice-oko-noktiju-vise-vrsta",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:45.205Z",
+          "lastSeenAt": "2026-12-02T13:50:28.026Z",
+          "currentPriceCents": 155,
+          "currentPriceEurCents": 155,
+          "referencePriceCents": 155,
+          "referencePriceEurCents": 155
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Nožek za odstranjevanje in palčka za potiskanje...",
+          "url": "https://www.dm.si/p/d/1345864/ebelin-nozek-za-odstranjevanje-in-palcka-za-potiskanje-obnohtne-kozice-vec-razlicic",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:44.749Z",
+          "lastSeenAt": "2026-12-02T13:50:30.921Z",
+          "currentPriceCents": 125,
+          "currentPriceEurCents": 125,
+          "referencePriceCents": 125,
+          "referencePriceEurCents": 125
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Nagelhautschneider und Hufstäbchen, 1 St",
+          "url": "https://www.dm.at/p/d/1345864/ebelin-nagelhautschneider-und-hufstaebchen",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:00.636Z",
+          "lastSeenAt": "2026-12-02T13:50:37.770Z",
+          "currentPriceCents": 145,
+          "currentPriceEurCents": 145,
+          "referencePriceCents": 145,
+          "referencePriceEurCents": 145
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Nagelhautschneider und Hufstäbchen, 1 St",
+          "url": "https://www.dm.de/p/d/1345864/ebelin-nagelhautschneider-und-hufstaebchen",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:35.778Z",
+          "lastSeenAt": "2026-12-02T13:50:43.847Z",
+          "currentPriceCents": 155,
+          "currentPriceEurCents": 155,
+          "referencePriceCents": 155,
+          "referencePriceEurCents": 155
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "2 az 1-ben körömágybőr-eltávolító és -feltoló,..., 1 db",
+          "url": "https://www.dm.hu/p/d/1345864/ebelin-2-az-1-ben-koromagybor-eltavolito-es-feltolo-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:50.931Z",
+          "lastSeenAt": "2026-12-02T13:50:48.426Z",
+          "currentPriceCents": 19900,
+          "currentPriceEurCents": 54,
+          "referencePriceCents": 19900,
+          "referencePriceEurCents": 54
         }
       ]
     },
@@ -657,6 +736,57 @@
       ]
     },
     {
+      "productId": 4236,
+      "brand": "LANGHAARMÄDCHEN",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 153.85,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Shampoo Hydrate&Shine, 300 ml",
+          "url": "https://www.dm.at/p/d/3125097/langhaarmaedchen-shampoo-hydrate-und-shine",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:37:10.215Z",
+          "lastSeenAt": "2026-12-02T13:50:36.341Z",
+          "currentPriceCents": 495,
+          "currentPriceEurCents": 495,
+          "referencePriceCents": 495,
+          "referencePriceEurCents": 495
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Shampoo Hydrate & Shine, 300 ml",
+          "url": "https://www.dm.de/p/d/3125097/langhaarmaedchen-shampoo-hydrate-und-shine",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:00.398Z",
+          "lastSeenAt": "2026-12-02T13:50:40.738Z",
+          "currentPriceCents": 495,
+          "currentPriceEurCents": 495,
+          "referencePriceCents": 495,
+          "referencePriceEurCents": 495
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Hidratáló sampon Hydrate & Shine, fénytelen, fakó..., 300 ml",
+          "url": "https://www.dm.hu/p/d/3125097/langhaarmadchen-hidratalo-sampon-hydrate-shine-fenytelen-fako-es-szaraz-hajra",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:07.326Z",
+          "lastSeenAt": "2026-12-02T13:50:46.812Z",
+          "currentPriceCents": 71900,
+          "currentPriceEurCents": 195,
+          "referencePriceCents": 71900,
+          "referencePriceEurCents": 195
+        }
+      ]
+    },
+    {
       "productId": 7293,
       "brand": "BIC",
       "isCountryExtreme": true,
@@ -718,6 +848,43 @@
           "currentPriceEurCents": 206,
           "referencePriceCents": 75900,
           "referencePriceEurCents": 206
+        }
+      ]
+    },
+    {
+      "productId": 1190,
+      "brand": "Balea PROFESSIONAL",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 148.25,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Maska za barvane lase GLOSSY COLOR, 150 ml",
+          "url": "https://www.dm.si/p/d/3060878/balea-professional-maska-za-barvane-lase-glossy-color",
+          "isPromo": true,
+          "observedAt": "2026-09-17T13:24:59.356Z",
+          "lastSeenAt": "2026-11-16T18:28:41.942Z",
+          "currentPriceCents": 245,
+          "currentPriceEurCents": 245,
+          "referencePriceCents": 355,
+          "referencePriceEurCents": 355
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Fényt adó krém Glossy Color, festett és fénytelen..., 150 ml",
+          "url": "https://www.dm.hu/p/d/3060878/balea-professional-fenyt-ado-krem-glossy-color-festett-es-fenytelen-hajra",
+          "isPromo": true,
+          "observedAt": "2026-10-17T12:10:22.820Z",
+          "lastSeenAt": "2026-11-16T18:29:01.872Z",
+          "currentPriceCents": 29900,
+          "currentPriceEurCents": 81,
+          "referencePriceCents": 52900,
+          "referencePriceEurCents": 143
         }
       ]
     },
@@ -820,43 +987,6 @@
           "currentPriceEurCents": 119,
           "referencePriceCents": 43900,
           "referencePriceEurCents": 119
-        }
-      ]
-    },
-    {
-      "productId": 1190,
-      "brand": "Balea PROFESSIONAL",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 146.53,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Maska za barvane lase GLOSSY COLOR, 150 ml",
-          "url": "https://www.dm.si/p/d/3060878/balea-professional-maska-za-barvane-lase-glossy-color",
-          "isPromo": true,
-          "observedAt": "2026-09-17T13:24:59.356Z",
-          "lastSeenAt": "2026-11-16T18:28:41.942Z",
-          "currentPriceCents": 245,
-          "currentPriceEurCents": 245,
-          "referencePriceCents": 355,
-          "referencePriceEurCents": 355
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Fényt adó krém Glossy Color, festett és fénytelen..., 150 ml",
-          "url": "https://www.dm.hu/p/d/3060878/balea-professional-fenyt-ado-krem-glossy-color-festett-es-fenytelen-hajra",
-          "isPromo": true,
-          "observedAt": "2026-10-17T12:10:22.820Z",
-          "lastSeenAt": "2026-11-16T18:29:01.872Z",
-          "currentPriceCents": 29900,
-          "currentPriceEurCents": 81,
-          "referencePriceCents": 52900,
-          "referencePriceEurCents": 144
         }
       ]
     },
@@ -987,6 +1117,85 @@
           "currentPriceEurCents": 161,
           "referencePriceCents": 59500,
           "referencePriceEurCents": 161
+        }
+      ]
+    },
+    {
+      "productId": 6347,
+      "brand": "ebelin",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 143.83,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Trimer za oblikovanje obrva, više vrsta, 3 kom.",
+          "url": "https://www.dm.hr/p/d/1345197/ebelin-trimer-za-oblikovanje-obrva-vise-vrsta",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:37.197Z",
+          "lastSeenAt": "2026-11-28T16:50:25.107Z",
+          "currentPriceCents": 320,
+          "currentPriceEurCents": 320,
+          "referencePriceCents": 320,
+          "referencePriceEurCents": 320
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Pripomoček za oblikovanje obrvi, več različic, 3 kos",
+          "url": "https://www.dm.si/p/d/1345197/ebelin-pripomocek-za-oblikovanje-obrvi-vec-razlicic",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:44.749Z",
+          "lastSeenAt": "2026-11-28T16:50:23.921Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Augenbrauenformer sortiert, 1 St",
+          "url": "https://www.dm.at/p/d/1345197/ebelin-augenbrauenformer-sortiert",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:00.636Z",
+          "lastSeenAt": "2026-11-28T16:50:28.955Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Augenbrauenformer, 3 St",
+          "url": "https://www.dm.de/p/d/1345197/ebelin-augenbrauenformer",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:43.104Z",
+          "lastSeenAt": "2026-11-28T16:50:36.300Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Szemöldökformázó, többféle, 3 db",
+          "url": "https://www.dm.hu/p/d/1345197/ebelin-szemoldokformazo-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:55.609Z",
+          "lastSeenAt": "2026-11-28T16:50:41.608Z",
+          "currentPriceCents": 59900,
+          "currentPriceEurCents": 162,
+          "referencePriceCents": 59900,
+          "referencePriceEurCents": 162
         }
       ]
     },
@@ -1205,85 +1414,6 @@
           "currentPriceEurCents": 76,
           "referencePriceCents": 27900,
           "referencePriceEurCents": 76
-        }
-      ]
-    },
-    {
-      "productId": 6347,
-      "brand": "ebelin",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 142.33,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Trimer za oblikovanje obrva, više vrsta, 3 kom.",
-          "url": "https://www.dm.hr/p/d/1345197/ebelin-trimer-za-oblikovanje-obrva-vise-vrsta",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:37.197Z",
-          "lastSeenAt": "2026-11-28T16:50:25.107Z",
-          "currentPriceCents": 320,
-          "currentPriceEurCents": 320,
-          "referencePriceCents": 320,
-          "referencePriceEurCents": 320
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Pripomoček za oblikovanje obrvi, več različic, 3 kos",
-          "url": "https://www.dm.si/p/d/1345197/ebelin-pripomocek-za-oblikovanje-obrvi-vec-razlicic",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:44.749Z",
-          "lastSeenAt": "2026-11-28T16:50:23.921Z",
-          "currentPriceCents": 395,
-          "currentPriceEurCents": 395,
-          "referencePriceCents": 395,
-          "referencePriceEurCents": 395
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Augenbrauenformer sortiert, 1 St",
-          "url": "https://www.dm.at/p/d/1345197/ebelin-augenbrauenformer-sortiert",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:00.636Z",
-          "lastSeenAt": "2026-11-28T16:50:28.955Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Augenbrauenformer, 3 St",
-          "url": "https://www.dm.de/p/d/1345197/ebelin-augenbrauenformer",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:43.104Z",
-          "lastSeenAt": "2026-11-28T16:50:36.300Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Szemöldökformázó, többféle, 3 db",
-          "url": "https://www.dm.hu/p/d/1345197/ebelin-szemoldokformazo-tobbfele",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:55.609Z",
-          "lastSeenAt": "2026-11-28T16:50:41.608Z",
-          "currentPriceCents": 59900,
-          "currentPriceEurCents": 163,
-          "referencePriceCents": 59900,
-          "referencePriceEurCents": 163
         }
       ]
     },
@@ -1641,61 +1771,10 @@
       ]
     },
     {
-      "productId": 11353,
-      "brand": "BIC",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 131.53,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Soleil Escape jednokratne britvice, 2 kom.",
-          "url": "https://www.dm.hr/p/d/2478291/bic-soleil-escape-jednokratne-britvice",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:08.143Z",
-          "lastSeenAt": "2026-11-27T21:11:35.342Z",
-          "currentPriceCents": 550,
-          "currentPriceEurCents": 550,
-          "referencePriceCents": 550,
-          "referencePriceEurCents": 550
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Damski brivnik za enkratno uporabo Soleil escape, 2 kos",
-          "url": "https://www.dm.si/p/d/2478291/bic-damski-brivnik-za-enkratno-uporabo-soleil-escape",
-          "isPromo": false,
-          "observedAt": "2026-11-27T21:11:33.827Z",
-          "lastSeenAt": "2026-11-27T21:11:33.827Z",
-          "currentPriceCents": 815,
-          "currentPriceEurCents": 815,
-          "referencePriceCents": 815,
-          "referencePriceEurCents": 815
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Női eldobható borotva 5 pengés Soleil Escape, 2 db",
-          "url": "https://www.dm.hu/p/d/2478291/bic-noi-eldobhato-borotva-5-penges-soleil-escape",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:11.497Z",
-          "lastSeenAt": "2026-11-27T21:11:52.608Z",
-          "currentPriceCents": 129900,
-          "currentPriceEurCents": 352,
-          "referencePriceCents": 129900,
-          "referencePriceEurCents": 352
-        }
-      ]
-    },
-    {
       "productId": 1210,
       "brand": "Balea med",
       "isCountryExtreme": true,
-      "overallPercentDiff": 131.13,
+      "overallPercentDiff": 133.33,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1764,74 +1843,9 @@
           "observedAt": "2026-09-01T12:29:46.464Z",
           "lastSeenAt": "2026-11-03T11:54:14.891Z",
           "currentPriceCents": 38900,
-          "currentPriceEurCents": 106,
+          "currentPriceEurCents": 105,
           "referencePriceCents": 38900,
-          "referencePriceEurCents": 106
-        }
-      ]
-    },
-    {
-      "productId": 3575,
-      "brand": "Visiomax",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 126.32,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Kapljice za oči s hialuronsko kislino 0,1 %, 15 ml",
-          "url": "https://www.dm.si/p/d/1314957/visiomax-kapljice-za-oci-s-hialuronsko-kislino-0-1",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:06:53.717Z",
-          "lastSeenAt": "2026-11-18T17:13:03.181Z",
-          "currentPriceCents": 545,
-          "currentPriceEurCents": 545,
-          "referencePriceCents": 545,
-          "referencePriceEurCents": 545
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Augentropfen mit Hyaluron, 15 ml",
-          "url": "https://www.dm.at/p/d/1314957/visiomax-augentropfen-mit-hyaluron",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:14.610Z",
-          "lastSeenAt": "2026-11-18T17:13:11.432Z",
-          "currentPriceCents": 625,
-          "currentPriceEurCents": 625,
-          "referencePriceCents": 625,
-          "referencePriceEurCents": 625
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Augentropfen mit 0,1% Hyaluron, 15 ml",
-          "url": "https://www.dm.de/p/d/1314957/visiomax-augentropfen-mit-0-1-prozent-hyaluron",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:21.148Z",
-          "lastSeenAt": "2026-11-18T17:13:17.468Z",
-          "currentPriceCents": 645,
-          "currentPriceEurCents": 645,
-          "referencePriceCents": 645,
-          "referencePriceEurCents": 645
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Szemcsepp 0,1% hialuronsavval, 15 ml",
-          "url": "https://www.dm.hu/p/d/1314957/visiomax-szemcsepp-0-1-hialuronsavval",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:07.326Z",
-          "lastSeenAt": "2026-11-18T17:13:25.550Z",
-          "currentPriceCents": 104900,
-          "currentPriceEurCents": 285,
-          "referencePriceCents": 104900,
-          "referencePriceEurCents": 285
+          "referencePriceEurCents": 105
         }
       ]
     }
