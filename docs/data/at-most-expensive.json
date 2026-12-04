@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-03T04:43:19.804Z",
+  "generatedAt": "2026-12-04T05:48:08.395Z",
   "fx": {
-    "asOf": "2026-12-02",
+    "asOf": "2026-12-03",
     "rates": {
-      "USD": 1.0856,
-      "JPY": 175.17,
-      "CZK": 24.337,
-      "DKK": 7.4734,
-      "GBP": 0.83385,
-      "HUF": 368.83,
-      "PLN": 4.4228,
-      "RON": 5.3379,
-      "SEK": 11.228,
-      "CHF": 0.9223,
+      "USD": 1.0827,
+      "JPY": 173.61,
+      "CZK": 24.331,
+      "DKK": 7.4733,
+      "GBP": 0.834,
+      "HUF": 369.48,
+      "PLN": 4.4325,
+      "RON": 5.342,
+      "SEK": 11.2225,
+      "CHF": 0.9187,
       "ISK": 137,
-      "NOK": 10.684,
-      "TRY": 55.2163,
-      "AUD": 1.6386,
-      "BRL": 6.0715,
-      "CAD": 1.5477,
-      "CNY": 7.2306,
-      "HKD": 8.5072,
-      "IDR": 19988.12,
-      "ILS": 3.5439,
-      "INR": 100.949,
-      "KRW": 1441.01,
-      "MXN": 21.2887,
-      "MYR": 4.5194,
-      "NZD": 2.0022,
-      "PHP": 69.466,
-      "SGD": 1.4055,
-      "THB": 36.97,
-      "ZAR": 18.9029
+      "NOK": 10.677,
+      "TRY": 55.0911,
+      "AUD": 1.6363,
+      "BRL": 6.0878,
+      "CAD": 1.5439,
+      "CNY": 7.2094,
+      "HKD": 8.4807,
+      "IDR": 19926.61,
+      "ILS": 3.537,
+      "INR": 100.6625,
+      "KRW": 1430.79,
+      "MXN": 21.2791,
+      "MYR": 4.5132,
+      "NZD": 2.0041,
+      "PHP": 69.396,
+      "SGD": 1.4007,
+      "THB": 36.612,
+      "ZAR": 18.7806
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -43,7 +43,7 @@
       "productId": 3114,
       "brand": "SEINZ.",
       "isCountryExtreme": true,
-      "overallPercentDiff": 333.82,
+      "overallPercentDiff": 340.3,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -98,9 +98,9 @@
           "observedAt": "2026-10-09T15:16:31.469Z",
           "lastSeenAt": "2026-11-08T15:09:24.786Z",
           "currentPriceCents": 24900,
-          "currentPriceEurCents": 68,
+          "currentPriceEurCents": 67,
           "referencePriceCents": 24900,
-          "referencePriceEurCents": 68
+          "referencePriceEurCents": 67
         }
       ]
     },
@@ -163,9 +163,9 @@
           "observedAt": "2026-09-01T12:32:16.800Z",
           "lastSeenAt": "2026-11-13T12:09:04.712Z",
           "currentPriceCents": 69900,
-          "currentPriceEurCents": 190,
+          "currentPriceEurCents": 189,
           "referencePriceCents": 69900,
-          "referencePriceEurCents": 190
+          "referencePriceEurCents": 189
         }
       ]
     },
@@ -224,7 +224,7 @@
       "productId": 39854,
       "brand": "Varta",
       "isCountryExtreme": true,
-      "overallPercentDiff": 220.28,
+      "overallPercentDiff": 221.76,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -251,9 +251,9 @@
           "observedAt": "2026-09-01T12:31:00.665Z",
           "lastSeenAt": "2026-11-25T14:15:57.962Z",
           "currentPriceCents": 79900,
-          "currentPriceEurCents": 217,
+          "currentPriceEurCents": 216,
           "referencePriceCents": 79900,
-          "referencePriceEurCents": 217
+          "referencePriceEurCents": 216
         }
       ]
     },
@@ -474,7 +474,7 @@
       "productId": 15502,
       "brand": "Balea",
       "isCountryExtreme": true,
-      "overallPercentDiff": 197.13,
+      "overallPercentDiff": 198.35,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -529,9 +529,9 @@
           "observedAt": "2026-09-01T12:30:04.184Z",
           "lastSeenAt": "2026-11-07T14:53:41.614Z",
           "currentPriceCents": 89900,
-          "currentPriceEurCents": 244,
+          "currentPriceEurCents": 243,
           "referencePriceCents": 89900,
-          "referencePriceEurCents": 244
+          "referencePriceEurCents": 243
         }
       ]
     },
@@ -610,6 +610,85 @@
       ]
     },
     {
+      "productId": 7190,
+      "brand": "ebelin",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 176.12,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Rašpica protiv listanja noktiju, više vrsta, 1 kom.",
+          "url": "https://www.dm.hr/p/d/1345882/ebelin-raspica-protiv-listanja-noktiju-vise-vrsta",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:41.759Z",
+          "lastSeenAt": "2026-11-07T14:53:21.001Z",
+          "currentPriceCents": 125,
+          "currentPriceEurCents": 125,
+          "referencePriceCents": 125,
+          "referencePriceEurCents": 125
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Pilica proti razcepljenim nohtom, več različic, 1 kos",
+          "url": "https://www.dm.si/p/d/1345882/ebelin-pilica-proti-razcepljenim-nohtom-vec-razlicic",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:00.003Z",
+          "lastSeenAt": "2026-11-07T14:53:25.799Z",
+          "currentPriceCents": 165,
+          "currentPriceEurCents": 165,
+          "referencePriceCents": 165,
+          "referencePriceEurCents": 165
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Nagelfeile Anti-Splitter sortiert, 1 St",
+          "url": "https://www.dm.at/p/d/1345882/ebelin-nagelfeile-anti-splitter-sortiert",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:36.315Z",
+          "lastSeenAt": "2026-11-07T14:53:31.135Z",
+          "currentPriceCents": 185,
+          "currentPriceEurCents": 185,
+          "referencePriceCents": 185,
+          "referencePriceEurCents": 185
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Nagelfeile Anti-Splitter, 1 St",
+          "url": "https://www.dm.de/p/d/1345882/ebelin-nagelfeile-anti-splitter",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:35.778Z",
+          "lastSeenAt": "2026-11-07T14:53:38.142Z",
+          "currentPriceCents": 125,
+          "currentPriceEurCents": 125,
+          "referencePriceCents": 125,
+          "referencePriceEurCents": 125
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Körömreszelő töredezett körmökre, többféle, 1 db",
+          "url": "https://www.dm.hu/p/d/1345882/ebelin-koromreszelo-toredezett-kormokre-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:02.558Z",
+          "lastSeenAt": "2026-11-07T14:53:41.614Z",
+          "currentPriceCents": 24900,
+          "currentPriceEurCents": 67,
+          "referencePriceCents": 24900,
+          "referencePriceEurCents": 67
+        }
+      ]
+    },
+    {
       "productId": 28843,
       "brand": "GUHL",
       "isCountryExtreme": true,
@@ -684,85 +763,6 @@
       ]
     },
     {
-      "productId": 7190,
-      "brand": "ebelin",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 172.06,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Rašpica protiv listanja noktiju, više vrsta, 1 kom.",
-          "url": "https://www.dm.hr/p/d/1345882/ebelin-raspica-protiv-listanja-noktiju-vise-vrsta",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:41.759Z",
-          "lastSeenAt": "2026-11-07T14:53:21.001Z",
-          "currentPriceCents": 125,
-          "currentPriceEurCents": 125,
-          "referencePriceCents": 125,
-          "referencePriceEurCents": 125
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Pilica proti razcepljenim nohtom, več različic, 1 kos",
-          "url": "https://www.dm.si/p/d/1345882/ebelin-pilica-proti-razcepljenim-nohtom-vec-razlicic",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:00.003Z",
-          "lastSeenAt": "2026-11-07T14:53:25.799Z",
-          "currentPriceCents": 165,
-          "currentPriceEurCents": 165,
-          "referencePriceCents": 165,
-          "referencePriceEurCents": 165
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Nagelfeile Anti-Splitter sortiert, 1 St",
-          "url": "https://www.dm.at/p/d/1345882/ebelin-nagelfeile-anti-splitter-sortiert",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:36.315Z",
-          "lastSeenAt": "2026-11-07T14:53:31.135Z",
-          "currentPriceCents": 185,
-          "currentPriceEurCents": 185,
-          "referencePriceCents": 185,
-          "referencePriceEurCents": 185
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Nagelfeile Anti-Splitter, 1 St",
-          "url": "https://www.dm.de/p/d/1345882/ebelin-nagelfeile-anti-splitter",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:35.778Z",
-          "lastSeenAt": "2026-11-07T14:53:38.142Z",
-          "currentPriceCents": 125,
-          "currentPriceEurCents": 125,
-          "referencePriceCents": 125,
-          "referencePriceEurCents": 125
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Körömreszelő töredezett körmökre, többféle, 1 db",
-          "url": "https://www.dm.hu/p/d/1345882/ebelin-koromreszelo-toredezett-kormokre-tobbfele",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:02.558Z",
-          "lastSeenAt": "2026-11-07T14:53:41.614Z",
-          "currentPriceCents": 24900,
-          "currentPriceEurCents": 68,
-          "referencePriceCents": 24900,
-          "referencePriceEurCents": 68
-        }
-      ]
-    },
-    {
       "productId": 65216,
       "brand": "SEINZ.",
       "isCountryExtreme": true,
@@ -824,6 +824,71 @@
           "currentPriceEurCents": 111,
           "referencePriceCents": 40900,
           "referencePriceEurCents": 111
+        }
+      ]
+    },
+    {
+      "productId": 3190,
+      "brand": "Balea med",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 162.38,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Šampon za kosu Ultra Sensitive, 250 ml",
+          "url": "https://www.dm.hr/p/d/1569035/balea-med-sampon-za-kosu-ultra-sensitive",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:03:54.638Z",
+          "lastSeenAt": "2026-11-05T12:15:47.698Z",
+          "currentPriceCents": 210,
+          "currentPriceEurCents": 210,
+          "referencePriceCents": 210,
+          "referencePriceEurCents": 210
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Shampoo Ultra Sensitiv, 250 ml",
+          "url": "https://www.dm.at/p/d/1569035/balea-med-shampoo-ultra-sensitiv",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:56:02.008Z",
+          "lastSeenAt": "2026-11-05T12:15:55.225Z",
+          "currentPriceCents": 265,
+          "currentPriceEurCents": 265,
+          "referencePriceCents": 265,
+          "referencePriceEurCents": 265
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Shampoo Ultra Sensitive, 250 ml",
+          "url": "https://www.dm.de/p/d/1569035/balea-med-shampoo-ultra-sensitive",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:16.904Z",
+          "lastSeenAt": "2026-11-05T12:15:56.360Z",
+          "currentPriceCents": 175,
+          "currentPriceEurCents": 175,
+          "referencePriceCents": 175,
+          "referencePriceEurCents": 175
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Ultra szenzitív sampon érzékeny fejbőrre, 250 ml",
+          "url": "https://www.dm.hu/p/d/1569035/balea-med-ultra-szenzitiv-sampon-erzekeny-fejborre",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:41.384Z",
+          "lastSeenAt": "2026-11-05T12:16:03.730Z",
+          "currentPriceCents": 37500,
+          "currentPriceEurCents": 101,
+          "referencePriceCents": 37500,
+          "referencePriceEurCents": 101
         }
       ]
     },
@@ -1047,71 +1112,6 @@
           "currentPriceEurCents": 78,
           "referencePriceCents": 28900,
           "referencePriceEurCents": 78
-        }
-      ]
-    },
-    {
-      "productId": 3190,
-      "brand": "Balea med",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 159.8,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Šampon za kosu Ultra Sensitive, 250 ml",
-          "url": "https://www.dm.hr/p/d/1569035/balea-med-sampon-za-kosu-ultra-sensitive",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:03:54.638Z",
-          "lastSeenAt": "2026-11-05T12:15:47.698Z",
-          "currentPriceCents": 210,
-          "currentPriceEurCents": 210,
-          "referencePriceCents": 210,
-          "referencePriceEurCents": 210
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Shampoo Ultra Sensitiv, 250 ml",
-          "url": "https://www.dm.at/p/d/1569035/balea-med-shampoo-ultra-sensitiv",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:56:02.008Z",
-          "lastSeenAt": "2026-11-05T12:15:55.225Z",
-          "currentPriceCents": 265,
-          "currentPriceEurCents": 265,
-          "referencePriceCents": 265,
-          "referencePriceEurCents": 265
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Shampoo Ultra Sensitive, 250 ml",
-          "url": "https://www.dm.de/p/d/1569035/balea-med-shampoo-ultra-sensitive",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:16.904Z",
-          "lastSeenAt": "2026-11-05T12:15:56.360Z",
-          "currentPriceCents": 175,
-          "currentPriceEurCents": 175,
-          "referencePriceCents": 175,
-          "referencePriceEurCents": 175
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Ultra szenzitív sampon érzékeny fejbőrre, 250 ml",
-          "url": "https://www.dm.hu/p/d/1569035/balea-med-ultra-szenzitiv-sampon-erzekeny-fejborre",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:41.384Z",
-          "lastSeenAt": "2026-11-05T12:16:03.730Z",
-          "currentPriceCents": 37500,
-          "currentPriceEurCents": 102,
-          "referencePriceCents": 37500,
-          "referencePriceEurCents": 102
         }
       ]
     },
@@ -1575,7 +1575,7 @@
           "currentPriceCents": 9900,
           "currentPriceEurCents": 27,
           "referencePriceCents": 24900,
-          "referencePriceEurCents": 68
+          "referencePriceEurCents": 67
         }
       ]
     },

@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-03T04:43:19.804Z",
+  "generatedAt": "2026-12-04T05:48:08.395Z",
   "fx": {
-    "asOf": "2026-12-02",
+    "asOf": "2026-12-03",
     "rates": {
-      "USD": 1.0856,
-      "JPY": 175.17,
-      "CZK": 24.337,
-      "DKK": 7.4734,
-      "GBP": 0.83385,
-      "HUF": 368.83,
-      "PLN": 4.4228,
-      "RON": 5.3379,
-      "SEK": 11.228,
-      "CHF": 0.9223,
+      "USD": 1.0827,
+      "JPY": 173.61,
+      "CZK": 24.331,
+      "DKK": 7.4733,
+      "GBP": 0.834,
+      "HUF": 369.48,
+      "PLN": 4.4325,
+      "RON": 5.342,
+      "SEK": 11.2225,
+      "CHF": 0.9187,
       "ISK": 137,
-      "NOK": 10.684,
-      "TRY": 55.2163,
-      "AUD": 1.6386,
-      "BRL": 6.0715,
-      "CAD": 1.5477,
-      "CNY": 7.2306,
-      "HKD": 8.5072,
-      "IDR": 19988.12,
-      "ILS": 3.5439,
-      "INR": 100.949,
-      "KRW": 1441.01,
-      "MXN": 21.2887,
-      "MYR": 4.5194,
-      "NZD": 2.0022,
-      "PHP": 69.466,
-      "SGD": 1.4055,
-      "THB": 36.97,
-      "ZAR": 18.9029
+      "NOK": 10.677,
+      "TRY": 55.0911,
+      "AUD": 1.6363,
+      "BRL": 6.0878,
+      "CAD": 1.5439,
+      "CNY": 7.2094,
+      "HKD": 8.4807,
+      "IDR": 19926.61,
+      "ILS": 3.537,
+      "INR": 100.6625,
+      "KRW": 1430.79,
+      "MXN": 21.2791,
+      "MYR": 4.5132,
+      "NZD": 2.0041,
+      "PHP": 69.396,
+      "SGD": 1.4007,
+      "THB": 36.612,
+      "ZAR": 18.7806
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -112,9 +112,9 @@
           "observedAt": "2026-10-18T12:36:09.737Z",
           "lastSeenAt": "2026-11-17T13:18:13.918Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 813,
+          "currentPriceEurCents": 812,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 813
+          "referencePriceEurCents": 812
         }
       ]
     },
@@ -683,7 +683,7 @@
       "productId": 12578,
       "brand": "Balea PROFESSIONAL",
       "isCountryExtreme": true,
-      "overallPercentDiff": 134.04,
+      "overallPercentDiff": 135.71,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -752,9 +752,9 @@
           "observedAt": "2026-09-01T12:30:17.495Z",
           "lastSeenAt": "2026-11-18T17:13:25.550Z",
           "currentPriceCents": 51900,
-          "currentPriceEurCents": 141,
+          "currentPriceEurCents": 140,
           "referencePriceCents": 51900,
-          "referencePriceEurCents": 141
+          "referencePriceEurCents": 140
         }
       ]
     },
@@ -996,6 +996,57 @@
       ]
     },
     {
+      "productId": 6296,
+      "brand": "Signal",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 124.36,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Dječja mini četkica za zube – ultra soft, 2 - 6..., 1 kom.",
+          "url": "https://www.dm.hr/p/d/1015323/signal-djecja-mini-cetkica-za-zube-ultra-soft-2-6-god",
+          "isPromo": false,
+          "observedAt": "2026-12-03T18:07:45.299Z",
+          "lastSeenAt": "2026-12-03T18:07:45.299Z",
+          "currentPriceCents": 350,
+          "currentPriceEurCents": 350,
+          "referencePriceCents": 350,
+          "referencePriceEurCents": 350
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Zobna ščetka za otroke, Ultra Soft, več različic, 1 kos",
+          "url": "https://www.dm.si/p/d/1015323/signal-zobna-scetka-za-otroke-ultra-soft-vec-razlicic",
+          "isPromo": false,
+          "observedAt": "2026-11-03T11:53:39.659Z",
+          "lastSeenAt": "2026-12-03T18:07:39.498Z",
+          "currentPriceCents": 325,
+          "currentPriceEurCents": 325,
+          "referencePriceCents": 325,
+          "referencePriceEurCents": 325
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Fogkefe Kids puha sörtéjű, tapadókorongos 2-6..., 1 db",
+          "url": "https://www.dm.hu/p/d/1015323/signal-fogkefe-kids-puha-sorteju-tapadokorongos-2-6-eveseknek-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:29:59.422Z",
+          "lastSeenAt": "2026-12-03T18:08:00.775Z",
+          "currentPriceCents": 57500,
+          "currentPriceEurCents": 156,
+          "referencePriceCents": 57500,
+          "referencePriceEurCents": 156
+        }
+      ]
+    },
+    {
       "productId": 12425,
       "brand": "Oral-B",
       "isCountryExtreme": true,
@@ -1105,9 +1156,9 @@
           "observedAt": "2026-11-23T20:09:25.333Z",
           "lastSeenAt": "2026-11-23T20:09:25.333Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 298,
+          "currentPriceEurCents": 297,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 298
+          "referencePriceEurCents": 297
         }
       ]
     },
@@ -1277,7 +1328,7 @@
       "productId": 5201,
       "brand": "Balea PROFESSIONAL",
       "isCountryExtreme": true,
-      "overallPercentDiff": 109.22,
+      "overallPercentDiff": 110.71,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1346,9 +1397,9 @@
           "observedAt": "2026-09-01T12:31:35.276Z",
           "lastSeenAt": "2026-11-15T15:38:48.145Z",
           "currentPriceCents": 51900,
-          "currentPriceEurCents": 141,
+          "currentPriceEurCents": 140,
           "referencePriceCents": 51900,
-          "referencePriceEurCents": 141
+          "referencePriceEurCents": 140
         }
       ]
     },
@@ -1683,43 +1734,6 @@
           "currentPriceEurCents": 162,
           "referencePriceCents": 59900,
           "referencePriceEurCents": 162
-        }
-      ]
-    },
-    {
-      "productId": 7648,
-      "brand": "trend !t up",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 103.7,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Powder Blush rumenilo – 090 Purpur, 5 g",
-          "url": "https://www.dm.hr/p/d/3043238/trend-t-up-powder-blush-rumenilo-090-purpur",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:45.205Z",
-          "lastSeenAt": "2026-11-13T12:08:44.682Z",
-          "currentPriceCents": 275,
-          "currentPriceEurCents": 275,
-          "referencePriceCents": 275,
-          "referencePriceEurCents": 275
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Arcpirosító, 090 Purpur, 2 g",
-          "url": "https://www.dm.hu/p/d/3043238/trend-t-up-arcpirosito-090-purpur",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:55.609Z",
-          "lastSeenAt": "2026-11-13T12:09:04.712Z",
-          "currentPriceCents": 49900,
-          "currentPriceEurCents": 135,
-          "referencePriceCents": 49900,
-          "referencePriceEurCents": 135
         }
       ]
     }

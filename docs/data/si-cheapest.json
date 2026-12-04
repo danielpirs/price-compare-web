@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-03T04:43:19.804Z",
+  "generatedAt": "2026-12-04T05:48:08.395Z",
   "fx": {
-    "asOf": "2026-12-02",
+    "asOf": "2026-12-03",
     "rates": {
-      "USD": 1.0856,
-      "JPY": 175.17,
-      "CZK": 24.337,
-      "DKK": 7.4734,
-      "GBP": 0.83385,
-      "HUF": 368.83,
-      "PLN": 4.4228,
-      "RON": 5.3379,
-      "SEK": 11.228,
-      "CHF": 0.9223,
+      "USD": 1.0827,
+      "JPY": 173.61,
+      "CZK": 24.331,
+      "DKK": 7.4733,
+      "GBP": 0.834,
+      "HUF": 369.48,
+      "PLN": 4.4325,
+      "RON": 5.342,
+      "SEK": 11.2225,
+      "CHF": 0.9187,
       "ISK": 137,
-      "NOK": 10.684,
-      "TRY": 55.2163,
-      "AUD": 1.6386,
-      "BRL": 6.0715,
-      "CAD": 1.5477,
-      "CNY": 7.2306,
-      "HKD": 8.5072,
-      "IDR": 19988.12,
-      "ILS": 3.5439,
-      "INR": 100.949,
-      "KRW": 1441.01,
-      "MXN": 21.2887,
-      "MYR": 4.5194,
-      "NZD": 2.0022,
-      "PHP": 69.466,
-      "SGD": 1.4055,
-      "THB": 36.97,
-      "ZAR": 18.9029
+      "NOK": 10.677,
+      "TRY": 55.0911,
+      "AUD": 1.6363,
+      "BRL": 6.0878,
+      "CAD": 1.5439,
+      "CNY": 7.2094,
+      "HKD": 8.4807,
+      "IDR": 19926.61,
+      "ILS": 3.537,
+      "INR": 100.6625,
+      "KRW": 1430.79,
+      "MXN": 21.2791,
+      "MYR": 4.5132,
+      "NZD": 2.0041,
+      "PHP": 69.396,
+      "SGD": 1.4007,
+      "THB": 36.612,
+      "ZAR": 18.7806
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -43,7 +43,7 @@
       "productId": 2140,
       "brand": "ebelin",
       "isCountryExtreme": true,
-      "overallPercentDiff": 231.11,
+      "overallPercentDiff": 230.56,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -112,9 +112,9 @@
           "observedAt": "2026-09-01T12:31:00.665Z",
           "lastSeenAt": "2026-11-14T11:25:59.531Z",
           "currentPriceCents": 219900,
-          "currentPriceEurCents": 596,
+          "currentPriceEurCents": 595,
           "referencePriceCents": 219900,
-          "referencePriceEurCents": 596
+          "referencePriceEurCents": 595
         }
       ]
     },
@@ -122,7 +122,7 @@
       "productId": 5557,
       "brand": "Profissimo",
       "isCountryExtreme": true,
-      "overallPercentDiff": 225.45,
+      "overallPercentDiff": 223.64,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -177,9 +177,9 @@
           "observedAt": "2026-09-01T12:30:58.541Z",
           "lastSeenAt": "2026-11-30T21:21:58.549Z",
           "currentPriceCents": 65900,
-          "currentPriceEurCents": 179,
+          "currentPriceEurCents": 178,
           "referencePriceCents": 65900,
-          "referencePriceEurCents": 179
+          "referencePriceEurCents": 178
         }
       ]
     },
@@ -312,7 +312,7 @@
       "productId": 10277,
       "brand": "Erdal",
       "isCountryExtreme": true,
-      "overallPercentDiff": 140.89,
+      "overallPercentDiff": 140.44,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -381,9 +381,9 @@
           "observedAt": "2026-09-01T12:32:51.781Z",
           "lastSeenAt": "2026-11-17T13:18:13.918Z",
           "currentPriceCents": 199900,
-          "currentPriceEurCents": 542,
+          "currentPriceEurCents": 541,
           "referencePriceCents": 199900,
-          "referencePriceEurCents": 542
+          "referencePriceEurCents": 541
         }
       ]
     },
@@ -456,7 +456,7 @@
       "productId": 802,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 138.74,
+      "overallPercentDiff": 138.24,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -483,9 +483,9 @@
           "observedAt": "2026-09-01T12:33:11.663Z",
           "lastSeenAt": "2026-11-17T13:18:12.228Z",
           "currentPriceCents": 699900,
-          "currentPriceEurCents": 1898,
+          "currentPriceEurCents": 1894,
           "referencePriceCents": 699900,
-          "referencePriceEurCents": 1898
+          "referencePriceEurCents": 1894
         },
         {
           "countryCode": "SI",
@@ -507,7 +507,7 @@
       "productId": 7039,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 138.74,
+      "overallPercentDiff": 138.24,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -534,9 +534,9 @@
           "observedAt": "2026-09-01T12:33:09.616Z",
           "lastSeenAt": "2026-11-16T18:29:01.872Z",
           "currentPriceCents": 699900,
-          "currentPriceEurCents": 1898,
+          "currentPriceEurCents": 1894,
           "referencePriceCents": 699900,
-          "referencePriceEurCents": 1898
+          "referencePriceEurCents": 1894
         },
         {
           "countryCode": "SI",
@@ -627,9 +627,9 @@
           "observedAt": "2026-11-24T19:29:23.149Z",
           "lastSeenAt": "2026-11-24T19:29:23.149Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 298,
+          "currentPriceEurCents": 297,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 298
+          "referencePriceEurCents": 297
         }
       ]
     },
@@ -702,7 +702,7 @@
       "productId": 12161,
       "brand": "meridol",
       "isCountryExtreme": true,
-      "overallPercentDiff": 132.38,
+      "overallPercentDiff": 131.75,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -757,9 +757,9 @@
           "observedAt": "2026-09-01T12:32:32.640Z",
           "lastSeenAt": "2026-11-27T21:11:52.608Z",
           "currentPriceCents": 269900,
-          "currentPriceEurCents": 732,
+          "currentPriceEurCents": 730,
           "referencePriceCents": 269900,
-          "referencePriceEurCents": 732
+          "referencePriceEurCents": 730
         }
       ]
     },
@@ -846,7 +846,7 @@
       "productId": 16745,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 125.23,
+      "overallPercentDiff": 124.62,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -887,9 +887,9 @@
           "observedAt": "2026-09-01T12:30:07.326Z",
           "lastSeenAt": "2026-11-12T16:47:01.536Z",
           "currentPriceCents": 269900,
-          "currentPriceEurCents": 732,
+          "currentPriceEurCents": 730,
           "referencePriceCents": 269900,
-          "referencePriceEurCents": 732
+          "referencePriceEurCents": 730
         }
       ]
     },
@@ -897,7 +897,7 @@
       "productId": 8783,
       "brand": "Profissimo",
       "isCountryExtreme": true,
-      "overallPercentDiff": 120.74,
+      "overallPercentDiff": 120,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -966,9 +966,9 @@
           "observedAt": "2026-11-26T21:27:20.172Z",
           "lastSeenAt": "2026-11-26T21:27:20.172Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 298,
+          "currentPriceEurCents": 297,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 298
+          "referencePriceEurCents": 297
         }
       ]
     },
@@ -1110,9 +1110,9 @@
           "observedAt": "2026-11-23T20:09:25.333Z",
           "lastSeenAt": "2026-11-23T20:09:25.333Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 298,
+          "currentPriceEurCents": 297,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 298
+          "referencePriceEurCents": 297
         }
       ]
     },
@@ -1233,247 +1233,6 @@
       ]
     },
     {
-      "productId": 16164,
-      "brand": "Fascino",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 111.19,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Dokolenke 30 DEN, 35-38, črne, 1 kos",
-          "url": "https://www.dm.si/p/d/1640735/fascino-dokolenke-30-den-35-38-crne",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:52.544Z",
-          "lastSeenAt": "2026-11-12T16:46:41.162Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Térdharisnya 30den, szemlefutás-biztos, fekete,..., 1 db",
-          "url": "https://www.dm.hu/p/d/1640735/fascino-terdharisnya-30den-szemlefutas-biztos-fekete-35-38",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:10.466Z",
-          "lastSeenAt": "2026-11-12T16:47:01.536Z",
-          "currentPriceCents": 229900,
-          "currentPriceEurCents": 623,
-          "referencePriceCents": 229900,
-          "referencePriceEurCents": 623
-        }
-      ]
-    },
-    {
-      "productId": 22534,
-      "brand": "Fascino",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 111.19,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Dokolenke 30 den odporne proti trganju v črni..., 1 kos",
-          "url": "https://www.dm.si/p/d/1640736/fascino-dokolenke-30-den-odporne-proti-trganju-v-crni-barvi-39-42",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:00.003Z",
-          "lastSeenAt": "2026-11-11T16:07:49.950Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Térdharisnya 30den, szemlefutás-biztos, fekete,..., 1 db",
-          "url": "https://www.dm.hu/p/d/1640736/fascino-terdharisnya-30den-szemlefutas-biztos-fekete-39-42",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:13.724Z",
-          "lastSeenAt": "2026-11-11T16:08:03.442Z",
-          "currentPriceCents": 229900,
-          "currentPriceEurCents": 623,
-          "referencePriceCents": 229900,
-          "referencePriceEurCents": 623
-        }
-      ]
-    },
-    {
-      "productId": 22637,
-      "brand": "Fascino",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 111.19,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Dokolenke 30 DEN, 39/42, honey, 1 kos",
-          "url": "https://www.dm.si/p/d/1493482/fascino-dokolenke-30-den-39-42-honey",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:01.846Z",
-          "lastSeenAt": "2026-11-15T15:38:21.341Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Térdharisnya 30den, szemlefutás-biztos, honey,..., 1 db",
-          "url": "https://www.dm.hu/p/d/1493482/fascino-terdharisnya-30den-szemlefutas-biztos-honey-39-42",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:07.326Z",
-          "lastSeenAt": "2026-11-15T15:38:48.145Z",
-          "currentPriceCents": 229900,
-          "currentPriceEurCents": 623,
-          "referencePriceCents": 229900,
-          "referencePriceEurCents": 623
-        }
-      ]
-    },
-    {
-      "productId": 22665,
-      "brand": "Fascino",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 111.19,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Dokolenke 30 DEN, 35/38, honey, 1 kos",
-          "url": "https://www.dm.si/p/d/1493481/fascino-dokolenke-30-den-35-38-honey",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:01.846Z",
-          "lastSeenAt": "2026-11-16T18:28:44.569Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Kniestrümpfe Laufmaschenstopp honey 30 DEN, Gr...., 1 St",
-          "url": "https://www.dm.at/p/d/1493481/fascino-kniestruempfe-laufmaschenstopp-honey-30-den-gr-35-38-1-paar",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:21.239Z",
-          "lastSeenAt": "2026-11-16T18:28:51.701Z",
-          "currentPriceCents": 395,
-          "currentPriceEurCents": 395,
-          "referencePriceCents": 395,
-          "referencePriceEurCents": 395
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Térdharisnya 30den szemlefutás-biztos, honey,..., 1 db",
-          "url": "https://www.dm.hu/p/d/1493481/fascino-terdharisnya-30den-szemlefutas-biztos-honey-35-38",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:10.466Z",
-          "lastSeenAt": "2026-11-16T18:29:01.872Z",
-          "currentPriceCents": 229900,
-          "currentPriceEurCents": 623,
-          "referencePriceCents": 229900,
-          "referencePriceEurCents": 623
-        }
-      ]
-    },
-    {
-      "productId": 12634,
-      "brand": "dmBio",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 111.11,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Sok od cikle, 500 ml",
-          "url": "https://www.dm.hr/p/d/1446505/dmbio-sok-od-cikle",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:15.395Z",
-          "lastSeenAt": "2026-11-17T13:17:52.702Z",
-          "currentPriceCents": 130,
-          "currentPriceEurCents": 130,
-          "referencePriceCents": 130,
-          "referencePriceEurCents": 130
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Bio sok rdeče pese, 500 ml",
-          "url": "https://www.dm.si/p/d/1446505/dmbio-bio-sok-rdece-pese",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:59.311Z",
-          "lastSeenAt": "2026-11-17T13:17:47.520Z",
-          "currentPriceCents": 90,
-          "currentPriceEurCents": 90,
-          "referencePriceCents": 90,
-          "referencePriceEurCents": 90
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Direktsaft Rote Bete, 500 ml",
-          "url": "https://www.dm.at/p/d/1446505/dmbio-direktsaft-rote-bete",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:37.949Z",
-          "lastSeenAt": "2026-11-17T13:18:00.415Z",
-          "currentPriceCents": 115,
-          "currentPriceEurCents": 115,
-          "referencePriceCents": 115,
-          "referencePriceEurCents": 115
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Direktsaft, Rote Bete, 0,5 l",
-          "url": "https://www.dm.de/p/d/1446505/dmbio-direktsaft-rote-bete",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:14.727Z",
-          "lastSeenAt": "2026-11-17T13:18:10.359Z",
-          "currentPriceCents": 95,
-          "currentPriceEurCents": 95,
-          "referencePriceCents": 95,
-          "referencePriceEurCents": 95
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Bio cékla direktlé, tejsavas erjesztésű, 500 ml",
-          "url": "https://www.dm.hu/p/d/1446505/dmbio-bio-cekla-direktle-tejsavas-erjesztesu",
-          "isPromo": false,
-          "observedAt": "2026-11-17T13:18:12.228Z",
-          "lastSeenAt": "2026-11-17T13:18:12.228Z",
-          "currentPriceCents": 69900,
-          "currentPriceEurCents": 190,
-          "referencePriceCents": 69900,
-          "referencePriceEurCents": 190
-        }
-      ]
-    },
-    {
       "productId": 17228,
       "brand": "Profissimo",
       "isCountryExtreme": true,
@@ -1590,6 +1349,247 @@
       ]
     },
     {
+      "productId": 16164,
+      "brand": "Fascino",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 110.85,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Dokolenke 30 DEN, 35-38, črne, 1 kos",
+          "url": "https://www.dm.si/p/d/1640735/fascino-dokolenke-30-den-35-38-crne",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:52.544Z",
+          "lastSeenAt": "2026-11-12T16:46:41.162Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Térdharisnya 30den, szemlefutás-biztos, fekete,..., 1 db",
+          "url": "https://www.dm.hu/p/d/1640735/fascino-terdharisnya-30den-szemlefutas-biztos-fekete-35-38",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:10.466Z",
+          "lastSeenAt": "2026-11-12T16:47:01.536Z",
+          "currentPriceCents": 229900,
+          "currentPriceEurCents": 622,
+          "referencePriceCents": 229900,
+          "referencePriceEurCents": 622
+        }
+      ]
+    },
+    {
+      "productId": 22534,
+      "brand": "Fascino",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 110.85,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Dokolenke 30 den odporne proti trganju v črni..., 1 kos",
+          "url": "https://www.dm.si/p/d/1640736/fascino-dokolenke-30-den-odporne-proti-trganju-v-crni-barvi-39-42",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:00.003Z",
+          "lastSeenAt": "2026-11-11T16:07:49.950Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Térdharisnya 30den, szemlefutás-biztos, fekete,..., 1 db",
+          "url": "https://www.dm.hu/p/d/1640736/fascino-terdharisnya-30den-szemlefutas-biztos-fekete-39-42",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:13.724Z",
+          "lastSeenAt": "2026-11-11T16:08:03.442Z",
+          "currentPriceCents": 229900,
+          "currentPriceEurCents": 622,
+          "referencePriceCents": 229900,
+          "referencePriceEurCents": 622
+        }
+      ]
+    },
+    {
+      "productId": 22637,
+      "brand": "Fascino",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 110.85,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Dokolenke 30 DEN, 39/42, honey, 1 kos",
+          "url": "https://www.dm.si/p/d/1493482/fascino-dokolenke-30-den-39-42-honey",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:01.846Z",
+          "lastSeenAt": "2026-11-15T15:38:21.341Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Térdharisnya 30den, szemlefutás-biztos, honey,..., 1 db",
+          "url": "https://www.dm.hu/p/d/1493482/fascino-terdharisnya-30den-szemlefutas-biztos-honey-39-42",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:07.326Z",
+          "lastSeenAt": "2026-11-15T15:38:48.145Z",
+          "currentPriceCents": 229900,
+          "currentPriceEurCents": 622,
+          "referencePriceCents": 229900,
+          "referencePriceEurCents": 622
+        }
+      ]
+    },
+    {
+      "productId": 22665,
+      "brand": "Fascino",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 110.85,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Dokolenke 30 DEN, 35/38, honey, 1 kos",
+          "url": "https://www.dm.si/p/d/1493481/fascino-dokolenke-30-den-35-38-honey",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:01.846Z",
+          "lastSeenAt": "2026-11-16T18:28:44.569Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Kniestrümpfe Laufmaschenstopp honey 30 DEN, Gr...., 1 St",
+          "url": "https://www.dm.at/p/d/1493481/fascino-kniestruempfe-laufmaschenstopp-honey-30-den-gr-35-38-1-paar",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:21.239Z",
+          "lastSeenAt": "2026-11-16T18:28:51.701Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Térdharisnya 30den szemlefutás-biztos, honey,..., 1 db",
+          "url": "https://www.dm.hu/p/d/1493481/fascino-terdharisnya-30den-szemlefutas-biztos-honey-35-38",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:10.466Z",
+          "lastSeenAt": "2026-11-16T18:29:01.872Z",
+          "currentPriceCents": 229900,
+          "currentPriceEurCents": 622,
+          "referencePriceCents": 229900,
+          "referencePriceEurCents": 622
+        }
+      ]
+    },
+    {
+      "productId": 12634,
+      "brand": "dmBio",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 110,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Sok od cikle, 500 ml",
+          "url": "https://www.dm.hr/p/d/1446505/dmbio-sok-od-cikle",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:15.395Z",
+          "lastSeenAt": "2026-11-17T13:17:52.702Z",
+          "currentPriceCents": 130,
+          "currentPriceEurCents": 130,
+          "referencePriceCents": 130,
+          "referencePriceEurCents": 130
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Bio sok rdeče pese, 500 ml",
+          "url": "https://www.dm.si/p/d/1446505/dmbio-bio-sok-rdece-pese",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:59.311Z",
+          "lastSeenAt": "2026-11-17T13:17:47.520Z",
+          "currentPriceCents": 90,
+          "currentPriceEurCents": 90,
+          "referencePriceCents": 90,
+          "referencePriceEurCents": 90
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Direktsaft Rote Bete, 500 ml",
+          "url": "https://www.dm.at/p/d/1446505/dmbio-direktsaft-rote-bete",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:37.949Z",
+          "lastSeenAt": "2026-11-17T13:18:00.415Z",
+          "currentPriceCents": 115,
+          "currentPriceEurCents": 115,
+          "referencePriceCents": 115,
+          "referencePriceEurCents": 115
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Direktsaft, Rote Bete, 0,5 l",
+          "url": "https://www.dm.de/p/d/1446505/dmbio-direktsaft-rote-bete",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:14.727Z",
+          "lastSeenAt": "2026-11-17T13:18:10.359Z",
+          "currentPriceCents": 95,
+          "currentPriceEurCents": 95,
+          "referencePriceCents": 95,
+          "referencePriceEurCents": 95
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Bio cékla direktlé, tejsavas erjesztésű, 500 ml",
+          "url": "https://www.dm.hu/p/d/1446505/dmbio-bio-cekla-direktle-tejsavas-erjesztesu",
+          "isPromo": false,
+          "observedAt": "2026-11-17T13:18:12.228Z",
+          "lastSeenAt": "2026-11-17T13:18:12.228Z",
+          "currentPriceCents": 69900,
+          "currentPriceEurCents": 189,
+          "referencePriceCents": 69900,
+          "referencePriceEurCents": 189
+        }
+      ]
+    },
+    {
       "productId": 3252,
       "brand": "Sanft&Sicher",
       "isCountryExtreme": true,
@@ -1604,7 +1604,7 @@
           "url": "https://www.dm.si/p/d/1541990/sanft-sicher-vlazni-toaletni-robcki-ultra-sensitive-2x50-listicev",
           "isPromo": false,
           "observedAt": "2026-08-28T16:04:24.767Z",
-          "lastSeenAt": "2026-11-03T11:53:39.659Z",
+          "lastSeenAt": "2026-12-03T18:07:39.498Z",
           "currentPriceCents": 195,
           "currentPriceEurCents": 195,
           "referencePriceCents": 195,
@@ -1618,7 +1618,7 @@
           "url": "https://www.dm.hr/p/d/1541990/sanft-sicher-ultra-sensitive-vlazni-toaletni-papir-2-x-50-listova",
           "isPromo": false,
           "observedAt": "2026-08-28T16:06:50.604Z",
-          "lastSeenAt": "2026-11-03T11:53:47.993Z",
+          "lastSeenAt": "2026-12-03T18:07:45.299Z",
           "currentPriceCents": 295,
           "currentPriceEurCents": 295,
           "referencePriceCents": 295,
@@ -1632,7 +1632,7 @@
           "url": "https://www.dm.at/p/d/1541990/sanft-und-sicher-feuchtes-toilettenpapier-ultra-sensitive-2x50-blatt",
           "isPromo": false,
           "observedAt": "2026-08-28T16:40:36.311Z",
-          "lastSeenAt": "2026-11-03T11:53:57.409Z",
+          "lastSeenAt": "2026-12-03T18:07:51.507Z",
           "currentPriceCents": 295,
           "currentPriceEurCents": 295,
           "referencePriceCents": 295,
@@ -1646,7 +1646,7 @@
           "url": "https://www.dm.de/p/d/1541990/sanft-und-sicher-feuchtes-toilettenpapier-ultra-sensitiv-2x50-stueck",
           "isPromo": false,
           "observedAt": "2026-08-31T20:40:20.964Z",
-          "lastSeenAt": "2026-11-03T11:54:09.342Z",
+          "lastSeenAt": "2026-12-03T18:07:57.668Z",
           "currentPriceCents": 295,
           "currentPriceEurCents": 295,
           "referencePriceCents": 295,
@@ -1656,11 +1656,11 @@
           "countryCode": "HU",
           "shopId": "dm-hu",
           "currency": "HUF",
-          "name": "Nedves toalettpapír, ultra szenzitív, dupla csomag, 100 db",
-          "url": "https://www.dm.hu/p/d/1541990/sanft-sicher-nedves-toalettpapir-ultra-szenzitiv-dupla-csomag",
+          "name": "Nedves toalettpapír Ultra Sensitive (2x50 db), 100 db",
+          "url": "https://www.dm.hu/p/d/1541990/sanft-sicher-nedves-toalettpapir-ultra-sensitive-2x50-db",
           "isPromo": false,
           "observedAt": "2026-09-01T12:30:41.384Z",
-          "lastSeenAt": "2026-11-03T11:54:14.891Z",
+          "lastSeenAt": "2026-12-03T18:08:00.775Z",
           "currentPriceCents": 149900,
           "currentPriceEurCents": 406,
           "referencePriceCents": 149900,
@@ -1737,7 +1737,7 @@
       "productId": 17141,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 105.82,
+      "overallPercentDiff": 105.57,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1764,9 +1764,9 @@
           "observedAt": "2026-09-01T12:30:01.877Z",
           "lastSeenAt": "2026-11-11T16:08:05.457Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 813,
+          "currentPriceEurCents": 812,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 813
+          "referencePriceEurCents": 812
         }
       ]
     },
@@ -1774,7 +1774,7 @@
       "productId": 22638,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 105.82,
+      "overallPercentDiff": 105.57,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1801,9 +1801,9 @@
           "observedAt": "2026-09-01T12:30:10.466Z",
           "lastSeenAt": "2026-11-08T15:09:24.786Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 813,
+          "currentPriceEurCents": 812,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 813
+          "referencePriceEurCents": 812
         }
       ]
     }
