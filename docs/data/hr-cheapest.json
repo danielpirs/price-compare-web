@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-04T05:48:08.395Z",
+  "generatedAt": "2026-12-05T14:05:36.268Z",
   "fx": {
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-04",
     "rates": {
-      "USD": 1.0827,
-      "JPY": 173.61,
-      "CZK": 24.331,
-      "DKK": 7.4733,
-      "GBP": 0.834,
-      "HUF": 369.48,
-      "PLN": 4.4325,
-      "RON": 5.342,
-      "SEK": 11.2225,
-      "CHF": 0.9187,
+      "USD": 1.0801,
+      "JPY": 173.95,
+      "CZK": 24.398,
+      "DKK": 7.4731,
+      "GBP": 0.83413,
+      "HUF": 369.65,
+      "PLN": 4.449,
+      "RON": 5.3496,
+      "SEK": 11.236,
+      "CHF": 0.9223,
       "ISK": 137,
-      "NOK": 10.677,
-      "TRY": 55.0911,
-      "AUD": 1.6363,
-      "BRL": 6.0878,
-      "CAD": 1.5439,
-      "CNY": 7.2094,
-      "HKD": 8.4807,
-      "IDR": 19926.61,
-      "ILS": 3.537,
-      "INR": 100.6625,
-      "KRW": 1430.79,
-      "MXN": 21.2791,
-      "MYR": 4.5132,
-      "NZD": 2.0041,
-      "PHP": 69.396,
-      "SGD": 1.4007,
-      "THB": 36.612,
-      "ZAR": 18.7806
+      "NOK": 10.7485,
+      "TRY": 55.082,
+      "AUD": 1.6444,
+      "BRL": 6.1604,
+      "CAD": 1.5412,
+      "CNY": 7.2049,
+      "HKD": 8.4613,
+      "IDR": 19880.54,
+      "ILS": 3.5488,
+      "INR": 100.427,
+      "KRW": 1425.57,
+      "MXN": 21.3902,
+      "MYR": 4.5235,
+      "NZD": 2.0117,
+      "PHP": 69.213,
+      "SGD": 1.4002,
+      "THB": 36.783,
+      "ZAR": 18.889
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -210,7 +210,7 @@
       "productId": 837,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 181.6,
+      "overallPercentDiff": 180.8,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -265,9 +265,9 @@
           "observedAt": "2026-09-01T12:29:59.422Z",
           "lastSeenAt": "2026-11-07T14:53:41.614Z",
           "currentPriceCents": 129900,
-          "currentPriceEurCents": 352,
+          "currentPriceEurCents": 351,
           "referencePriceCents": 129900,
-          "referencePriceEurCents": 352
+          "referencePriceEurCents": 351
         }
       ]
     },
@@ -732,85 +732,6 @@
       ]
     },
     {
-      "productId": 9639,
-      "brand": "ebelin",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 150,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Vrećica za tvrdi sapun, 1 kom.",
-          "url": "https://www.dm.hr/p/d/1567842/ebelin-vrecica-za-tvrdi-sapun",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:57.588Z",
-          "lastSeenAt": "2026-11-05T12:15:47.698Z",
-          "currentPriceCents": 118,
-          "currentPriceEurCents": 118,
-          "referencePriceCents": 118,
-          "referencePriceEurCents": 118
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Vrečka za trdo milo, več različic, 1 kos",
-          "url": "https://www.dm.si/p/d/1567842/ebelin-vrecka-za-trdo-milo-vec-razlicic",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:44.749Z",
-          "lastSeenAt": "2026-11-05T12:15:46.108Z",
-          "currentPriceCents": 210,
-          "currentPriceEurCents": 210,
-          "referencePriceCents": 210,
-          "referencePriceEurCents": 210
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Seifensäckchen, 1 St",
-          "url": "https://www.dm.at/p/d/1567842/ebelin-seifensaeckchen",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:30.278Z",
-          "lastSeenAt": "2026-11-05T12:15:51.957Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Seifensäckchen 100% Naturmaterialien, 1 St",
-          "url": "https://www.dm.de/p/d/1567842/ebelin-seifensaeckchen-100-prozent-naturmaterialien",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:35.778Z",
-          "lastSeenAt": "2026-11-05T12:15:58.386Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Szappantartó zsák, 1 db",
-          "url": "https://www.dm.hu/p/d/1567842/ebelin-szappantarto-zsak",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:37.751Z",
-          "lastSeenAt": "2026-11-05T12:16:03.730Z",
-          "currentPriceCents": 49900,
-          "currentPriceEurCents": 135,
-          "referencePriceCents": 49900,
-          "referencePriceEurCents": 135
-        }
-      ]
-    },
-    {
       "productId": 7757,
       "brand": "7th Heaven",
       "isCountryExtreme": true,
@@ -985,9 +906,9 @@
           "observedAt": "2026-09-01T12:30:45.278Z",
           "lastSeenAt": "2026-11-18T17:13:27.543Z",
           "currentPriceCents": 119900,
-          "currentPriceEurCents": 325,
+          "currentPriceEurCents": 324,
           "referencePriceCents": 119900,
-          "referencePriceEurCents": 325
+          "referencePriceEurCents": 324
         }
       ]
     },
@@ -1190,7 +1111,7 @@
       "productId": 3477,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 120,
+      "overallPercentDiff": 119.38,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1217,9 +1138,9 @@
           "observedAt": "2026-09-01T12:32:47.738Z",
           "lastSeenAt": "2026-11-12T16:47:03.782Z",
           "currentPriceCents": 129900,
-          "currentPriceEurCents": 352,
+          "currentPriceEurCents": 351,
           "referencePriceCents": 129900,
-          "referencePriceEurCents": 352
+          "referencePriceEurCents": 351
         }
       ]
     },
@@ -1227,7 +1148,7 @@
       "productId": 6257,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 120,
+      "overallPercentDiff": 119.38,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1254,9 +1175,9 @@
           "observedAt": "2026-09-01T12:32:59.257Z",
           "lastSeenAt": "2026-11-24T19:29:24.741Z",
           "currentPriceCents": 129900,
-          "currentPriceEurCents": 352,
+          "currentPriceEurCents": 351,
           "referencePriceCents": 129900,
-          "referencePriceEurCents": 352
+          "referencePriceEurCents": 351
         }
       ]
     },
@@ -1517,6 +1438,57 @@
           "currentPriceEurCents": 197,
           "referencePriceCents": 72900,
           "referencePriceEurCents": 197
+        }
+      ]
+    },
+    {
+      "productId": 7224,
+      "brand": "babylove",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 105.32,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Dječja sportska bočica – 18+ mj., više vrsta, 330..., 1 kom.",
+          "url": "https://www.dm.hr/p/d/1369364/babylove-djecja-sportska-bocica-18-mj-vise-vrsta-330-ml",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:42.747Z",
+          "lastSeenAt": "2026-12-04T10:14:57.089Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Športna steklenička, več različic, 330 ml",
+          "url": "https://www.dm.si/p/d/1369364/babylove-sportna-steklenicka-vec-razlicic",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:01.846Z",
+          "lastSeenAt": "2026-12-04T10:14:53.395Z",
+          "currentPriceCents": 410,
+          "currentPriceEurCents": 410,
+          "referencePriceCents": 410,
+          "referencePriceEurCents": 410
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Sport cumisüveg kifolyásgátlóval, 330 ml",
+          "url": "https://www.dm.hu/p/d/1369364/babylove-sport-cumisuveg-kifolyasgatloval",
+          "isPromo": false,
+          "observedAt": "2026-12-04T10:15:11.213Z",
+          "lastSeenAt": "2026-12-04T10:15:11.213Z",
+          "currentPriceCents": 299900,
+          "currentPriceEurCents": 811,
+          "referencePriceCents": 299900,
+          "referencePriceEurCents": 811
         }
       ]
     },
@@ -1835,7 +1807,7 @@
       "productId": 7281,
       "brand": "ziaja",
       "isCountryExtreme": true,
-      "overallPercentDiff": 97.29,
+      "overallPercentDiff": 97.12,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1876,9 +1848,9 @@
           "observedAt": "2026-11-16T18:29:01.872Z",
           "lastSeenAt": "2026-11-16T18:29:01.872Z",
           "currentPriceCents": 429900,
-          "currentPriceEurCents": 1164,
+          "currentPriceEurCents": 1163,
           "referencePriceCents": 429900,
-          "referencePriceEurCents": 1164
+          "referencePriceEurCents": 1163
         }
       ]
     },
@@ -1886,7 +1858,7 @@
       "productId": 7319,
       "brand": "ziaja",
       "isCountryExtreme": true,
-      "overallPercentDiff": 97.29,
+      "overallPercentDiff": 97.12,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1927,9 +1899,9 @@
           "observedAt": "2026-11-17T13:18:13.918Z",
           "lastSeenAt": "2026-11-17T13:18:13.918Z",
           "currentPriceCents": 429900,
-          "currentPriceEurCents": 1164,
+          "currentPriceEurCents": 1163,
           "referencePriceCents": 429900,
-          "referencePriceEurCents": 1164
+          "referencePriceEurCents": 1163
         }
       ]
     }

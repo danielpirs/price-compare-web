@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-04T05:48:08.395Z",
+  "generatedAt": "2026-12-05T14:05:36.268Z",
   "fx": {
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-04",
     "rates": {
-      "USD": 1.0827,
-      "JPY": 173.61,
-      "CZK": 24.331,
-      "DKK": 7.4733,
-      "GBP": 0.834,
-      "HUF": 369.48,
-      "PLN": 4.4325,
-      "RON": 5.342,
-      "SEK": 11.2225,
-      "CHF": 0.9187,
+      "USD": 1.0801,
+      "JPY": 173.95,
+      "CZK": 24.398,
+      "DKK": 7.4731,
+      "GBP": 0.83413,
+      "HUF": 369.65,
+      "PLN": 4.449,
+      "RON": 5.3496,
+      "SEK": 11.236,
+      "CHF": 0.9223,
       "ISK": 137,
-      "NOK": 10.677,
-      "TRY": 55.0911,
-      "AUD": 1.6363,
-      "BRL": 6.0878,
-      "CAD": 1.5439,
-      "CNY": 7.2094,
-      "HKD": 8.4807,
-      "IDR": 19926.61,
-      "ILS": 3.537,
-      "INR": 100.6625,
-      "KRW": 1430.79,
-      "MXN": 21.2791,
-      "MYR": 4.5132,
-      "NZD": 2.0041,
-      "PHP": 69.396,
-      "SGD": 1.4007,
-      "THB": 36.612,
-      "ZAR": 18.7806
+      "NOK": 10.7485,
+      "TRY": 55.082,
+      "AUD": 1.6444,
+      "BRL": 6.1604,
+      "CAD": 1.5412,
+      "CNY": 7.2049,
+      "HKD": 8.4613,
+      "IDR": 19880.54,
+      "ILS": 3.5488,
+      "INR": 100.427,
+      "KRW": 1425.57,
+      "MXN": 21.3902,
+      "MYR": 4.5235,
+      "NZD": 2.0117,
+      "PHP": 69.213,
+      "SGD": 1.4002,
+      "THB": 36.783,
+      "ZAR": 18.889
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -787,6 +787,85 @@
       ]
     },
     {
+      "productId": 7521,
+      "brand": "Balea MEN",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 146.67,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Žileti Classic, 10 kom.",
+          "url": "https://www.dm.hr/p/d/1686058/balea-men-zileti-classic",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:44.051Z",
+          "lastSeenAt": "2026-12-04T10:14:58.319Z",
+          "currentPriceCents": 175,
+          "currentPriceEurCents": 175,
+          "referencePriceCents": 175,
+          "referencePriceEurCents": 175
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Rezilo za britje CLASSIC, 10 kos",
+          "url": "https://www.dm.si/p/d/1686058/balea-men-rezilo-za-britje-classic",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:00.003Z",
+          "lastSeenAt": "2026-12-04T10:14:53.395Z",
+          "currentPriceCents": 185,
+          "currentPriceEurCents": 185,
+          "referencePriceCents": 185,
+          "referencePriceEurCents": 185
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Rasierklingen Classic, 10 St",
+          "url": "https://www.dm.at/p/d/1686058/balea-men-rasierklingen-classic",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:38:13.953Z",
+          "lastSeenAt": "2026-12-04T10:15:01.853Z",
+          "currentPriceCents": 165,
+          "currentPriceEurCents": 165,
+          "referencePriceCents": 165,
+          "referencePriceEurCents": 165
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Rasierklingen Classic, 10 St",
+          "url": "https://www.dm.de/p/d/1686058/balea-men-rasierklingen-classic",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:44:29.975Z",
+          "lastSeenAt": "2026-12-04T10:15:06.015Z",
+          "currentPriceCents": 145,
+          "currentPriceEurCents": 145,
+          "referencePriceCents": 145,
+          "referencePriceEurCents": 145
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Borotvapenge biztonsági borotvához, 10 db",
+          "url": "https://www.dm.hu/p/d/1686058/balea-men-borotvapenge-biztonsagi-borotvahoz",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:02.558Z",
+          "lastSeenAt": "2026-12-04T10:15:11.213Z",
+          "currentPriceCents": 27900,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 27900,
+          "referencePriceEurCents": 75
+        }
+      ]
+    },
+    {
       "productId": 10884,
       "brand": "WILKINSON SWORD",
       "isCountryExtreme": true,
@@ -913,85 +992,6 @@
           "currentPriceEurCents": 162,
           "referencePriceCents": 59900,
           "referencePriceEurCents": 162
-        }
-      ]
-    },
-    {
-      "productId": 7521,
-      "brand": "Balea MEN",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 143.42,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Žileti Classic, 10 kom.",
-          "url": "https://www.dm.hr/p/d/1686058/balea-men-zileti-classic",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:44.051Z",
-          "lastSeenAt": "2026-11-04T12:04:17.469Z",
-          "currentPriceCents": 175,
-          "currentPriceEurCents": 175,
-          "referencePriceCents": 175,
-          "referencePriceEurCents": 175
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Rezilo za britje CLASSIC, 10 kos",
-          "url": "https://www.dm.si/p/d/1686058/balea-men-rezilo-za-britje-classic",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:00.003Z",
-          "lastSeenAt": "2026-11-04T12:04:06.027Z",
-          "currentPriceCents": 185,
-          "currentPriceEurCents": 185,
-          "referencePriceCents": 185,
-          "referencePriceEurCents": 185
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Rasierklingen Classic, 10 St",
-          "url": "https://www.dm.at/p/d/1686058/balea-men-rasierklingen-classic",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:38:13.953Z",
-          "lastSeenAt": "2026-11-04T12:04:22.694Z",
-          "currentPriceCents": 165,
-          "currentPriceEurCents": 165,
-          "referencePriceCents": 165,
-          "referencePriceEurCents": 165
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Rasierklingen Classic, 10 St",
-          "url": "https://www.dm.de/p/d/1686058/balea-men-rasierklingen-classic",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:44:29.975Z",
-          "lastSeenAt": "2026-11-04T12:04:31.000Z",
-          "currentPriceCents": 145,
-          "currentPriceEurCents": 145,
-          "referencePriceCents": 145,
-          "referencePriceEurCents": 145
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Borotvapenge biztonsági borotvához, 10 db",
-          "url": "https://www.dm.hu/p/d/1686058/balea-men-borotvapenge-biztonsagi-borotvahoz",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:02.558Z",
-          "lastSeenAt": "2026-11-04T12:04:38.957Z",
-          "currentPriceCents": 27900,
-          "currentPriceEurCents": 76,
-          "referencePriceCents": 27900,
-          "referencePriceEurCents": 76
         }
       ]
     },
@@ -1156,9 +1156,9 @@
           "observedAt": "2026-10-19T15:34:35.501Z",
           "lastSeenAt": "2026-11-18T17:13:25.550Z",
           "currentPriceCents": 599900,
-          "currentPriceEurCents": 1624,
+          "currentPriceEurCents": 1623,
           "referencePriceCents": 599900,
-          "referencePriceEurCents": 1624
+          "referencePriceEurCents": 1623
         },
         {
           "countryCode": "SI",
@@ -1277,9 +1277,9 @@
           "observedAt": "2026-09-01T12:30:45.278Z",
           "lastSeenAt": "2026-11-18T17:13:27.543Z",
           "currentPriceCents": 119900,
-          "currentPriceEurCents": 325,
+          "currentPriceEurCents": 324,
           "referencePriceCents": 119900,
-          "referencePriceEurCents": 325
+          "referencePriceEurCents": 324
         }
       ]
     },
@@ -1321,84 +1321,10 @@
       ]
     },
     {
-      "productId": 17313,
-      "brand": "Gillette Venus",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 134.91,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Damski brivnik za enkratno uporabo Venus Sensitive, 3 kos",
-          "url": "https://www.dm.si/p/d/2105007/gillette-venus-damski-brivnik-za-enkratno-uporabo-venus-sensitive",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:11.741Z",
-          "lastSeenAt": "2026-11-05T12:15:42.996Z",
-          "currentPriceCents": 895,
-          "currentPriceEurCents": 895,
-          "referencePriceCents": 895,
-          "referencePriceEurCents": 895
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Sensitive női eldobható borotva, 3 db",
-          "url": "https://www.dm.hu/p/d/2105007/gillette-venus-sensitive-noi-eldobhato-borotva",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:11.497Z",
-          "lastSeenAt": "2026-11-05T12:16:05.537Z",
-          "currentPriceCents": 140900,
-          "currentPriceEurCents": 381,
-          "referencePriceCents": 140900,
-          "referencePriceEurCents": 381
-        }
-      ]
-    },
-    {
-      "productId": 9815,
-      "brand": "MAX FACTOR",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 131.78,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Rdečilo za lica Creme Puff 05 Lovely Pink, 1,5 g",
-          "url": "https://www.dm.si/p/d/1569822/max-factor-rdecilo-za-lica-creme-puff-05-lovely-pink",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:08.864Z",
-          "lastSeenAt": "2026-11-19T12:58:01.289Z",
-          "currentPriceCents": 1495,
-          "currentPriceEurCents": 1495,
-          "referencePriceCents": 1495,
-          "referencePriceEurCents": 1495
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Blush Facefinity 05 Lovely Pink, 1,5 g",
-          "url": "https://www.dm.de/p/d/1569822/max-factor-blush-facefinity-05-lovely-pink",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:48.945Z",
-          "lastSeenAt": "2026-11-19T12:58:10.608Z",
-          "currentPriceCents": 645,
-          "currentPriceEurCents": 645,
-          "referencePriceCents": 645,
-          "referencePriceEurCents": 645
-        }
-      ]
-    },
-    {
       "productId": 11353,
       "brand": "BIC",
       "isCountryExtreme": true,
-      "overallPercentDiff": 131.53,
+      "overallPercentDiff": 132.19,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1439,74 +1365,46 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-11-27T21:11:52.608Z",
           "currentPriceCents": 129900,
-          "currentPriceEurCents": 352,
+          "currentPriceEurCents": 351,
           "referencePriceCents": 129900,
-          "referencePriceEurCents": 352
+          "referencePriceEurCents": 351
         }
       ]
     },
     {
-      "productId": 11578,
-      "brand": "SUNDANCE",
+      "productId": 9815,
+      "brand": "MAX FACTOR",
       "isCountryExtreme": true,
-      "overallPercentDiff": 130.23,
+      "overallPercentDiff": 131.78,
       "gapToExtremePercent": 0,
       "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Stik za sunčanje, SPF 30, 20 g",
-          "url": "https://www.dm.hr/p/d/1344805/sundance-stik-za-suncanje-spf-30",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:09.256Z",
-          "lastSeenAt": "2026-11-05T12:15:49.447Z",
-          "currentPriceCents": 375,
-          "currentPriceEurCents": 375,
-          "referencePriceCents": 375,
-          "referencePriceEurCents": 375
-        },
         {
           "countryCode": "SI",
           "shopId": "dm-si",
           "currency": "EUR",
-          "name": "Stik za sončenje, ZF 30, 20 g",
-          "url": "https://www.dm.si/p/d/1344805/sundance-stik-za-soncenje-zf-30",
-          "isPromo": true,
-          "observedAt": "2026-09-06T12:07:57.907Z",
-          "lastSeenAt": "2026-11-05T12:15:46.108Z",
-          "currentPriceCents": 350,
-          "currentPriceEurCents": 350,
-          "referencePriceCents": 495,
-          "referencePriceEurCents": 495
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Sonnenstick LSF 30, 20 g",
-          "url": "https://www.dm.at/p/d/1344805/sundance-sonnenstick-lsf-30",
+          "name": "Rdečilo za lica Creme Puff 05 Lovely Pink, 1,5 g",
+          "url": "https://www.dm.si/p/d/1569822/max-factor-rdecilo-za-lica-creme-puff-05-lovely-pink",
           "isPromo": false,
-          "observedAt": "2026-08-30T22:36:02.765Z",
-          "lastSeenAt": "2026-11-05T12:15:55.225Z",
-          "currentPriceCents": 495,
-          "currentPriceEurCents": 495,
-          "referencePriceCents": 495,
-          "referencePriceEurCents": 495
+          "observedAt": "2026-08-30T22:34:08.864Z",
+          "lastSeenAt": "2026-11-19T12:58:01.289Z",
+          "currentPriceCents": 1495,
+          "currentPriceEurCents": 1495,
+          "referencePriceCents": 1495,
+          "referencePriceEurCents": 1495
         },
         {
           "countryCode": "DE",
           "shopId": "dm-de",
           "currency": "EUR",
-          "name": "Sonnenstick Gesicht & Lippenpflege, LSF 30, 20 g",
-          "url": "https://www.dm.de/p/d/1344805/sundance-sonnenstick-gesicht-und-lippenpflege-lsf-30",
+          "name": "Blush Facefinity 05 Lovely Pink, 1,5 g",
+          "url": "https://www.dm.de/p/d/1569822/max-factor-blush-facefinity-05-lovely-pink",
           "isPromo": false,
-          "observedAt": "2026-08-31T20:42:31.622Z",
-          "lastSeenAt": "2026-11-05T12:15:59.985Z",
-          "currentPriceCents": 215,
-          "currentPriceEurCents": 215,
-          "referencePriceCents": 215,
-          "referencePriceEurCents": 215
+          "observedAt": "2026-08-31T20:42:48.945Z",
+          "lastSeenAt": "2026-11-19T12:58:10.608Z",
+          "currentPriceCents": 645,
+          "currentPriceEurCents": 645,
+          "referencePriceCents": 645,
+          "referencePriceEurCents": 645
         }
       ]
     },
@@ -1832,6 +1730,122 @@
           "currentPriceEurCents": 175,
           "referencePriceCents": 175,
           "referencePriceEurCents": 175
+        }
+      ]
+    },
+    {
+      "productId": 6566,
+      "brand": "Dontodent",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 120,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Konac za zube Sensitive Floss, 50 m",
+          "url": "https://www.dm.hr/p/d/1301879/dontodent-konac-za-zube-sensitive-floss",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:38.262Z",
+          "lastSeenAt": "2026-11-09T18:43:47.165Z",
+          "currentPriceCents": 115,
+          "currentPriceEurCents": 115,
+          "referencePriceCents": 115,
+          "referencePriceEurCents": 115
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Zobna nitka SENSITIVE FLOSS z aromo mete, 50 m",
+          "url": "https://www.dm.si/p/d/1301879/dontodent-zobna-nitka-sensitive-floss-z-aromo-mete",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:17.085Z",
+          "lastSeenAt": "2026-11-09T18:43:50.198Z",
+          "currentPriceCents": 165,
+          "currentPriceEurCents": 165,
+          "referencePriceCents": 165,
+          "referencePriceEurCents": 165
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Zahnseide sensitive Floss, 50 m",
+          "url": "https://www.dm.at/p/d/1301879/dontodent-zahnseide-sensitive-floss",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:56.392Z",
+          "lastSeenAt": "2026-11-09T18:43:54.058Z",
+          "currentPriceCents": 115,
+          "currentPriceEurCents": 115,
+          "referencePriceCents": 115,
+          "referencePriceEurCents": 115
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Zahnseide sensitive Floss, 1 St",
+          "url": "https://www.dm.de/p/d/1301879/dontodent-zahnseide-sensitive-floss",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:34.304Z",
+          "lastSeenAt": "2026-11-09T18:44:01.162Z",
+          "currentPriceCents": 75,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 75,
+          "referencePriceEurCents": 75
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Szenzitív, táguló fogselyem, mentaaromával, 50 m, 1 db",
+          "url": "https://www.dm.hu/p/d/1301879/dontodent-szenzitiv-tagulo-fogselyem-mentaaromaval-50-m",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:41.384Z",
+          "lastSeenAt": "2026-11-09T18:44:06.381Z",
+          "currentPriceCents": 52900,
+          "currentPriceEurCents": 143,
+          "referencePriceCents": 52900,
+          "referencePriceEurCents": 143
+        }
+      ]
+    },
+    {
+      "productId": 10778,
+      "brand": "EVELINE COSMETICS",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 118.64,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Brow Styler olovka za obrve 3in1 – 01 Medium Brown, 3 ml",
+          "url": "https://www.dm.hr/p/d/2705764/eveline-cosmetics-brow-styler-olovka-za-obrve-3in1-01-medium-brown",
+          "isPromo": true,
+          "observedAt": "2026-11-25T14:15:48.263Z",
+          "lastSeenAt": "2026-11-25T14:15:48.263Z",
+          "currentPriceCents": 150,
+          "currentPriceEurCents": 150,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Svinčnik za obrvi Brow Styler 3 v 1, 01 Medium..., 1 kos",
+          "url": "https://www.dm.si/p/d/2705764/eveline-cosmetics-svincnik-za-obrvi-brow-styler-3-v-1-01-medium-brown",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:13.105Z",
+          "lastSeenAt": "2026-11-25T14:15:46.595Z",
+          "currentPriceCents": 645,
+          "currentPriceEurCents": 645,
+          "referencePriceCents": 645,
+          "referencePriceEurCents": 645
         }
       ]
     }
