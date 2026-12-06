@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:05:36.268Z",
+  "generatedAt": "2026-12-06T14:14:43.490Z",
   "fx": {
     "asOf": "2026-12-04",
     "rates": {
@@ -402,7 +402,7 @@
           "url": "https://www.dm.hr/p/d/1640571/dmbio-fina-gorka-cokolada",
           "isPromo": false,
           "observedAt": "2026-08-28T15:45:38.084Z",
-          "lastSeenAt": "2026-11-06T12:04:15.764Z",
+          "lastSeenAt": "2026-12-06T13:23:40.738Z",
           "currentPriceCents": 345,
           "currentPriceEurCents": 345,
           "referencePriceCents": 345,
@@ -416,7 +416,7 @@
           "url": "https://www.dm.at/p/d/1640571/dmbio-schokolade-edelbitter-90-prozent-kakao",
           "isPromo": false,
           "observedAt": "2026-08-28T16:48:24.966Z",
-          "lastSeenAt": "2026-11-06T12:04:21.406Z",
+          "lastSeenAt": "2026-12-06T13:23:44.114Z",
           "currentPriceCents": 195,
           "currentPriceEurCents": 195,
           "referencePriceCents": 195,
@@ -430,7 +430,7 @@
           "url": "https://www.dm.si/p/d/1640571/dmbio-bio-temna-cokolada-z-90-kakava",
           "isPromo": false,
           "observedAt": "2026-11-06T12:04:05.052Z",
-          "lastSeenAt": "2026-11-06T12:04:05.052Z",
+          "lastSeenAt": "2026-12-06T13:23:35.800Z",
           "currentPriceCents": 265,
           "currentPriceEurCents": 265,
           "referencePriceCents": 265,
@@ -444,7 +444,7 @@
           "url": "https://www.dm.de/p/d/1640571/dmbio-schokolade-edelbitter-90-prozent",
           "isPromo": false,
           "observedAt": "2026-08-31T20:40:46.322Z",
-          "lastSeenAt": "2026-11-06T12:04:25.606Z",
+          "lastSeenAt": "2026-12-06T13:23:47.094Z",
           "currentPriceCents": 195,
           "currentPriceEurCents": 195,
           "referencePriceCents": 195,
@@ -458,7 +458,7 @@
           "url": "https://www.dm.hu/p/d/1640571/dmbio-bio-etcsokolade-90-kakaotartalommal",
           "isPromo": false,
           "observedAt": "2026-11-06T12:04:33.350Z",
-          "lastSeenAt": "2026-11-06T12:04:33.350Z",
+          "lastSeenAt": "2026-12-06T13:23:53.983Z",
           "currentPriceCents": 159900,
           "currentPriceEurCents": 433,
           "referencePriceCents": 159900,
@@ -1344,6 +1344,57 @@
       ]
     },
     {
+      "productId": 16954,
+      "brand": "sundance",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 101.69,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Sonnencreme Alpin sensitiv mit Kälteschutz, LSF 50, 50 ml",
+          "url": "https://www.dm.at/p/d/3106472/sundance-sonnencreme-alpin-sensitiv-mit-kaelteschutz-lsf-50",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:08.243Z",
+          "lastSeenAt": "2026-12-05T17:09:43.093Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Sonnencreme Alpin sensitiv mit Kälteschutz, LSF 50, 50 ml",
+          "url": "https://www.dm.de/p/d/3106472/sundance-sonnencreme-alpin-sensitiv-mit-kaelteschutz-lsf-50",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:48.945Z",
+          "lastSeenAt": "2026-12-05T17:09:43.961Z",
+          "currentPriceCents": 595,
+          "currentPriceEurCents": 595,
+          "referencePriceCents": 595,
+          "referencePriceEurCents": 595
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Szenzitív alpesi napozókrém, FF50 magas..., 50 ml",
+          "url": "https://www.dm.hu/p/d/3106472/sundance-szenzitiv-alpesi-napozokrem-ff50-magas-fenyvedelem",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:32.921Z",
+          "lastSeenAt": "2026-12-05T17:09:54.356Z",
+          "currentPriceCents": 109900,
+          "currentPriceEurCents": 297,
+          "referencePriceCents": 109900,
+          "referencePriceEurCents": 297
+        }
+      ]
+    },
+    {
       "productId": 15571,
       "brand": "Pampers",
       "isCountryExtreme": true,
@@ -1669,43 +1720,6 @@
           "currentPriceEurCents": 1995,
           "referencePriceCents": 1995,
           "referencePriceEurCents": 1995
-        }
-      ]
-    },
-    {
-      "productId": 27574,
-      "brand": "bugatti",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 100,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Geschenkset Bella Donna, 1 St",
-          "url": "https://www.dm.at/p/d/3114763/bugatti-geschenkset-bella-donna",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:02.765Z",
-          "lastSeenAt": "2026-11-27T21:11:39.875Z",
-          "currentPriceCents": 1495,
-          "currentPriceEurCents": 1495,
-          "referencePriceCents": 1495,
-          "referencePriceEurCents": 1495
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Poklon-paket Bella Donna, 1 kom.",
-          "url": "https://www.dm.hr/p/d/3114763/bugatti-poklon-paket-bella-donna",
-          "isPromo": false,
-          "observedAt": "2026-11-27T21:11:35.342Z",
-          "lastSeenAt": "2026-11-27T21:11:35.342Z",
-          "currentPriceCents": 2990,
-          "currentPriceEurCents": 2990,
-          "referencePriceCents": 2990,
-          "referencePriceEurCents": 2990
         }
       ]
     }

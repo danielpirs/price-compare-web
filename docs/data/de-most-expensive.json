@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:05:36.268Z",
+  "generatedAt": "2026-12-06T14:14:43.490Z",
   "fx": {
     "asOf": "2026-12-04",
     "rates": {
@@ -39,6 +39,43 @@
   "countryCode": "DE",
   "kind": "most-expensive",
   "items": [
+    {
+      "productId": 44253,
+      "brand": "Balea",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 188.71,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Toner Beauty Expert Hydration, 300 ml",
+          "url": "https://www.dm.de/p/d/3127077/balea-toner-beauty-expert-hydration",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:32.301Z",
+          "lastSeenAt": "2026-12-05T17:09:45.516Z",
+          "currentPriceCents": 895,
+          "currentPriceEurCents": 895,
+          "referencePriceCents": 895,
+          "referencePriceEurCents": 895
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Hidratantni tonik, Beauty Expert, s 2% pantenola..., 300 ml",
+          "url": "https://www.dm.hr/p/d/3127077/balea-hidratantni-tonik-beauty-expert-s-2-pantenola-0-2-alantoina",
+          "isPromo": true,
+          "observedAt": "2026-12-05T17:09:37.363Z",
+          "lastSeenAt": "2026-12-05T17:09:37.363Z",
+          "currentPriceCents": 155,
+          "currentPriceEurCents": 155,
+          "referencePriceCents": 310,
+          "referencePriceEurCents": 310
+        }
+      ]
+    },
     {
       "productId": 2079,
       "brand": "Profissimo",
@@ -205,11 +242,11 @@
           "currency": "EUR",
           "name": "Obliži v traku za otroke, 20 kos",
           "url": "https://www.dm.si/p/d/3134221/mivolis-oblizi-v-traku-za-otroke",
-          "isPromo": false,
-          "observedAt": "2026-10-07T15:32:07.896Z",
-          "lastSeenAt": "2026-11-06T12:04:05.052Z",
-          "currentPriceCents": 95,
-          "currentPriceEurCents": 95,
+          "isPromo": true,
+          "observedAt": "2026-12-06T13:23:35.800Z",
+          "lastSeenAt": "2026-12-06T13:23:35.800Z",
+          "currentPriceCents": 65,
+          "currentPriceEurCents": 65,
           "referencePriceCents": 95,
           "referencePriceEurCents": 95
         },
@@ -221,7 +258,7 @@
           "url": "https://www.dm.de/p/d/3134221/mivolis-pflasterstrips-fuer-kinder-tiermotive",
           "isPromo": false,
           "observedAt": "2026-08-31T20:41:26.297Z",
-          "lastSeenAt": "2026-11-06T12:04:29.461Z",
+          "lastSeenAt": "2026-12-06T13:23:50.873Z",
           "currentPriceCents": 195,
           "currentPriceEurCents": 195,
           "referencePriceCents": 195,
@@ -235,7 +272,7 @@
           "url": "https://www.dm.at/p/d/3134221/mivolis-pflasterstrips-fuer-kinder-tiermotive",
           "isPromo": false,
           "observedAt": "2026-09-07T14:14:09.459Z",
-          "lastSeenAt": "2026-11-06T12:04:17.965Z",
+          "lastSeenAt": "2026-12-06T13:23:42.080Z",
           "currentPriceCents": 195,
           "currentPriceEurCents": 195,
           "referencePriceCents": 195,
@@ -291,6 +328,57 @@
           "currentPriceEurCents": 275,
           "referencePriceCents": 275,
           "referencePriceEurCents": 275
+        }
+      ]
+    },
+    {
+      "productId": 16954,
+      "brand": "sundance",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 101.69,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Sonnencreme Alpin sensitiv mit Kälteschutz, LSF 50, 50 ml",
+          "url": "https://www.dm.at/p/d/3106472/sundance-sonnencreme-alpin-sensitiv-mit-kaelteschutz-lsf-50",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:08.243Z",
+          "lastSeenAt": "2026-12-05T17:09:43.093Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Sonnencreme Alpin sensitiv mit Kälteschutz, LSF 50, 50 ml",
+          "url": "https://www.dm.de/p/d/3106472/sundance-sonnencreme-alpin-sensitiv-mit-kaelteschutz-lsf-50",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:48.945Z",
+          "lastSeenAt": "2026-12-05T17:09:43.961Z",
+          "currentPriceCents": 595,
+          "currentPriceEurCents": 595,
+          "referencePriceCents": 595,
+          "referencePriceEurCents": 595
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Szenzitív alpesi napozókrém, FF50 magas..., 50 ml",
+          "url": "https://www.dm.hu/p/d/3106472/sundance-szenzitiv-alpesi-napozokrem-ff50-magas-fenyvedelem",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:32.921Z",
+          "lastSeenAt": "2026-12-05T17:09:54.356Z",
+          "currentPriceCents": 109900,
+          "currentPriceEurCents": 297,
+          "referencePriceCents": 109900,
+          "referencePriceEurCents": 297
         }
       ]
     },
@@ -420,6 +508,57 @@
       ]
     },
     {
+      "productId": 8723,
+      "brand": "babylove",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 85.9,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Dezinfekcijske vlažne maramice, 15 kom.",
+          "url": "https://www.dm.hr/p/d/2479223/babylove-dezinfekcijske-vlazne-maramice",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:51.588Z",
+          "lastSeenAt": "2026-12-05T17:09:38.548Z",
+          "currentPriceCents": 78,
+          "currentPriceEurCents": 78,
+          "referencePriceCents": 78,
+          "referencePriceEurCents": 78
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Dezinfekcijski robčki, 15 kos",
+          "url": "https://www.dm.si/p/d/2479223/babylove-dezinfekcijski-robcki",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:52.544Z",
+          "lastSeenAt": "2026-12-05T17:09:36.128Z",
+          "currentPriceCents": 95,
+          "currentPriceEurCents": 95,
+          "referencePriceCents": 95,
+          "referencePriceEurCents": 95
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Desinfektionstücher, 15 St",
+          "url": "https://www.dm.de/p/d/2479223/babylove-desinfektionstuecher",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:41.117Z",
+          "lastSeenAt": "2026-12-05T17:09:50.072Z",
+          "currentPriceCents": 145,
+          "currentPriceEurCents": 145,
+          "referencePriceCents": 145,
+          "referencePriceEurCents": 145
+        }
+      ]
+    },
+    {
       "productId": 5277,
       "brand": "Sanft&Sicher",
       "isCountryExtreme": true,
@@ -513,7 +652,7 @@
           "url": "https://www.dm.de/p/d/3136418/balea-fussmaske-socken-hornhaut-entferner-ferse-1-paar",
           "isPromo": false,
           "observedAt": "2026-08-31T20:40:46.322Z",
-          "lastSeenAt": "2026-11-06T12:04:31.813Z",
+          "lastSeenAt": "2026-12-06T13:23:52.575Z",
           "currentPriceCents": 395,
           "currentPriceEurCents": 395,
           "referencePriceCents": 395,
@@ -527,7 +666,7 @@
           "url": "https://www.dm.at/p/d/3136418/balea-fussmaske-anti-hornhaut-ferse-1-paar",
           "isPromo": false,
           "observedAt": "2026-09-07T14:14:09.459Z",
-          "lastSeenAt": "2026-11-06T12:04:24.232Z",
+          "lastSeenAt": "2026-12-06T13:23:45.776Z",
           "currentPriceCents": 395,
           "currentPriceEurCents": 395,
           "referencePriceCents": 395,
@@ -541,7 +680,7 @@
           "url": "https://www.dm.si/p/d/3136418/balea-maska-za-odstranjevanje-trde-koze-na-pet",
           "isPromo": false,
           "observedAt": "2026-10-07T15:32:07.896Z",
-          "lastSeenAt": "2026-11-06T12:03:25.513Z",
+          "lastSeenAt": "2026-12-06T13:23:32.359Z",
           "currentPriceCents": 340,
           "currentPriceEurCents": 340,
           "referencePriceCents": 340,
@@ -555,11 +694,25 @@
           "url": "https://www.dm.hu/p/d/3136418/balea-borkemenyedes-elleni-sarokmaszk",
           "isPromo": false,
           "observedAt": "2026-10-07T15:32:33.137Z",
-          "lastSeenAt": "2026-11-06T12:04:33.350Z",
+          "lastSeenAt": "2026-12-06T13:23:53.983Z",
           "currentPriceCents": 79900,
           "currentPriceEurCents": 216,
           "referencePriceCents": 79900,
           "referencePriceEurCents": 216
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Maska za pete protiv zadebljale kože, 1 par, 2 kom.",
+          "url": "https://www.dm.hr/p/d/3136418/balea-maska-za-pete-protiv-zadebljale-koze-1-par",
+          "isPromo": false,
+          "observedAt": "2026-12-06T13:23:37.458Z",
+          "lastSeenAt": "2026-12-06T13:23:37.458Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
         }
       ]
     },
@@ -1013,6 +1166,57 @@
       ]
     },
     {
+      "productId": 3359,
+      "brand": "Profissimo",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 61.02,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Električni parilnik in steklenička s sredstvom za..., 1 kos",
+          "url": "https://www.dm.si/p/d/2979174/profissimo-elektricni-parilnik-in-steklenicka-s-sredstvom-za-zascito-pred-komarji",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:05:16.252Z",
+          "lastSeenAt": "2026-12-05T17:09:36.128Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Mückenstecker, 1 St",
+          "url": "https://www.dm.at/p/d/2979174/profissimo-mueckenstecker",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:41.808Z",
+          "lastSeenAt": "2026-12-05T17:09:41.722Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Mückenstecker, 1 St",
+          "url": "https://www.dm.de/p/d/2979174/profissimo-mueckenstecker",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:33.872Z",
+          "lastSeenAt": "2026-12-05T17:09:47.914Z",
+          "currentPriceCents": 475,
+          "currentPriceEurCents": 475,
+          "referencePriceCents": 475,
+          "referencePriceEurCents": 475
+        }
+      ]
+    },
+    {
       "productId": 68689,
       "brand": "Profissimo",
       "isCountryExtreme": true,
@@ -1208,224 +1412,6 @@
           "currentPriceEurCents": 2995,
           "referencePriceCents": 2995,
           "referencePriceEurCents": 2995
-        }
-      ]
-    },
-    {
-      "productId": 64429,
-      "brand": "SauBär",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 57.61,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Zauber-Handtucher 30 x 30 cm, 1 St",
-          "url": "https://www.dm.de/p/d/3135742/saubaer-zauber-handtucher-30-x-30-cm",
-          "isPromo": false,
-          "observedAt": "2026-10-02T14:43:08.651Z",
-          "lastSeenAt": "2026-12-02T13:50:39.005Z",
-          "currentPriceCents": 145,
-          "currentPriceEurCents": 145,
-          "referencePriceCents": 145,
-          "referencePriceEurCents": 145
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Varázskendő, többféle, 1 db",
-          "url": "https://www.dm.hu/p/d/3135742/saubar-varazskendo-tobbfele",
-          "isPromo": false,
-          "observedAt": "2026-12-02T13:50:45.329Z",
-          "lastSeenAt": "2026-12-02T13:50:45.329Z",
-          "currentPriceCents": 33900,
-          "currentPriceEurCents": 92,
-          "referencePriceCents": 33900,
-          "referencePriceEurCents": 92
-        }
-      ]
-    },
-    {
-      "productId": 17954,
-      "brand": "Ritex",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 56.18,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "BIO lubrikant, 50 ml",
-          "url": "https://www.dm.si/p/d/1426264/ritex-bio-lubrikant",
-          "isPromo": false,
-          "observedAt": "2026-09-28T16:44:03.713Z",
-          "lastSeenAt": "2026-11-27T21:11:33.827Z",
-          "currentPriceCents": 445,
-          "currentPriceEurCents": 445,
-          "referencePriceCents": 445,
-          "referencePriceEurCents": 445
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "BIO Gleitgel, 50 ml",
-          "url": "https://www.dm.de/p/d/1426264/ritex-bio-gleitgel",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:43:25.833Z",
-          "lastSeenAt": "2026-11-27T21:11:46.091Z",
-          "currentPriceCents": 695,
-          "currentPriceEurCents": 695,
-          "referencePriceCents": 695,
-          "referencePriceEurCents": 695
-        }
-      ]
-    },
-    {
-      "productId": 10637,
-      "brand": "alverde BABY",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 56.08,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Njegujuća krema za lice i tijelo, 100 ml",
-          "url": "https://www.dm.hr/p/d/1537097/alverde-baby-njegujuca-krema-za-lice-i-tijelo",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:03.491Z",
-          "lastSeenAt": "2026-11-30T21:21:44.792Z",
-          "currentPriceCents": 275,
-          "currentPriceEurCents": 275,
-          "referencePriceCents": 275,
-          "referencePriceEurCents": 275
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Negovalna krema z bio ognjičem in bio mandljevim..., 100 ml",
-          "url": "https://www.dm.si/p/d/1537097/alverde-baby-negovalna-krema-z-bio-ognjicem-in-bio-mandljevim-oljem",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:41.458Z",
-          "lastSeenAt": "2026-11-30T21:21:43.394Z",
-          "currentPriceCents": 210,
-          "currentPriceEurCents": 210,
-          "referencePriceCents": 210,
-          "referencePriceEurCents": 210
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Pflegecreme, 100 ml",
-          "url": "https://www.dm.at/p/d/1537097/alverde-baby-pflegecreme",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:25.759Z",
-          "lastSeenAt": "2026-11-30T21:21:48.499Z",
-          "currentPriceCents": 275,
-          "currentPriceEurCents": 275,
-          "referencePriceCents": 275,
-          "referencePriceEurCents": 275
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Baby Pflegecreme Gesicht & Körper, 100 ml",
-          "url": "https://www.dm.de/p/d/1537097/alverde-baby-baby-pflegecreme-gesicht-und-koerper",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:53.255Z",
-          "lastSeenAt": "2026-11-30T21:21:54.190Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Ápoló babakrém bio körömvirággal, 100 ml",
-          "url": "https://www.dm.hu/p/d/1537097/alverde-baby-apolo-babakrem-bio-koromviraggal",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:42.830Z",
-          "lastSeenAt": "2026-11-30T21:21:58.549Z",
-          "currentPriceCents": 69900,
-          "currentPriceEurCents": 189,
-          "referencePriceCents": 69900,
-          "referencePriceEurCents": 189
-        }
-      ]
-    },
-    {
-      "productId": 9581,
-      "brand": "Balea MEN",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 56.08,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Balzam za nego kože po britju ULTRA SENSITIVE, 100 ml",
-          "url": "https://www.dm.si/p/d/1626208/balea-men-balzam-za-nego-koze-po-britju-ultra-sensitive",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:25.774Z",
-          "lastSeenAt": "2026-12-03T18:07:39.498Z",
-          "currentPriceCents": 225,
-          "currentPriceEurCents": 225,
-          "referencePriceCents": 225,
-          "referencePriceEurCents": 225
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "After Shave Balsam Ultra Sensitive, 100 ml",
-          "url": "https://www.dm.at/p/d/1626208/balea-men-after-shave-balsam-ultra-sensitive",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:09.884Z",
-          "lastSeenAt": "2026-12-03T18:07:47.988Z",
-          "currentPriceCents": 285,
-          "currentPriceEurCents": 285,
-          "referencePriceCents": 285,
-          "referencePriceEurCents": 285
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "After Shave Balsam Ultra Sensitive, 100 ml",
-          "url": "https://www.dm.de/p/d/1626208/balea-men-after-shave-balsam-ultra-sensitive",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:08.108Z",
-          "lastSeenAt": "2026-12-03T18:07:57.668Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Ultra szenzitív after shave balzsam nagyon..., 100 ml",
-          "url": "https://www.dm.hu/p/d/1626208/balea-men-ultra-szenzitiv-after-shave-balzsam-nagyon-erzekeny-borre",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:05.211Z",
-          "lastSeenAt": "2026-12-03T18:07:59.223Z",
-          "currentPriceCents": 69900,
-          "currentPriceEurCents": 189,
-          "referencePriceCents": 69900,
-          "referencePriceEurCents": 189
         }
       ]
     }

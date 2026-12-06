@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:05:36.268Z",
+  "generatedAt": "2026-12-06T14:14:43.490Z",
   "fx": {
     "asOf": "2026-12-04",
     "rates": {
@@ -579,6 +579,71 @@
           "currentPriceEurCents": 111,
           "referencePriceCents": 40900,
           "referencePriceEurCents": 111
+        }
+      ]
+    },
+    {
+      "productId": 3190,
+      "brand": "Balea med",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 162.38,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Šampon za kosu Ultra Sensitive, 250 ml",
+          "url": "https://www.dm.hr/p/d/1569035/balea-med-sampon-za-kosu-ultra-sensitive",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:03:54.638Z",
+          "lastSeenAt": "2026-12-05T17:09:37.363Z",
+          "currentPriceCents": 210,
+          "currentPriceEurCents": 210,
+          "referencePriceCents": 210,
+          "referencePriceEurCents": 210
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Shampoo Ultra Sensitiv, 250 ml",
+          "url": "https://www.dm.at/p/d/1569035/balea-med-shampoo-ultra-sensitiv",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:56:02.008Z",
+          "lastSeenAt": "2026-12-05T17:09:43.093Z",
+          "currentPriceCents": 265,
+          "currentPriceEurCents": 265,
+          "referencePriceCents": 265,
+          "referencePriceEurCents": 265
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Shampoo Ultra Sensitive, 250 ml",
+          "url": "https://www.dm.de/p/d/1569035/balea-med-shampoo-ultra-sensitive",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:16.904Z",
+          "lastSeenAt": "2026-12-05T17:09:45.516Z",
+          "currentPriceCents": 175,
+          "currentPriceEurCents": 175,
+          "referencePriceCents": 175,
+          "referencePriceEurCents": 175
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Ultra szenzitív sampon érzékeny fejbőrre, 250 ml",
+          "url": "https://www.dm.hu/p/d/1569035/balea-med-ultra-szenzitiv-sampon-erzekeny-fejborre",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:41.384Z",
+          "lastSeenAt": "2026-12-05T17:09:51.918Z",
+          "currentPriceCents": 37500,
+          "currentPriceEurCents": 101,
+          "referencePriceCents": 37500,
+          "referencePriceEurCents": 101
         }
       ]
     },
@@ -1590,6 +1655,43 @@
       ]
     },
     {
+      "productId": 17313,
+      "brand": "Gillette Venus",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 134.91,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Damski brivnik za enkratno uporabo Extra Comfort..., 3 kos",
+          "url": "https://www.dm.si/p/d/2105007/gillette-venus-damski-brivnik-za-enkratno-uporabo-extra-comfort-sensitive",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:11.741Z",
+          "lastSeenAt": "2026-12-05T17:09:33.850Z",
+          "currentPriceCents": 895,
+          "currentPriceEurCents": 895,
+          "referencePriceCents": 895,
+          "referencePriceEurCents": 895
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Sensitive női eldobható borotva, 3 db",
+          "url": "https://www.dm.hu/p/d/2105007/gillette-venus-sensitive-noi-eldobhato-borotva",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:11.497Z",
+          "lastSeenAt": "2026-12-05T17:09:54.356Z",
+          "currentPriceCents": 140900,
+          "currentPriceEurCents": 381,
+          "referencePriceCents": 140900,
+          "referencePriceEurCents": 381
+        }
+      ]
+    },
+    {
       "productId": 7223,
       "brand": "Denkmit",
       "isCountryExtreme": true,
@@ -1744,136 +1846,6 @@
           "currentPriceEurCents": 105,
           "referencePriceCents": 38900,
           "referencePriceEurCents": 105
-        }
-      ]
-    },
-    {
-      "productId": 11353,
-      "brand": "BIC",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 132.19,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Soleil Escape jednokratne britvice, 2 kom.",
-          "url": "https://www.dm.hr/p/d/2478291/bic-soleil-escape-jednokratne-britvice",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:08.143Z",
-          "lastSeenAt": "2026-11-27T21:11:35.342Z",
-          "currentPriceCents": 550,
-          "currentPriceEurCents": 550,
-          "referencePriceCents": 550,
-          "referencePriceEurCents": 550
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Damski brivnik za enkratno uporabo Soleil escape, 2 kos",
-          "url": "https://www.dm.si/p/d/2478291/bic-damski-brivnik-za-enkratno-uporabo-soleil-escape",
-          "isPromo": false,
-          "observedAt": "2026-11-27T21:11:33.827Z",
-          "lastSeenAt": "2026-11-27T21:11:33.827Z",
-          "currentPriceCents": 815,
-          "currentPriceEurCents": 815,
-          "referencePriceCents": 815,
-          "referencePriceEurCents": 815
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Női eldobható borotva 5 pengés Soleil Escape, 2 db",
-          "url": "https://www.dm.hu/p/d/2478291/bic-noi-eldobhato-borotva-5-penges-soleil-escape",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:11.497Z",
-          "lastSeenAt": "2026-11-27T21:11:52.608Z",
-          "currentPriceCents": 129900,
-          "currentPriceEurCents": 351,
-          "referencePriceCents": 129900,
-          "referencePriceEurCents": 351
-        }
-      ]
-    },
-    {
-      "productId": 2245,
-      "brand": "Dontodent PRO+",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 127.27,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Četkica za zube – soft, više vrsta, 2 kom.",
-          "url": "https://www.dm.hr/p/d/3042915/dontodent-pro-cetkica-za-zube-soft-vise-vrsta",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:57:35.873Z",
-          "lastSeenAt": "2026-11-16T18:28:45.899Z",
-          "currentPriceCents": 275,
-          "currentPriceEurCents": 275,
-          "referencePriceCents": 275,
-          "referencePriceEurCents": 275
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Zobna ščetka za krepitev in zaščito dlesni PRO+,..., 2 kos",
-          "url": "https://www.dm.si/p/d/3042915/dontodent-pro-zobna-scetka-za-krepitev-in-zascito-dlesni-pro-soft-vec-razlicic",
-          "isPromo": false,
-          "observedAt": "2026-08-30T21:47:45.469Z",
-          "lastSeenAt": "2026-11-16T18:28:44.569Z",
-          "currentPriceCents": 230,
-          "currentPriceEurCents": 230,
-          "referencePriceCents": 230,
-          "referencePriceEurCents": 230
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Zahnbürste Pro+ Sensitive Complete Care weich..., 2 St",
-          "url": "https://www.dm.at/p/d/3042915/dontodent-pro-zahnbuerste-pro-sensitive-complete-care-weich-sortiert",
-          "isPromo": false,
-          "observedAt": "2026-08-30T21:47:47.920Z",
-          "lastSeenAt": "2026-11-16T18:28:51.701Z",
-          "currentPriceCents": 245,
-          "currentPriceEurCents": 245,
-          "referencePriceCents": 245,
-          "referencePriceEurCents": 245
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Zahnbürste PRO+ Zahnfleischschutz & Stärkung weich, 2 St",
-          "url": "https://www.dm.de/p/d/3042915/dontodent-pro-zahnbuerste-pro-zahnfleischschutz-und-staerkung-weich",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:11.101Z",
-          "lastSeenAt": "2026-11-16T18:28:57.667Z",
-          "currentPriceCents": 245,
-          "currentPriceEurCents": 245,
-          "referencePriceCents": 245,
-          "referencePriceEurCents": 245
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Ínyvédő és erősítő fogkefe PRO+, puha, többféle, 2 db",
-          "url": "https://www.dm.hu/p/d/3042915/dontodent-pro-inyvedo-es-erosito-fogkefe-pro-puha-tobbfele",
-          "isPromo": false,
-          "observedAt": "2026-11-16T18:29:01.872Z",
-          "lastSeenAt": "2026-11-16T18:29:01.872Z",
-          "currentPriceCents": 44900,
-          "currentPriceEurCents": 121,
-          "referencePriceCents": 44900,
-          "referencePriceEurCents": 121
         }
       ]
     }

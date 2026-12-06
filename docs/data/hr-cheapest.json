@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:05:36.268Z",
+  "generatedAt": "2026-12-06T14:14:43.490Z",
   "fx": {
     "asOf": "2026-12-04",
     "rates": {
@@ -124,6 +124,43 @@
           "currentPriceEurCents": 395,
           "referencePriceCents": 395,
           "referencePriceEurCents": 395
+        }
+      ]
+    },
+    {
+      "productId": 44253,
+      "brand": "Balea",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 188.71,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Toner Beauty Expert Hydration, 300 ml",
+          "url": "https://www.dm.de/p/d/3127077/balea-toner-beauty-expert-hydration",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:32.301Z",
+          "lastSeenAt": "2026-12-05T17:09:45.516Z",
+          "currentPriceCents": 895,
+          "currentPriceEurCents": 895,
+          "referencePriceCents": 895,
+          "referencePriceEurCents": 895
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Hidratantni tonik, Beauty Expert, s 2% pantenola..., 300 ml",
+          "url": "https://www.dm.hr/p/d/3127077/balea-hidratantni-tonik-beauty-expert-s-2-pantenola-0-2-alantoina",
+          "isPromo": true,
+          "observedAt": "2026-12-05T17:09:37.363Z",
+          "lastSeenAt": "2026-12-05T17:09:37.363Z",
+          "currentPriceCents": 155,
+          "currentPriceEurCents": 155,
+          "referencePriceCents": 310,
+          "referencePriceEurCents": 310
         }
       ]
     },
@@ -728,6 +765,85 @@
           "currentPriceEurCents": 108,
           "referencePriceCents": 39900,
           "referencePriceEurCents": 108
+        }
+      ]
+    },
+    {
+      "productId": 9639,
+      "brand": "ebelin",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 150,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Vrećica za tvrdi sapun, 1 kom.",
+          "url": "https://www.dm.hr/p/d/1567842/ebelin-vrecica-za-tvrdi-sapun",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:57.588Z",
+          "lastSeenAt": "2026-12-05T17:09:37.363Z",
+          "currentPriceCents": 118,
+          "currentPriceEurCents": 118,
+          "referencePriceCents": 118,
+          "referencePriceEurCents": 118
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Vrečka za trdo milo, več različic, 1 kos",
+          "url": "https://www.dm.si/p/d/1567842/ebelin-vrecka-za-trdo-milo-vec-razlicic",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:44.749Z",
+          "lastSeenAt": "2026-12-05T17:09:36.128Z",
+          "currentPriceCents": 210,
+          "currentPriceEurCents": 210,
+          "referencePriceCents": 210,
+          "referencePriceEurCents": 210
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Seifensäckchen, 1 St",
+          "url": "https://www.dm.at/p/d/1567842/ebelin-seifensaeckchen",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:30.278Z",
+          "lastSeenAt": "2026-12-05T17:09:40.394Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Seifensäckchen 100% Naturmaterialien, 1 St",
+          "url": "https://www.dm.de/p/d/1567842/ebelin-seifensaeckchen-100-prozent-naturmaterialien",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:35.778Z",
+          "lastSeenAt": "2026-12-05T17:09:45.516Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Szappantartó zsák, 1 db",
+          "url": "https://www.dm.hu/p/d/1567842/ebelin-szappantarto-zsak",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:37.751Z",
+          "lastSeenAt": "2026-12-05T17:09:54.356Z",
+          "currentPriceCents": 49900,
+          "currentPriceEurCents": 135,
+          "referencePriceCents": 49900,
+          "referencePriceEurCents": 135
         }
       ]
     },
@@ -1800,108 +1916,6 @@
           "currentPriceEurCents": 645,
           "referencePriceCents": 645,
           "referencePriceEurCents": 645
-        }
-      ]
-    },
-    {
-      "productId": 7281,
-      "brand": "ziaja",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 97.12,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "lemon cake šećerni piling za tijelo, 300 ml",
-          "url": "https://www.dm.hr/p/d/2125158/ziaja-lemon-cake-secerni-piling-za-tijelo",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:42.747Z",
-          "lastSeenAt": "2026-11-16T18:28:47.365Z",
-          "currentPriceCents": 590,
-          "currentPriceEurCents": 590,
-          "referencePriceCents": 590,
-          "referencePriceEurCents": 590
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Sladkorni piling za telo lemon cake, 300 ml",
-          "url": "https://www.dm.si/p/d/2125158/ziaja-sladkorni-piling-za-telo-lemon-cake",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:22.881Z",
-          "lastSeenAt": "2026-11-16T18:28:44.569Z",
-          "currentPriceCents": 665,
-          "currentPriceEurCents": 665,
-          "referencePriceCents": 665,
-          "referencePriceEurCents": 665
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Testradír Citromtorta illattal, 300 ml",
-          "url": "https://www.dm.hu/p/d/2125158/ziaja-testradir-citromtorta-illattal",
-          "isPromo": false,
-          "observedAt": "2026-11-16T18:29:01.872Z",
-          "lastSeenAt": "2026-11-16T18:29:01.872Z",
-          "currentPriceCents": 429900,
-          "currentPriceEurCents": 1163,
-          "referencePriceCents": 429900,
-          "referencePriceEurCents": 1163
-        }
-      ]
-    },
-    {
-      "productId": 7319,
-      "brand": "ziaja",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 97.12,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "marshmallow šećerni piling, 300 ml",
-          "url": "https://www.dm.hr/p/d/2125159/ziaja-marshmallow-secerni-piling",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:42.747Z",
-          "lastSeenAt": "2026-11-17T13:17:52.702Z",
-          "currentPriceCents": 590,
-          "currentPriceEurCents": 590,
-          "referencePriceCents": 590,
-          "referencePriceEurCents": 590
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Sladkorni piling za telo marshmallow, 300 ml",
-          "url": "https://www.dm.si/p/d/2125159/ziaja-sladkorni-piling-za-telo-marshmallow",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:14.426Z",
-          "lastSeenAt": "2026-11-17T13:17:47.520Z",
-          "currentPriceCents": 665,
-          "currentPriceEurCents": 665,
-          "referencePriceCents": 665,
-          "referencePriceEurCents": 665
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Marshmallow cukros bőrradír, 300 ml",
-          "url": "https://www.dm.hu/p/d/2125159/ziaja-marshmallow-cukros-borradir",
-          "isPromo": false,
-          "observedAt": "2026-11-17T13:18:13.918Z",
-          "lastSeenAt": "2026-11-17T13:18:13.918Z",
-          "currentPriceCents": 429900,
-          "currentPriceEurCents": 1163,
-          "referencePriceCents": 429900,
-          "referencePriceEurCents": 1163
         }
       ]
     }
