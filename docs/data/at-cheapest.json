@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-06T14:14:43.490Z",
+  "generatedAt": "2026-12-07T16:45:29.980Z",
   "fx": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-07",
     "rates": {
-      "USD": 1.0801,
-      "JPY": 173.95,
-      "CZK": 24.398,
-      "DKK": 7.4731,
-      "GBP": 0.83413,
-      "HUF": 369.65,
-      "PLN": 4.449,
-      "RON": 5.3496,
-      "SEK": 11.236,
-      "CHF": 0.9223,
+      "USD": 1.0865,
+      "JPY": 174.31,
+      "CZK": 24.387,
+      "DKK": 7.4734,
+      "GBP": 0.8367,
+      "HUF": 369.35,
+      "PLN": 4.43,
+      "RON": 5.3491,
+      "SEK": 11.214,
+      "CHF": 0.9259,
       "ISK": 137,
-      "NOK": 10.7485,
-      "TRY": 55.082,
-      "AUD": 1.6444,
-      "BRL": 6.1604,
-      "CAD": 1.5412,
-      "CNY": 7.2049,
-      "HKD": 8.4613,
-      "IDR": 19880.54,
-      "ILS": 3.5488,
-      "INR": 100.427,
-      "KRW": 1425.57,
-      "MXN": 21.3902,
-      "MYR": 4.5235,
-      "NZD": 2.0117,
-      "PHP": 69.213,
-      "SGD": 1.4002,
+      "NOK": 10.744,
+      "TRY": 55.4345,
+      "AUD": 1.6482,
+      "BRL": 6.1798,
+      "CAD": 1.5447,
+      "CNY": 7.2423,
+      "HKD": 8.5116,
+      "IDR": 19963.79,
+      "ILS": 3.582,
+      "INR": 100.751,
+      "KRW": 1425.84,
+      "MXN": 21.5174,
+      "MYR": 4.5231,
+      "NZD": 2.0119,
+      "PHP": 69.724,
+      "SGD": 1.4051,
       "THB": 36.783,
-      "ZAR": 18.889
+      "ZAR": 18.9007
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -43,7 +43,7 @@
       "productId": 27011,
       "brand": "Frosch",
       "isCountryExtreme": true,
-      "overallPercentDiff": 193.22,
+      "overallPercentDiff": 193.56,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -84,9 +84,9 @@
           "observedAt": "2026-09-01T12:31:43.995Z",
           "lastSeenAt": "2026-12-04T10:15:12.899Z",
           "currentPriceCents": 319900,
-          "currentPriceEurCents": 865,
+          "currentPriceEurCents": 866,
           "referencePriceCents": 319900,
-          "referencePriceEurCents": 865
+          "referencePriceEurCents": 866
         }
       ]
     },
@@ -518,6 +518,71 @@
       ]
     },
     {
+      "productId": 16252,
+      "brand": "Jessa",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 120,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Ščitniki perila Classic Extra Long, 30 kos",
+          "url": "https://www.dm.si/p/d/3122344/jessa-scitniki-perila-classic-extra-long",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:53.811Z",
+          "lastSeenAt": "2026-11-25T14:15:46.595Z",
+          "currentPriceCents": 125,
+          "currentPriceEurCents": 125,
+          "referencePriceCents": 125,
+          "referencePriceEurCents": 125
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Slipeinlagen Classic Extra Lang, 30 St",
+          "url": "https://www.dm.at/p/d/3122344/jessa-slipeinlagen-classic-extra-lang",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:53.579Z",
+          "lastSeenAt": "2026-11-25T14:15:56.747Z",
+          "currentPriceCents": 85,
+          "currentPriceEurCents": 85,
+          "referencePriceCents": 85,
+          "referencePriceEurCents": 85
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Slipeinlagen Classic Extra Lang, 30 St",
+          "url": "https://www.dm.de/p/d/3122344/jessa-slipeinlagen-classic-extra-lang",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:28.292Z",
+          "lastSeenAt": "2026-11-25T14:16:02.898Z",
+          "currentPriceCents": 95,
+          "currentPriceEurCents": 95,
+          "referencePriceCents": 95,
+          "referencePriceEurCents": 95
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Tisztasági betét, Classic Extra hosszú, 30 db",
+          "url": "https://www.dm.hu/p/d/3122344/jessa-tisztasagi-betet-classic-extra-hosszu",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:10.517Z",
+          "lastSeenAt": "2026-11-25T14:15:57.962Z",
+          "currentPriceCents": 68900,
+          "currentPriceEurCents": 187,
+          "referencePriceCents": 68900,
+          "referencePriceEurCents": 187
+        }
+      ]
+    },
+    {
       "productId": 8539,
       "brand": "Pampers Splashers",
       "isCountryExtreme": true,
@@ -583,71 +648,6 @@
       ]
     },
     {
-      "productId": 16252,
-      "brand": "Jessa",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 118.82,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Ščitniki perila Classic Extra Long, 30 kos",
-          "url": "https://www.dm.si/p/d/3122344/jessa-scitniki-perila-classic-extra-long",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:53.811Z",
-          "lastSeenAt": "2026-11-25T14:15:46.595Z",
-          "currentPriceCents": 125,
-          "currentPriceEurCents": 125,
-          "referencePriceCents": 125,
-          "referencePriceEurCents": 125
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Slipeinlagen Classic Extra Lang, 30 St",
-          "url": "https://www.dm.at/p/d/3122344/jessa-slipeinlagen-classic-extra-lang",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:53.579Z",
-          "lastSeenAt": "2026-11-25T14:15:56.747Z",
-          "currentPriceCents": 85,
-          "currentPriceEurCents": 85,
-          "referencePriceCents": 85,
-          "referencePriceEurCents": 85
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Slipeinlagen Classic Extra Lang, 30 St",
-          "url": "https://www.dm.de/p/d/3122344/jessa-slipeinlagen-classic-extra-lang",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:28.292Z",
-          "lastSeenAt": "2026-11-25T14:16:02.898Z",
-          "currentPriceCents": 95,
-          "currentPriceEurCents": 95,
-          "referencePriceCents": 95,
-          "referencePriceEurCents": 95
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Tisztasági betét, Classic Extra hosszú, 30 db",
-          "url": "https://www.dm.hu/p/d/3122344/jessa-tisztasagi-betet-classic-extra-hosszu",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:10.517Z",
-          "lastSeenAt": "2026-11-25T14:15:57.962Z",
-          "currentPriceCents": 68900,
-          "currentPriceEurCents": 186,
-          "referencePriceCents": 68900,
-          "referencePriceEurCents": 186
-        }
-      ]
-    },
-    {
       "productId": 18351,
       "brand": "DOLCE&GABBANA",
       "isCountryExtreme": true,
@@ -706,9 +706,9 @@
           "observedAt": "2026-09-01T12:32:09.419Z",
           "lastSeenAt": "2026-12-02T13:50:46.812Z",
           "currentPriceCents": 1999900,
-          "currentPriceEurCents": 5410,
+          "currentPriceEurCents": 5415,
           "referencePriceCents": 1999900,
-          "referencePriceEurCents": 5410
+          "referencePriceEurCents": 5415
         }
       ]
     },
@@ -771,9 +771,9 @@
           "observedAt": "2026-10-26T15:09:43.287Z",
           "lastSeenAt": "2026-11-25T14:15:57.962Z",
           "currentPriceCents": 1299900,
-          "currentPriceEurCents": 3517,
+          "currentPriceEurCents": 3519,
           "referencePriceCents": 1299900,
-          "referencePriceEurCents": 3517
+          "referencePriceEurCents": 3519
         }
       ]
     },
@@ -781,7 +781,7 @@
       "productId": 11362,
       "brand": "MAX FACTOR",
       "isCountryExtreme": true,
-      "overallPercentDiff": 112.15,
+      "overallPercentDiff": 112.41,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -836,9 +836,9 @@
           "observedAt": "2026-09-01T12:31:26.625Z",
           "lastSeenAt": "2026-11-22T16:14:10.528Z",
           "currentPriceCents": 309900,
-          "currentPriceEurCents": 838,
+          "currentPriceEurCents": 839,
           "referencePriceCents": 309900,
-          "referencePriceEurCents": 838
+          "referencePriceEurCents": 839
         }
       ]
     },
@@ -1126,89 +1126,10 @@
       ]
     },
     {
-      "productId": 10767,
-      "brand": "JIL SANDER",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 104.44,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Sun edt, 75 ml",
-          "url": "https://www.dm.hr/p/d/1489515/jil-sander-sun-edt",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:04.766Z",
-          "lastSeenAt": "2026-11-07T14:53:21.001Z",
-          "currentPriceCents": 2590,
-          "currentPriceEurCents": 2590,
-          "referencePriceCents": 2590,
-          "referencePriceEurCents": 2590
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Toaletna voda za ženske Sun, 75 ml",
-          "url": "https://www.dm.si/p/d/1489515/jil-sander-toaletna-voda-za-zenske-sun",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:25.868Z",
-          "lastSeenAt": "2026-11-07T14:53:25.799Z",
-          "currentPriceCents": 2995,
-          "currentPriceEurCents": 2995,
-          "referencePriceCents": 2995,
-          "referencePriceEurCents": 2995
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Eau de Toilette Sun, 75 ml",
-          "url": "https://www.dm.at/p/d/1489515/jil-sander-eau-de-toilette-sun",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:38:04.233Z",
-          "lastSeenAt": "2026-11-07T14:53:32.942Z",
-          "currentPriceCents": 1465,
-          "currentPriceEurCents": 1465,
-          "referencePriceCents": 1465,
-          "referencePriceEurCents": 1465
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Sun Eau de Toilette, 75 ml",
-          "url": "https://www.dm.de/p/d/1489515/jil-sander-sun-eau-de-toilette",
-          "isPromo": false,
-          "observedAt": "2026-10-08T15:33:57.813Z",
-          "lastSeenAt": "2026-11-07T14:53:38.142Z",
-          "currentPriceCents": 2795,
-          "currentPriceEurCents": 2795,
-          "referencePriceCents": 2795,
-          "referencePriceEurCents": 2795
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Női EdT SUN, 75 ml",
-          "url": "https://www.dm.hu/p/d/1489515/jil-sander-noi-edt-sun",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:13.914Z",
-          "lastSeenAt": "2026-11-07T14:53:43.576Z",
-          "currentPriceCents": 1099900,
-          "currentPriceEurCents": 2976,
-          "referencePriceCents": 1099900,
-          "referencePriceEurCents": 2976
-        }
-      ]
-    },
-    {
       "productId": 28728,
       "brand": "Calvin Klein",
       "isCountryExtreme": true,
-      "overallPercentDiff": 103.51,
+      "overallPercentDiff": 103.7,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1249,9 +1170,9 @@
           "observedAt": "2026-09-01T12:31:22.301Z",
           "lastSeenAt": "2026-11-26T21:27:19.013Z",
           "currentPriceCents": 1199900,
-          "currentPriceEurCents": 3246,
+          "currentPriceEurCents": 3249,
           "referencePriceCents": 1199900,
-          "referencePriceEurCents": 3246
+          "referencePriceEurCents": 3249
         }
       ]
     },
@@ -1388,9 +1309,9 @@
           "observedAt": "2026-09-01T12:31:32.921Z",
           "lastSeenAt": "2026-12-05T17:09:54.356Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 297,
+          "currentPriceEurCents": 298,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 297
+          "referencePriceEurCents": 298
         }
       ]
     },
@@ -1453,9 +1374,9 @@
           "observedAt": "2026-09-01T12:30:53.159Z",
           "lastSeenAt": "2026-11-15T15:38:46.072Z",
           "currentPriceCents": 449900,
-          "currentPriceEurCents": 1217,
+          "currentPriceEurCents": 1218,
           "referencePriceCents": 449900,
-          "referencePriceEurCents": 1217
+          "referencePriceEurCents": 1218
         }
       ]
     },
@@ -1518,9 +1439,9 @@
           "observedAt": "2026-09-01T12:31:12.182Z",
           "lastSeenAt": "2026-11-09T18:44:08.425Z",
           "currentPriceCents": 449900,
-          "currentPriceEurCents": 1217,
+          "currentPriceEurCents": 1218,
           "referencePriceCents": 449900,
-          "referencePriceEurCents": 1217
+          "referencePriceEurCents": 1218
         }
       ]
     },
@@ -1720,6 +1641,43 @@
           "currentPriceEurCents": 1995,
           "referencePriceCents": 1995,
           "referencePriceEurCents": 1995
+        }
+      ]
+    },
+    {
+      "productId": 27574,
+      "brand": "bugatti",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 100,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Geschenkset Bella Donna, 1 St",
+          "url": "https://www.dm.at/p/d/3114763/bugatti-geschenkset-bella-donna",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:02.765Z",
+          "lastSeenAt": "2026-11-27T21:11:39.875Z",
+          "currentPriceCents": 1495,
+          "currentPriceEurCents": 1495,
+          "referencePriceCents": 1495,
+          "referencePriceEurCents": 1495
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Poklon-paket Bella Donna, 1 kom.",
+          "url": "https://www.dm.hr/p/d/3114763/bugatti-poklon-paket-bella-donna",
+          "isPromo": false,
+          "observedAt": "2026-11-27T21:11:35.342Z",
+          "lastSeenAt": "2026-11-27T21:11:35.342Z",
+          "currentPriceCents": 2990,
+          "currentPriceEurCents": 2990,
+          "referencePriceCents": 2990,
+          "referencePriceEurCents": 2990
         }
       ]
     }

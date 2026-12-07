@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-06T14:14:43.490Z",
+  "generatedAt": "2026-12-07T16:45:29.980Z",
   "fx": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-07",
     "rates": {
-      "USD": 1.0801,
-      "JPY": 173.95,
-      "CZK": 24.398,
-      "DKK": 7.4731,
-      "GBP": 0.83413,
-      "HUF": 369.65,
-      "PLN": 4.449,
-      "RON": 5.3496,
-      "SEK": 11.236,
-      "CHF": 0.9223,
+      "USD": 1.0865,
+      "JPY": 174.31,
+      "CZK": 24.387,
+      "DKK": 7.4734,
+      "GBP": 0.8367,
+      "HUF": 369.35,
+      "PLN": 4.43,
+      "RON": 5.3491,
+      "SEK": 11.214,
+      "CHF": 0.9259,
       "ISK": 137,
-      "NOK": 10.7485,
-      "TRY": 55.082,
-      "AUD": 1.6444,
-      "BRL": 6.1604,
-      "CAD": 1.5412,
-      "CNY": 7.2049,
-      "HKD": 8.4613,
-      "IDR": 19880.54,
-      "ILS": 3.5488,
-      "INR": 100.427,
-      "KRW": 1425.57,
-      "MXN": 21.3902,
-      "MYR": 4.5235,
-      "NZD": 2.0117,
-      "PHP": 69.213,
-      "SGD": 1.4002,
+      "NOK": 10.744,
+      "TRY": 55.4345,
+      "AUD": 1.6482,
+      "BRL": 6.1798,
+      "CAD": 1.5447,
+      "CNY": 7.2423,
+      "HKD": 8.5116,
+      "IDR": 19963.79,
+      "ILS": 3.582,
+      "INR": 100.751,
+      "KRW": 1425.84,
+      "MXN": 21.5174,
+      "MYR": 4.5231,
+      "NZD": 2.0119,
+      "PHP": 69.724,
+      "SGD": 1.4051,
       "THB": 36.783,
-      "ZAR": 18.889
+      "ZAR": 18.9007
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -43,7 +43,7 @@
       "productId": 8497,
       "brand": "dmBio",
       "isCountryExtreme": true,
-      "overallPercentDiff": 210.64,
+      "overallPercentDiff": 211.06,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -84,9 +84,9 @@
           "observedAt": "2026-11-08T15:09:24.786Z",
           "lastSeenAt": "2026-11-08T15:09:24.786Z",
           "currentPriceCents": 269900,
-          "currentPriceEurCents": 730,
+          "currentPriceEurCents": 731,
           "referencePriceCents": 269900,
-          "referencePriceEurCents": 730
+          "referencePriceEurCents": 731
         }
       ]
     },
@@ -240,71 +240,6 @@
           "currentPriceEurCents": 243,
           "referencePriceCents": 89900,
           "referencePriceEurCents": 243
-        }
-      ]
-    },
-    {
-      "productId": 837,
-      "brand": "Paradies",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 180.8,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Gumb baterija, litij CR 2032, 4 kom.",
-          "url": "https://www.dm.hr/p/d/3067070/paradies-gumb-baterija-litij-cr-2032",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:47:50.250Z",
-          "lastSeenAt": "2026-11-07T14:53:21.001Z",
-          "currentPriceCents": 125,
-          "currentPriceEurCents": 125,
-          "referencePriceCents": 125,
-          "referencePriceEurCents": 125
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Litijeva baterija CR2032, 3V",
-          "url": "https://www.dm.si/p/d/3067070/paradies-litijeva-baterija-cr2032-3v",
-          "isPromo": false,
-          "observedAt": "2026-08-30T21:47:44.606Z",
-          "lastSeenAt": "2026-11-07T14:53:27.545Z",
-          "currentPriceCents": 195,
-          "currentPriceEurCents": 195,
-          "referencePriceCents": 195,
-          "referencePriceEurCents": 195
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Batterien Lithium Knopfzelle CR2032, 4 St",
-          "url": "https://www.dm.de/p/d/3067070/paradies-batterien-lithium-knopfzelle-cr2032",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:44:27.570Z",
-          "lastSeenAt": "2026-11-07T14:53:36.299Z",
-          "currentPriceCents": 125,
-          "currentPriceEurCents": 125,
-          "referencePriceCents": 125,
-          "referencePriceEurCents": 125
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Lítium gombelem, CR2032, 3V, 4 db",
-          "url": "https://www.dm.hu/p/d/3067070/paradies-litium-gombelem-cr2032-3v",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:29:59.422Z",
-          "lastSeenAt": "2026-11-07T14:53:41.614Z",
-          "currentPriceCents": 129900,
-          "currentPriceEurCents": 351,
-          "referencePriceCents": 129900,
-          "referencePriceEurCents": 351
         }
       ]
     },
@@ -851,7 +786,7 @@
       "productId": 7757,
       "brand": "7th Heaven",
       "isCountryExtreme": true,
-      "overallPercentDiff": 138.31,
+      "overallPercentDiff": 138.64,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -878,74 +813,9 @@
           "observedAt": "2026-09-01T12:32:49.604Z",
           "lastSeenAt": "2026-12-03T18:08:00.775Z",
           "currentPriceCents": 259900,
-          "currentPriceEurCents": 703,
+          "currentPriceEurCents": 704,
           "referencePriceCents": 259900,
-          "referencePriceEurCents": 703
-        }
-      ]
-    },
-    {
-      "productId": 6677,
-      "brand": "ebelin",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 136,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Češalj za frizere, 1 kom.",
-          "url": "https://www.dm.hr/p/d/1109730/ebelin-cesalj-za-frizere",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:38.262Z",
-          "lastSeenAt": "2026-11-07T14:53:21.001Z",
-          "currentPriceCents": 125,
-          "currentPriceEurCents": 125,
-          "referencePriceCents": 125,
-          "referencePriceEurCents": 125
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Frisierkamm elastisch, 1 St",
-          "url": "https://www.dm.at/p/d/1109730/ebelin-frisierkamm-elastisch",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:47.183Z",
-          "lastSeenAt": "2026-11-07T14:53:31.135Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Frisierkamm Elastik groß, 1 St",
-          "url": "https://www.dm.de/p/d/1109730/ebelin-frisierkamm-elastik-gross",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:44:19.424Z",
-          "lastSeenAt": "2026-11-07T14:53:34.238Z",
-          "currentPriceCents": 125,
-          "currentPriceEurCents": 125,
-          "referencePriceCents": 125,
-          "referencePriceEurCents": 125
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Hajformázó fésű, elasztikus, nagy, 1 db",
-          "url": "https://www.dm.hu/p/d/1109730/ebelin-hajformazo-fesu-elasztikus-nagy",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:11.497Z",
-          "lastSeenAt": "2026-11-07T14:53:43.576Z",
-          "currentPriceCents": 64900,
-          "currentPriceEurCents": 176,
-          "referencePriceCents": 64900,
-          "referencePriceEurCents": 176
+          "referencePriceEurCents": 704
         }
       ]
     },
@@ -1022,9 +892,9 @@
           "observedAt": "2026-09-01T12:30:45.278Z",
           "lastSeenAt": "2026-11-18T17:13:27.543Z",
           "currentPriceCents": 119900,
-          "currentPriceEurCents": 324,
+          "currentPriceEurCents": 325,
           "referencePriceCents": 119900,
-          "referencePriceEurCents": 324
+          "referencePriceEurCents": 325
         }
       ]
     },
@@ -1227,7 +1097,7 @@
       "productId": 3477,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 119.38,
+      "overallPercentDiff": 120,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1254,9 +1124,9 @@
           "observedAt": "2026-09-01T12:32:47.738Z",
           "lastSeenAt": "2026-11-12T16:47:03.782Z",
           "currentPriceCents": 129900,
-          "currentPriceEurCents": 351,
+          "currentPriceEurCents": 352,
           "referencePriceCents": 129900,
-          "referencePriceEurCents": 351
+          "referencePriceEurCents": 352
         }
       ]
     },
@@ -1264,7 +1134,7 @@
       "productId": 6257,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 119.38,
+      "overallPercentDiff": 120,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1291,9 +1161,9 @@
           "observedAt": "2026-09-01T12:32:59.257Z",
           "lastSeenAt": "2026-11-24T19:29:24.741Z",
           "currentPriceCents": 129900,
-          "currentPriceEurCents": 351,
+          "currentPriceEurCents": 352,
           "referencePriceCents": 129900,
-          "referencePriceEurCents": 351
+          "referencePriceEurCents": 352
         }
       ]
     },
@@ -1561,7 +1431,7 @@
       "productId": 7224,
       "brand": "babylove",
       "isCountryExtreme": true,
-      "overallPercentDiff": 105.32,
+      "overallPercentDiff": 105.57,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1602,9 +1472,9 @@
           "observedAt": "2026-12-04T10:15:11.213Z",
           "lastSeenAt": "2026-12-04T10:15:11.213Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 811,
+          "currentPriceEurCents": 812,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 811
+          "referencePriceEurCents": 812
         }
       ]
     },
@@ -1916,6 +1786,108 @@
           "currentPriceEurCents": 645,
           "referencePriceCents": 645,
           "referencePriceEurCents": 645
+        }
+      ]
+    },
+    {
+      "productId": 7281,
+      "brand": "ziaja",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 97.29,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "lemon cake šećerni piling za tijelo, 300 ml",
+          "url": "https://www.dm.hr/p/d/2125158/ziaja-lemon-cake-secerni-piling-za-tijelo",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:42.747Z",
+          "lastSeenAt": "2026-11-16T18:28:47.365Z",
+          "currentPriceCents": 590,
+          "currentPriceEurCents": 590,
+          "referencePriceCents": 590,
+          "referencePriceEurCents": 590
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Sladkorni piling za telo lemon cake, 300 ml",
+          "url": "https://www.dm.si/p/d/2125158/ziaja-sladkorni-piling-za-telo-lemon-cake",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:22.881Z",
+          "lastSeenAt": "2026-11-16T18:28:44.569Z",
+          "currentPriceCents": 665,
+          "currentPriceEurCents": 665,
+          "referencePriceCents": 665,
+          "referencePriceEurCents": 665
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Testradír Citromtorta illattal, 300 ml",
+          "url": "https://www.dm.hu/p/d/2125158/ziaja-testradir-citromtorta-illattal",
+          "isPromo": false,
+          "observedAt": "2026-11-16T18:29:01.872Z",
+          "lastSeenAt": "2026-11-16T18:29:01.872Z",
+          "currentPriceCents": 429900,
+          "currentPriceEurCents": 1164,
+          "referencePriceCents": 429900,
+          "referencePriceEurCents": 1164
+        }
+      ]
+    },
+    {
+      "productId": 7319,
+      "brand": "ziaja",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 97.29,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "marshmallow šećerni piling, 300 ml",
+          "url": "https://www.dm.hr/p/d/2125159/ziaja-marshmallow-secerni-piling",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:42.747Z",
+          "lastSeenAt": "2026-11-17T13:17:52.702Z",
+          "currentPriceCents": 590,
+          "currentPriceEurCents": 590,
+          "referencePriceCents": 590,
+          "referencePriceEurCents": 590
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Sladkorni piling za telo marshmallow, 300 ml",
+          "url": "https://www.dm.si/p/d/2125159/ziaja-sladkorni-piling-za-telo-marshmallow",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:14.426Z",
+          "lastSeenAt": "2026-11-17T13:17:47.520Z",
+          "currentPriceCents": 665,
+          "currentPriceEurCents": 665,
+          "referencePriceCents": 665,
+          "referencePriceEurCents": 665
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Marshmallow cukros bőrradír, 300 ml",
+          "url": "https://www.dm.hu/p/d/2125159/ziaja-marshmallow-cukros-borradir",
+          "isPromo": false,
+          "observedAt": "2026-11-17T13:18:13.918Z",
+          "lastSeenAt": "2026-11-17T13:18:13.918Z",
+          "currentPriceCents": 429900,
+          "currentPriceEurCents": 1164,
+          "referencePriceCents": 429900,
+          "referencePriceEurCents": 1164
         }
       ]
     }
