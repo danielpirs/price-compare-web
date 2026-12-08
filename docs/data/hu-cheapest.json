@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-07T16:45:29.980Z",
+  "generatedAt": "2026-12-08T16:23:51.386Z",
   "fx": {
-    "asOf": "2026-12-07",
+    "asOf": "2026-12-08",
     "rates": {
-      "USD": 1.0865,
-      "JPY": 174.31,
-      "CZK": 24.387,
-      "DKK": 7.4734,
-      "GBP": 0.8367,
-      "HUF": 369.35,
-      "PLN": 4.43,
-      "RON": 5.3491,
-      "SEK": 11.214,
-      "CHF": 0.9259,
+      "USD": 1.0846,
+      "JPY": 174.25,
+      "CZK": 24.485,
+      "DKK": 7.4739,
+      "GBP": 0.8349,
+      "HUF": 368.8,
+      "PLN": 4.4483,
+      "RON": 5.3502,
+      "SEK": 11.2315,
+      "CHF": 0.9278,
       "ISK": 137,
-      "NOK": 10.744,
-      "TRY": 55.4345,
-      "AUD": 1.6482,
-      "BRL": 6.1798,
-      "CAD": 1.5447,
-      "CNY": 7.2423,
-      "HKD": 8.5116,
-      "IDR": 19963.79,
-      "ILS": 3.582,
-      "INR": 100.751,
-      "KRW": 1425.84,
-      "MXN": 21.5174,
-      "MYR": 4.5231,
-      "NZD": 2.0119,
-      "PHP": 69.724,
-      "SGD": 1.4051,
-      "THB": 36.783,
-      "ZAR": 18.9007
+      "NOK": 10.6955,
+      "TRY": 55.3539,
+      "AUD": 1.6488,
+      "BRL": 6.2513,
+      "CAD": 1.5469,
+      "CNY": 7.2381,
+      "HKD": 8.4939,
+      "IDR": 19955.01,
+      "ILS": 3.5457,
+      "INR": 100.369,
+      "KRW": 1430.54,
+      "MXN": 21.5791,
+      "MYR": 4.493,
+      "NZD": 2.0072,
+      "PHP": 69.62,
+      "SGD": 1.4028,
+      "THB": 36.725,
+      "ZAR": 18.8969
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -40,75 +40,10 @@
   "kind": "cheapest",
   "items": [
     {
-      "productId": 3114,
-      "brand": "SEINZ.",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 340.3,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Osvežilni dezodorant v spreju, 200 ml",
-          "url": "https://www.dm.si/p/d/1689101/seinz-osvezilni-dezodorant-v-spreju",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:03:24.066Z",
-          "lastSeenAt": "2026-11-08T15:09:02.480Z",
-          "currentPriceCents": 265,
-          "currentPriceEurCents": 265,
-          "referencePriceCents": 265,
-          "referencePriceEurCents": 265
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Deodorant erfrischend, 200 ml",
-          "url": "https://www.dm.at/p/d/1689101/seinz-deodorant-erfrischend",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:50.459Z",
-          "lastSeenAt": "2026-11-08T15:09:11.817Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Deospray fresh, 200 ml",
-          "url": "https://www.dm.de/p/d/1689101/seinz-deospray-fresh",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:18.143Z",
-          "lastSeenAt": "2026-11-08T15:09:18.771Z",
-          "currentPriceCents": 275,
-          "currentPriceEurCents": 275,
-          "referencePriceCents": 275,
-          "referencePriceEurCents": 275
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Frissítő deo spray, 200 ml",
-          "url": "https://www.dm.hu/p/d/1689101/seinz-frissito-deo-spray",
-          "isPromo": false,
-          "observedAt": "2026-10-09T15:16:31.469Z",
-          "lastSeenAt": "2026-11-08T15:09:24.786Z",
-          "currentPriceCents": 24900,
-          "currentPriceEurCents": 67,
-          "referencePriceCents": 24900,
-          "referencePriceEurCents": 67
-        }
-      ]
-    },
-    {
       "productId": 39854,
       "brand": "Varta",
       "isCountryExtreme": true,
-      "overallPercentDiff": 221.76,
+      "overallPercentDiff": 220.28,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -135,9 +70,74 @@
           "observedAt": "2026-09-01T12:31:00.665Z",
           "lastSeenAt": "2026-11-25T14:15:57.962Z",
           "currentPriceCents": 79900,
-          "currentPriceEurCents": 216,
+          "currentPriceEurCents": 217,
           "referencePriceCents": 79900,
-          "referencePriceEurCents": 216
+          "referencePriceEurCents": 217
+        }
+      ]
+    },
+    {
+      "productId": 15502,
+      "brand": "Balea",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 197.13,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Belilna krema za dlačice na obrazu in telesu (2 x..., 100 ml",
+          "url": "https://www.dm.si/p/d/1450058/balea-belilna-krema-za-dlacice-na-obrazu-in-telesu-2-x-50-ml",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:43.741Z",
+          "lastSeenAt": "2026-12-07T21:49:19.318Z",
+          "currentPriceCents": 625,
+          "currentPriceEurCents": 625,
+          "referencePriceCents": 625,
+          "referencePriceEurCents": 625
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Haarentfärbungscreme Gesicht & Körper, 100 Millimeter",
+          "url": "https://www.dm.at/p/d/1450058/balea-haarentfaerbungscreme-gesicht-und-koerper",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:16.249Z",
+          "lastSeenAt": "2026-12-07T21:49:24.359Z",
+          "currentPriceCents": 725,
+          "currentPriceEurCents": 725,
+          "referencePriceCents": 725,
+          "referencePriceEurCents": 725
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Haarentfärbungscreme, 100 ml",
+          "url": "https://www.dm.de/p/d/1450058/balea-haarentfaerbungscreme",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:33.730Z",
+          "lastSeenAt": "2026-12-07T21:49:27.751Z",
+          "currentPriceCents": 645,
+          "currentPriceEurCents": 645,
+          "referencePriceCents": 645,
+          "referencePriceEurCents": 645
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Szőkítő krém arcra és testre, 100 ml",
+          "url": "https://www.dm.hu/p/d/1450058/balea-szokito-krem-arcra-es-testre",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:04.184Z",
+          "lastSeenAt": "2026-12-07T21:49:31.390Z",
+          "currentPriceCents": 89900,
+          "currentPriceEurCents": 244,
+          "referencePriceCents": 89900,
+          "referencePriceEurCents": 244
         }
       ]
     },
@@ -254,6 +254,85 @@
           "currentPriceEurCents": 97,
           "referencePriceCents": 35900,
           "referencePriceEurCents": 97
+        }
+      ]
+    },
+    {
+      "productId": 7190,
+      "brand": "ebelin",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 172.06,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Rašpica protiv listanja noktiju, više vrsta, 1 kom.",
+          "url": "https://www.dm.hr/p/d/1345882/ebelin-raspica-protiv-listanja-noktiju-vise-vrsta",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:41.759Z",
+          "lastSeenAt": "2026-12-07T21:49:20.563Z",
+          "currentPriceCents": 125,
+          "currentPriceEurCents": 125,
+          "referencePriceCents": 125,
+          "referencePriceEurCents": 125
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Pilica proti razcepljenim nohtom, več različic, 1 kos",
+          "url": "https://www.dm.si/p/d/1345882/ebelin-pilica-proti-razcepljenim-nohtom-vec-razlicic",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:00.003Z",
+          "lastSeenAt": "2026-12-07T21:49:16.631Z",
+          "currentPriceCents": 165,
+          "currentPriceEurCents": 165,
+          "referencePriceCents": 165,
+          "referencePriceEurCents": 165
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Nagelfeile Anti-Splitter sortiert, 1 St",
+          "url": "https://www.dm.at/p/d/1345882/ebelin-nagelfeile-anti-splitter-sortiert",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:36.315Z",
+          "lastSeenAt": "2026-12-07T21:49:24.359Z",
+          "currentPriceCents": 185,
+          "currentPriceEurCents": 185,
+          "referencePriceCents": 185,
+          "referencePriceEurCents": 185
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Nagelfeile Anti-Splitter, 1 St",
+          "url": "https://www.dm.de/p/d/1345882/ebelin-nagelfeile-anti-splitter",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:35.778Z",
+          "lastSeenAt": "2026-12-07T21:49:28.974Z",
+          "currentPriceCents": 125,
+          "currentPriceEurCents": 125,
+          "referencePriceCents": 125,
+          "referencePriceEurCents": 125
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Körömreszelő töredezett körmökre, többféle, 1 db",
+          "url": "https://www.dm.hu/p/d/1345882/ebelin-koromreszelo-toredezett-kormokre-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:02.558Z",
+          "lastSeenAt": "2026-12-07T21:49:31.390Z",
+          "currentPriceCents": 24900,
+          "currentPriceEurCents": 68,
+          "referencePriceCents": 24900,
+          "referencePriceEurCents": 68
         }
       ]
     },
@@ -541,57 +620,6 @@
       ]
     },
     {
-      "productId": 7970,
-      "brand": "Gillette Venus",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 157.04,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Jednokratni brijač Smooth Miami, 6 kom.",
-          "url": "https://www.dm.hr/p/d/3062308/gillette-venus-jednokratni-brijac-smooth-miami",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:47.431Z",
-          "lastSeenAt": "2026-11-08T15:09:04.531Z",
-          "currentPriceCents": 1090,
-          "currentPriceEurCents": 1090,
-          "referencePriceCents": 1090,
-          "referencePriceEurCents": 1090
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Brivniki za enkratno uporabo Smooth Miami, 6 kos",
-          "url": "https://www.dm.si/p/d/3062308/gillette-venus-brivniki-za-enkratno-uporabo-smooth-miami",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:22.881Z",
-          "lastSeenAt": "2026-11-08T15:09:02.480Z",
-          "currentPriceCents": 1370,
-          "currentPriceEurCents": 1370,
-          "referencePriceCents": 1370,
-          "referencePriceEurCents": 1370
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Smooth Miami Női eldobható borotva, 6 db",
-          "url": "https://www.dm.hu/p/d/3062308/gillette-venus-smooth-miami-noi-eldobhato-borotva",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:13.724Z",
-          "lastSeenAt": "2026-11-08T15:09:24.786Z",
-          "currentPriceCents": 196900,
-          "currentPriceEurCents": 533,
-          "referencePriceCents": 196900,
-          "referencePriceEurCents": 533
-        }
-      ]
-    },
-    {
       "productId": 4236,
       "brand": "LANGHAARMÄDCHEN",
       "isCountryExtreme": true,
@@ -646,7 +674,7 @@
       "productId": 7293,
       "brand": "BIC",
       "isCountryExtreme": true,
-      "overallPercentDiff": 153.66,
+      "overallPercentDiff": 152.43,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -701,9 +729,9 @@
           "observedAt": "2026-09-01T12:32:59.257Z",
           "lastSeenAt": "2026-11-29T13:18:55.086Z",
           "currentPriceCents": 75900,
-          "currentPriceEurCents": 205,
+          "currentPriceEurCents": 206,
           "referencePriceCents": 75900,
-          "referencePriceEurCents": 205
+          "referencePriceEurCents": 206
         }
       ]
     },
@@ -1356,7 +1384,7 @@
       "productId": 11598,
       "brand": "ebelin",
       "isCountryExtreme": true,
-      "overallPercentDiff": 139.36,
+      "overallPercentDiff": 136.84,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1425,9 +1453,9 @@
           "observedAt": "2026-09-01T12:32:22.557Z",
           "lastSeenAt": "2026-11-12T16:47:01.536Z",
           "currentPriceCents": 34900,
-          "currentPriceEurCents": 94,
+          "currentPriceEurCents": 95,
           "referencePriceCents": 34900,
-          "referencePriceEurCents": 94
+          "referencePriceEurCents": 95
         }
       ]
     },
@@ -1435,7 +1463,7 @@
       "productId": 17313,
       "brand": "Gillette Venus",
       "isCountryExtreme": true,
-      "overallPercentDiff": 134.91,
+      "overallPercentDiff": 134.29,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1462,9 +1490,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-12-05T17:09:54.356Z",
           "currentPriceCents": 140900,
-          "currentPriceEurCents": 381,
+          "currentPriceEurCents": 382,
           "referencePriceCents": 140900,
-          "referencePriceEurCents": 381
+          "referencePriceEurCents": 382
         }
       ]
     },
