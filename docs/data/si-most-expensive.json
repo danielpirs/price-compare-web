@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-08T16:23:51.386Z",
+  "generatedAt": "2026-12-09T18:44:36.795Z",
   "fx": {
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "rates": {
-      "USD": 1.0846,
-      "JPY": 174.25,
-      "CZK": 24.485,
-      "DKK": 7.4739,
-      "GBP": 0.8349,
-      "HUF": 368.8,
-      "PLN": 4.4483,
-      "RON": 5.3502,
-      "SEK": 11.2315,
-      "CHF": 0.9278,
-      "ISK": 137,
-      "NOK": 10.6955,
-      "TRY": 55.3539,
-      "AUD": 1.6488,
-      "BRL": 6.2513,
-      "CAD": 1.5469,
-      "CNY": 7.2381,
-      "HKD": 8.4939,
-      "IDR": 19955.01,
-      "ILS": 3.5457,
-      "INR": 100.369,
-      "KRW": 1430.54,
-      "MXN": 21.5791,
-      "MYR": 4.493,
-      "NZD": 2.0072,
-      "PHP": 69.62,
-      "SGD": 1.4028,
-      "THB": 36.725,
-      "ZAR": 18.8969
+      "USD": 1.088,
+      "JPY": 175.38,
+      "CZK": 24.453,
+      "DKK": 7.4742,
+      "GBP": 0.8339,
+      "HUF": 368.08,
+      "PLN": 4.4498,
+      "RON": 5.349,
+      "SEK": 11.243,
+      "CHF": 0.9303,
+      "ISK": 136.8,
+      "NOK": 10.703,
+      "TRY": 55.5669,
+      "AUD": 1.6507,
+      "BRL": 6.1893,
+      "CAD": 1.5491,
+      "CNY": 7.2617,
+      "HKD": 8.5164,
+      "IDR": 19992.38,
+      "ILS": 3.565,
+      "INR": 100.6385,
+      "KRW": 1435.52,
+      "MXN": 21.5384,
+      "MYR": 4.4972,
+      "NZD": 2.0037,
+      "PHP": 69.807,
+      "SGD": 1.4064,
+      "THB": 36.861,
+      "ZAR": 18.9299
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -210,7 +210,7 @@
       "productId": 5466,
       "brand": "Jordan",
       "isCountryExtreme": true,
-      "overallPercentDiff": 183.51,
+      "overallPercentDiff": 180.61,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -237,9 +237,9 @@
           "observedAt": "2026-09-01T12:30:01.877Z",
           "lastSeenAt": "2026-11-22T16:14:10.528Z",
           "currentPriceCents": 35900,
-          "currentPriceEurCents": 97,
+          "currentPriceEurCents": 98,
           "referencePriceCents": 35900,
-          "referencePriceEurCents": 97
+          "referencePriceEurCents": 98
         }
       ]
     },
@@ -597,6 +597,57 @@
       ]
     },
     {
+      "productId": 7970,
+      "brand": "Gillette Venus",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 156.07,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Jednokratni brijač Smooth Miami, 6 kom.",
+          "url": "https://www.dm.hr/p/d/3062308/gillette-venus-jednokratni-brijac-smooth-miami",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:47.431Z",
+          "lastSeenAt": "2026-12-08T23:30:15.324Z",
+          "currentPriceCents": 1090,
+          "currentPriceEurCents": 1090,
+          "referencePriceCents": 1090,
+          "referencePriceEurCents": 1090
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Brivniki za enkratno uporabo Extra Comfort Miami, 6 kos",
+          "url": "https://www.dm.si/p/d/3062308/gillette-venus-brivniki-za-enkratno-uporabo-extra-comfort-miami",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:22.881Z",
+          "lastSeenAt": "2026-12-08T23:30:21.892Z",
+          "currentPriceCents": 1370,
+          "currentPriceEurCents": 1370,
+          "referencePriceCents": 1370,
+          "referencePriceEurCents": 1370
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Smooth Miami Női eldobható borotva, 6 db",
+          "url": "https://www.dm.hu/p/d/3062308/gillette-venus-smooth-miami-noi-eldobhato-borotva",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:13.724Z",
+          "lastSeenAt": "2026-12-08T23:30:34.393Z",
+          "currentPriceCents": 196900,
+          "currentPriceEurCents": 535,
+          "referencePriceCents": 196900,
+          "referencePriceEurCents": 535
+        }
+      ]
+    },
+    {
       "productId": 7293,
       "brand": "BIC",
       "isCountryExtreme": true,
@@ -702,7 +753,7 @@
       "productId": 1190,
       "brand": "Balea PROFESSIONAL",
       "isCountryExtreme": true,
-      "overallPercentDiff": 148.25,
+      "overallPercentDiff": 146.53,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -731,7 +782,7 @@
           "currentPriceCents": 29900,
           "currentPriceEurCents": 81,
           "referencePriceCents": 52900,
-          "referencePriceEurCents": 143
+          "referencePriceEurCents": 144
         }
       ]
     },
@@ -739,7 +790,7 @@
       "productId": 10884,
       "brand": "WILKINSON SWORD",
       "isCountryExtreme": true,
-      "overallPercentDiff": 145.34,
+      "overallPercentDiff": 143.83,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -780,87 +831,8 @@
           "observedAt": "2026-09-01T12:30:45.278Z",
           "lastSeenAt": "2026-11-29T13:18:55.086Z",
           "currentPriceCents": 59500,
-          "currentPriceEurCents": 161,
-          "referencePriceCents": 59500,
-          "referencePriceEurCents": 161
-        }
-      ]
-    },
-    {
-      "productId": 6347,
-      "brand": "ebelin",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 143.83,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Trimer za oblikovanje obrva, više vrsta, 3 kom.",
-          "url": "https://www.dm.hr/p/d/1345197/ebelin-trimer-za-oblikovanje-obrva-vise-vrsta",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:37.197Z",
-          "lastSeenAt": "2026-11-28T16:50:25.107Z",
-          "currentPriceCents": 320,
-          "currentPriceEurCents": 320,
-          "referencePriceCents": 320,
-          "referencePriceEurCents": 320
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Pripomoček za oblikovanje obrvi, več različic, 3 kos",
-          "url": "https://www.dm.si/p/d/1345197/ebelin-pripomocek-za-oblikovanje-obrvi-vec-razlicic",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:44.749Z",
-          "lastSeenAt": "2026-11-28T16:50:23.921Z",
-          "currentPriceCents": 395,
-          "currentPriceEurCents": 395,
-          "referencePriceCents": 395,
-          "referencePriceEurCents": 395
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Augenbrauenformer sortiert, 1 St",
-          "url": "https://www.dm.at/p/d/1345197/ebelin-augenbrauenformer-sortiert",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:00.636Z",
-          "lastSeenAt": "2026-11-28T16:50:28.955Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Augenbrauenformer, 3 St",
-          "url": "https://www.dm.de/p/d/1345197/ebelin-augenbrauenformer",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:43.104Z",
-          "lastSeenAt": "2026-11-28T16:50:36.300Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Szemöldökformázó, többféle, 3 db",
-          "url": "https://www.dm.hu/p/d/1345197/ebelin-szemoldokformazo-tobbfele",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:55.609Z",
-          "lastSeenAt": "2026-11-28T16:50:41.608Z",
-          "currentPriceCents": 59900,
           "currentPriceEurCents": 162,
-          "referencePriceCents": 59900,
+          "referencePriceCents": 59500,
           "referencePriceEurCents": 162
         }
       ]
@@ -996,6 +968,85 @@
       ]
     },
     {
+      "productId": 6347,
+      "brand": "ebelin",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 142.33,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Trimer za oblikovanje obrva, više vrsta, 3 kom.",
+          "url": "https://www.dm.hr/p/d/1345197/ebelin-trimer-za-oblikovanje-obrva-vise-vrsta",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:37.197Z",
+          "lastSeenAt": "2026-11-28T16:50:25.107Z",
+          "currentPriceCents": 320,
+          "currentPriceEurCents": 320,
+          "referencePriceCents": 320,
+          "referencePriceEurCents": 320
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Pripomoček za oblikovanje obrvi, več različic, 3 kos",
+          "url": "https://www.dm.si/p/d/1345197/ebelin-pripomocek-za-oblikovanje-obrvi-vec-razlicic",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:44.749Z",
+          "lastSeenAt": "2026-11-28T16:50:23.921Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Augenbrauenformer sortiert, 1 St",
+          "url": "https://www.dm.at/p/d/1345197/ebelin-augenbrauenformer-sortiert",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:00.636Z",
+          "lastSeenAt": "2026-11-28T16:50:28.955Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Augenbrauenformer, 3 St",
+          "url": "https://www.dm.de/p/d/1345197/ebelin-augenbrauenformer",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:43.104Z",
+          "lastSeenAt": "2026-11-28T16:50:36.300Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Szemöldökformázó, többféle, 3 db",
+          "url": "https://www.dm.hu/p/d/1345197/ebelin-szemoldokformazo-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:55.609Z",
+          "lastSeenAt": "2026-11-28T16:50:41.608Z",
+          "currentPriceCents": 59900,
+          "currentPriceEurCents": 163,
+          "referencePriceCents": 59900,
+          "referencePriceEurCents": 163
+        }
+      ]
+    },
+    {
       "productId": 667,
       "brand": "Balea med",
       "isCountryExtreme": true,
@@ -1105,9 +1156,9 @@
           "observedAt": "2026-10-19T15:34:35.501Z",
           "lastSeenAt": "2026-11-18T17:13:25.550Z",
           "currentPriceCents": 599900,
-          "currentPriceEurCents": 1627,
+          "currentPriceEurCents": 1630,
           "referencePriceCents": 599900,
-          "referencePriceEurCents": 1627
+          "referencePriceEurCents": 1630
         },
         {
           "countryCode": "SI",
@@ -1226,9 +1277,9 @@
           "observedAt": "2026-09-01T12:30:45.278Z",
           "lastSeenAt": "2026-11-18T17:13:27.543Z",
           "currentPriceCents": 119900,
-          "currentPriceEurCents": 325,
+          "currentPriceEurCents": 326,
           "referencePriceCents": 119900,
-          "referencePriceEurCents": 325
+          "referencePriceEurCents": 326
         }
       ]
     },
@@ -1273,7 +1324,7 @@
       "productId": 17313,
       "brand": "Gillette Venus",
       "isCountryExtreme": true,
-      "overallPercentDiff": 134.29,
+      "overallPercentDiff": 133.68,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1300,9 +1351,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-12-05T17:09:54.356Z",
           "currentPriceCents": 140900,
-          "currentPriceEurCents": 382,
+          "currentPriceEurCents": 383,
           "referencePriceCents": 140900,
-          "referencePriceEurCents": 382
+          "referencePriceEurCents": 383
         }
       ]
     },
@@ -1347,7 +1398,7 @@
       "productId": 11353,
       "brand": "BIC",
       "isCountryExtreme": true,
-      "overallPercentDiff": 131.53,
+      "overallPercentDiff": 130.88,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1388,9 +1439,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-11-27T21:11:52.608Z",
           "currentPriceCents": 129900,
-          "currentPriceEurCents": 352,
+          "currentPriceEurCents": 353,
           "referencePriceCents": 129900,
-          "referencePriceEurCents": 352
+          "referencePriceEurCents": 353
         }
       ]
     },
@@ -1518,9 +1569,9 @@
           "observedAt": "2026-09-01T12:32:07.099Z",
           "lastSeenAt": "2026-11-30T21:22:00.001Z",
           "currentPriceCents": 59900,
-          "currentPriceEurCents": 162,
+          "currentPriceEurCents": 163,
           "referencePriceCents": 59900,
-          "referencePriceEurCents": 162
+          "referencePriceEurCents": 163
         }
       ]
     },
@@ -1583,9 +1634,46 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-11-20T16:56:33.557Z",
           "currentPriceCents": 339900,
-          "currentPriceEurCents": 922,
+          "currentPriceEurCents": 923,
           "referencePriceCents": 339900,
-          "referencePriceEurCents": 922
+          "referencePriceEurCents": 923
+        }
+      ]
+    },
+    {
+      "productId": 1528,
+      "brand": "L'ANGELICA",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 124.24,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Deodorant roll-on Fresh, 50 ml",
+          "url": "https://www.dm.si/p/d/3101728/l-angelica-deodorant-roll-on-fresh",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:52:47.166Z",
+          "lastSeenAt": "2026-12-08T23:30:21.892Z",
+          "currentPriceCents": 370,
+          "currentPriceEurCents": 370,
+          "referencePriceCents": 370,
+          "referencePriceEurCents": 370
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Fresh deo roll-on, 50 ml",
+          "url": "https://www.dm.hr/p/d/3101728/l-angelica-fresh-deo-roll-on",
+          "isPromo": false,
+          "observedAt": "2026-12-08T23:30:15.324Z",
+          "lastSeenAt": "2026-12-08T23:30:15.324Z",
+          "currentPriceCents": 165,
+          "currentPriceEurCents": 165,
+          "referencePriceCents": 165,
+          "referencePriceEurCents": 165
         }
       ]
     },
@@ -1648,9 +1736,9 @@
           "observedAt": "2026-09-13T13:18:19.823Z",
           "lastSeenAt": "2026-11-12T16:47:01.536Z",
           "currentPriceCents": 49900,
-          "currentPriceEurCents": 135,
+          "currentPriceEurCents": 136,
           "referencePriceCents": 49900,
-          "referencePriceEurCents": 135
+          "referencePriceEurCents": 136
         }
       ]
     },
@@ -1730,136 +1818,6 @@
           "currentPriceEurCents": 134,
           "referencePriceCents": 49500,
           "referencePriceEurCents": 134
-        }
-      ]
-    },
-    {
-      "productId": 1569,
-      "brand": "atrix",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 120,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Zaščitna krema za roke, 150 ml",
-          "url": "https://www.dm.si/p/d/1026630/atrix-zascitna-krema-za-roke",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:53:07.321Z",
-          "lastSeenAt": "2026-11-26T21:27:05.310Z",
-          "currentPriceCents": 385,
-          "currentPriceEurCents": 385,
-          "referencePriceCents": 385,
-          "referencePriceEurCents": 385
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Intensive krema za ruke, 150 ml",
-          "url": "https://www.dm.hr/p/d/1026630/atrix-intensive-krema-za-ruke",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:03:27.910Z",
-          "lastSeenAt": "2026-11-26T21:27:06.647Z",
-          "currentPriceCents": 350,
-          "currentPriceEurCents": 350,
-          "referencePriceCents": 350,
-          "referencePriceEurCents": 350
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Handcreme trockene Haut, intensive in der Dose, 150 ml",
-          "url": "https://www.dm.de/p/d/1026630/atrix-handcreme-trockene-haut-intensive-in-der-dose",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:51.516Z",
-          "lastSeenAt": "2026-11-26T21:27:16.593Z",
-          "currentPriceCents": 175,
-          "currentPriceEurCents": 175,
-          "referencePriceCents": 175,
-          "referencePriceEurCents": 175
-        }
-      ]
-    },
-    {
-      "productId": 6566,
-      "brand": "Dontodent",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 120,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Konac za zube Sensitive Floss, 50 m",
-          "url": "https://www.dm.hr/p/d/1301879/dontodent-konac-za-zube-sensitive-floss",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:38.262Z",
-          "lastSeenAt": "2026-11-09T18:43:47.165Z",
-          "currentPriceCents": 115,
-          "currentPriceEurCents": 115,
-          "referencePriceCents": 115,
-          "referencePriceEurCents": 115
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Zobna nitka SENSITIVE FLOSS z aromo mete, 50 m",
-          "url": "https://www.dm.si/p/d/1301879/dontodent-zobna-nitka-sensitive-floss-z-aromo-mete",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:17.085Z",
-          "lastSeenAt": "2026-11-09T18:43:50.198Z",
-          "currentPriceCents": 165,
-          "currentPriceEurCents": 165,
-          "referencePriceCents": 165,
-          "referencePriceEurCents": 165
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Zahnseide sensitive Floss, 50 m",
-          "url": "https://www.dm.at/p/d/1301879/dontodent-zahnseide-sensitive-floss",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:56.392Z",
-          "lastSeenAt": "2026-11-09T18:43:54.058Z",
-          "currentPriceCents": 115,
-          "currentPriceEurCents": 115,
-          "referencePriceCents": 115,
-          "referencePriceEurCents": 115
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Zahnseide sensitive Floss, 1 St",
-          "url": "https://www.dm.de/p/d/1301879/dontodent-zahnseide-sensitive-floss",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:34.304Z",
-          "lastSeenAt": "2026-11-09T18:44:01.162Z",
-          "currentPriceCents": 75,
-          "currentPriceEurCents": 75,
-          "referencePriceCents": 75,
-          "referencePriceEurCents": 75
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Szenzitív, táguló fogselyem, mentaaromával, 50 m, 1 db",
-          "url": "https://www.dm.hu/p/d/1301879/dontodent-szenzitiv-tagulo-fogselyem-mentaaromaval-50-m",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:41.384Z",
-          "lastSeenAt": "2026-11-09T18:44:06.381Z",
-          "currentPriceCents": 52900,
-          "currentPriceEurCents": 143,
-          "referencePriceCents": 52900,
-          "referencePriceEurCents": 143
         }
       ]
     }

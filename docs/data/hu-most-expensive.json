@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-08T16:23:51.386Z",
+  "generatedAt": "2026-12-09T18:44:36.795Z",
   "fx": {
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "rates": {
-      "USD": 1.0846,
-      "JPY": 174.25,
-      "CZK": 24.485,
-      "DKK": 7.4739,
-      "GBP": 0.8349,
-      "HUF": 368.8,
-      "PLN": 4.4483,
-      "RON": 5.3502,
-      "SEK": 11.2315,
-      "CHF": 0.9278,
-      "ISK": 137,
-      "NOK": 10.6955,
-      "TRY": 55.3539,
-      "AUD": 1.6488,
-      "BRL": 6.2513,
-      "CAD": 1.5469,
-      "CNY": 7.2381,
-      "HKD": 8.4939,
-      "IDR": 19955.01,
-      "ILS": 3.5457,
-      "INR": 100.369,
-      "KRW": 1430.54,
-      "MXN": 21.5791,
-      "MYR": 4.493,
-      "NZD": 2.0072,
-      "PHP": 69.62,
-      "SGD": 1.4028,
-      "THB": 36.725,
-      "ZAR": 18.8969
+      "USD": 1.088,
+      "JPY": 175.38,
+      "CZK": 24.453,
+      "DKK": 7.4742,
+      "GBP": 0.8339,
+      "HUF": 368.08,
+      "PLN": 4.4498,
+      "RON": 5.349,
+      "SEK": 11.243,
+      "CHF": 0.9303,
+      "ISK": 136.8,
+      "NOK": 10.703,
+      "TRY": 55.5669,
+      "AUD": 1.6507,
+      "BRL": 6.1893,
+      "CAD": 1.5491,
+      "CNY": 7.2617,
+      "HKD": 8.5164,
+      "IDR": 19992.38,
+      "ILS": 3.565,
+      "INR": 100.6385,
+      "KRW": 1435.52,
+      "MXN": 21.5384,
+      "MYR": 4.4972,
+      "NZD": 2.0037,
+      "PHP": 69.807,
+      "SGD": 1.4064,
+      "THB": 36.861,
+      "ZAR": 18.9299
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -43,7 +43,7 @@
       "productId": 2140,
       "brand": "ebelin",
       "isCountryExtreme": true,
-      "overallPercentDiff": 231.11,
+      "overallPercentDiff": 231.67,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -112,9 +112,9 @@
           "observedAt": "2026-09-01T12:31:00.665Z",
           "lastSeenAt": "2026-11-14T11:25:59.531Z",
           "currentPriceCents": 219900,
-          "currentPriceEurCents": 596,
+          "currentPriceEurCents": 597,
           "referencePriceCents": 219900,
-          "referencePriceEurCents": 596
+          "referencePriceEurCents": 597
         }
       ]
     },
@@ -421,10 +421,61 @@
       ]
     },
     {
+      "productId": 8497,
+      "brand": "dmBio",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 211.91,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Namaz lješnjak nugat, 400 g",
+          "url": "https://www.dm.hr/p/d/1920981/dmbio-namaz-ljesnjak-nugat",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:49.453Z",
+          "lastSeenAt": "2026-12-08T23:30:15.324Z",
+          "currentPriceCents": 235,
+          "currentPriceEurCents": 235,
+          "referencePriceCents": 235,
+          "referencePriceEurCents": 235
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Bio namaz s 13 % lešnikov in 5 % čokolade, 400 g",
+          "url": "https://www.dm.si/p/d/1920981/dmbio-bio-namaz-s-13-lesnikov-in-5-cokolade",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:32.828Z",
+          "lastSeenAt": "2026-12-08T23:30:21.892Z",
+          "currentPriceCents": 345,
+          "currentPriceEurCents": 345,
+          "referencePriceCents": 345,
+          "referencePriceEurCents": 345
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Bio mogyorós nugátkrém, 400 g",
+          "url": "https://www.dm.hu/p/d/1920981/dmbio-bio-mogyoros-nugatkrem",
+          "isPromo": false,
+          "observedAt": "2026-11-08T15:09:24.786Z",
+          "lastSeenAt": "2026-12-08T23:30:34.393Z",
+          "currentPriceCents": 269900,
+          "currentPriceEurCents": 733,
+          "referencePriceCents": 269900,
+          "referencePriceEurCents": 733
+        }
+      ]
+    },
+    {
       "productId": 27011,
       "brand": "Frosch",
       "isCountryExtreme": true,
-      "overallPercentDiff": 193.9,
+      "overallPercentDiff": 194.58,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -465,9 +516,9 @@
           "observedAt": "2026-09-01T12:31:43.995Z",
           "lastSeenAt": "2026-12-04T10:15:12.899Z",
           "currentPriceCents": 319900,
-          "currentPriceEurCents": 867,
+          "currentPriceEurCents": 869,
           "referencePriceCents": 319900,
-          "referencePriceEurCents": 867
+          "referencePriceEurCents": 869
         }
       ]
     },
@@ -1014,7 +1065,7 @@
       "productId": 837,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 181.6,
+      "overallPercentDiff": 182.4,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1069,9 +1120,9 @@
           "observedAt": "2026-09-01T12:29:59.422Z",
           "lastSeenAt": "2026-12-07T21:49:31.390Z",
           "currentPriceCents": 129900,
-          "currentPriceEurCents": 352,
+          "currentPriceEurCents": 353,
           "referencePriceCents": 129900,
-          "referencePriceEurCents": 352
+          "referencePriceEurCents": 353
         }
       ]
     },
@@ -1079,7 +1130,7 @@
       "productId": 9912,
       "brand": "L'ORÉAL PARiS",
       "isCountryExtreme": true,
-      "overallPercentDiff": 174.43,
+      "overallPercentDiff": 174.94,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1148,9 +1199,9 @@
           "observedAt": "2026-09-01T12:31:30.809Z",
           "lastSeenAt": "2026-11-12T16:47:03.782Z",
           "currentPriceCents": 399900,
-          "currentPriceEurCents": 1084,
+          "currentPriceEurCents": 1086,
           "referencePriceCents": 399900,
-          "referencePriceEurCents": 1084
+          "referencePriceEurCents": 1086
         }
       ]
     },
@@ -1158,7 +1209,7 @@
       "productId": 1798,
       "brand": "Dr.Beckmann",
       "isCountryExtreme": true,
-      "overallPercentDiff": 166.44,
+      "overallPercentDiff": 167.12,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1199,9 +1250,9 @@
           "observedAt": "2026-09-01T12:32:54.339Z",
           "lastSeenAt": "2026-11-14T11:25:59.531Z",
           "currentPriceCents": 289900,
-          "currentPriceEurCents": 786,
+          "currentPriceEurCents": 788,
           "referencePriceCents": 289900,
-          "referencePriceEurCents": 786
+          "referencePriceEurCents": 788
         },
         {
           "countryCode": "DE",
@@ -1223,7 +1274,7 @@
       "productId": 6941,
       "brand": "Profissimo",
       "isCountryExtreme": true,
-      "overallPercentDiff": 160,
+      "overallPercentDiff": 161.82,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1292,9 +1343,9 @@
           "observedAt": "2026-09-01T12:30:55.609Z",
           "lastSeenAt": "2026-11-14T11:26:01.094Z",
           "currentPriceCents": 52900,
-          "currentPriceEurCents": 143,
+          "currentPriceEurCents": 144,
           "referencePriceCents": 52900,
-          "referencePriceEurCents": 143
+          "referencePriceEurCents": 144
         }
       ]
     },
@@ -1302,7 +1353,7 @@
       "productId": 130,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 158.1,
+      "overallPercentDiff": 158.73,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1371,9 +1422,9 @@
           "observedAt": "2026-09-01T12:32:51.781Z",
           "lastSeenAt": "2026-11-11T16:08:03.442Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 813,
+          "currentPriceEurCents": 815,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 813
+          "referencePriceEurCents": 815
         }
       ]
     },
@@ -1381,7 +1432,7 @@
       "productId": 9553,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 158.1,
+      "overallPercentDiff": 158.73,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1450,9 +1501,9 @@
           "observedAt": "2026-09-01T12:31:17.754Z",
           "lastSeenAt": "2026-11-22T16:14:10.528Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 813,
+          "currentPriceEurCents": 815,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 813
+          "referencePriceEurCents": 815
         }
       ]
     },
@@ -1697,7 +1748,7 @@
       "productId": 4742,
       "brand": "Dr. Beckmann",
       "isCountryExtreme": true,
-      "overallPercentDiff": 156.36,
+      "overallPercentDiff": 156.73,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1752,9 +1803,9 @@
           "observedAt": "2026-09-01T12:31:10.517Z",
           "lastSeenAt": "2026-12-06T13:23:55.798Z",
           "currentPriceCents": 259900,
-          "currentPriceEurCents": 705,
+          "currentPriceEurCents": 706,
           "referencePriceCents": 259900,
-          "referencePriceEurCents": 705
+          "referencePriceEurCents": 706
         }
       ]
     },
@@ -1838,6 +1889,85 @@
       ]
     },
     {
+      "productId": 349,
+      "brand": "Denkmit",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 153.33,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Mirisna voda za glačalo, 1 l",
+          "url": "https://www.dm.hr/p/d/3123144/denkmit-mirisna-voda-za-glacalo",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:43:37.647Z",
+          "lastSeenAt": "2026-12-08T23:30:15.324Z",
+          "currentPriceCents": 95,
+          "currentPriceEurCents": 95,
+          "referencePriceCents": 95,
+          "referencePriceEurCents": 95
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Voda za likanje Wäschetraum, 1 l",
+          "url": "https://www.dm.si/p/d/3123144/denkmit-voda-za-likanje-waschetraum",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:47:54.349Z",
+          "lastSeenAt": "2026-12-08T23:30:20.334Z",
+          "currentPriceCents": 95,
+          "currentPriceEurCents": 95,
+          "referencePriceCents": 95,
+          "referencePriceEurCents": 95
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Bügelwasser Wäschetraum, 1 l",
+          "url": "https://www.dm.at/p/d/3123144/denkmit-buegelwasser-waeschetraum",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:38:50.210Z",
+          "lastSeenAt": "2026-12-08T23:30:23.131Z",
+          "currentPriceCents": 135,
+          "currentPriceEurCents": 135,
+          "referencePriceCents": 135,
+          "referencePriceEurCents": 135
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Bügelwasser Wäschetraum, 1 l",
+          "url": "https://www.dm.de/p/d/3123144/denkmit-buegelwasser-waeschetraum",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:31.993Z",
+          "lastSeenAt": "2026-12-08T23:30:26.597Z",
+          "currentPriceCents": 75,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 75,
+          "referencePriceEurCents": 75
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Vasalófolyadék Wäschetraum, 1 l",
+          "url": "https://www.dm.hu/p/d/3123144/denkmit-vasalofolyadek-waschetraum",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:29:57.331Z",
+          "lastSeenAt": "2026-12-08T23:30:34.393Z",
+          "currentPriceCents": 69900,
+          "currentPriceEurCents": 190,
+          "referencePriceCents": 69900,
+          "referencePriceEurCents": 190
+        }
+      ]
+    },
+    {
       "productId": 9523,
       "brand": "Denkmit",
       "isCountryExtreme": true,
@@ -1906,7 +2036,7 @@
       "productId": 17719,
       "brand": "Dr.Beckmann",
       "isCountryExtreme": true,
-      "overallPercentDiff": 150.26,
+      "overallPercentDiff": 150.77,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1961,9 +2091,9 @@
           "observedAt": "2026-09-01T12:29:46.464Z",
           "lastSeenAt": "2026-11-12T16:47:03.782Z",
           "currentPriceCents": 179900,
-          "currentPriceEurCents": 488,
+          "currentPriceEurCents": 489,
           "referencePriceCents": 179900,
-          "referencePriceEurCents": 488
+          "referencePriceEurCents": 489
         }
       ]
     },
@@ -2033,89 +2163,10 @@
       ]
     },
     {
-      "productId": 1196,
-      "brand": "babylove",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 146.06,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Previjalna podloga, 60 × 60 cm, 10 kos",
-          "url": "https://www.dm.si/p/d/1575910/babylove-previjalna-podloga-60-60-cm",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:50:33.539Z",
-          "lastSeenAt": "2026-11-24T19:29:07.325Z",
-          "currentPriceCents": 275,
-          "currentPriceEurCents": 275,
-          "referencePriceCents": 275,
-          "referencePriceEurCents": 275
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Podloga za previjanje, 10 kom.",
-          "url": "https://www.dm.hr/p/d/1575910/babylove-podloga-za-previjanje",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:03.491Z",
-          "lastSeenAt": "2026-11-24T19:29:11.712Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Wickelunterlagen, 10 St",
-          "url": "https://www.dm.at/p/d/1575910/babylove-wickelunterlagen",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:16.249Z",
-          "lastSeenAt": "2026-11-24T19:29:12.759Z",
-          "currentPriceCents": 315,
-          "currentPriceEurCents": 315,
-          "referencePriceCents": 315,
-          "referencePriceEurCents": 315
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Wickelunterlagen 60x60 cm, 10 St",
-          "url": "https://www.dm.de/p/d/1575910/babylove-wickelunterlagen-60x60-cm",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:11.577Z",
-          "lastSeenAt": "2026-11-24T19:29:18.805Z",
-          "currentPriceCents": 165,
-          "currentPriceEurCents": 165,
-          "referencePriceCents": 165,
-          "referencePriceEurCents": 165
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Pelenkázóalátét, 10 db",
-          "url": "https://www.dm.hu/p/d/1575910/babylove-pelenkazoalatet",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:30.809Z",
-          "lastSeenAt": "2026-11-24T19:29:23.149Z",
-          "currentPriceCents": 149900,
-          "currentPriceEurCents": 406,
-          "referencePriceCents": 149900,
-          "referencePriceEurCents": 406
-        }
-      ]
-    },
-    {
       "productId": 2502,
       "brand": "Profissimo",
       "isCountryExtreme": true,
-      "overallPercentDiff": 145.45,
+      "overallPercentDiff": 147.27,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -2170,88 +2221,9 @@
           "observedAt": "2026-09-01T12:30:30.838Z",
           "lastSeenAt": "2026-11-18T17:13:25.550Z",
           "currentPriceCents": 49900,
-          "currentPriceEurCents": 135,
+          "currentPriceEurCents": 136,
           "referencePriceCents": 49900,
-          "referencePriceEurCents": 135
-        }
-      ]
-    },
-    {
-      "productId": 3659,
-      "brand": "DEIN BESTES",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 145.45,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Dopolnilna hrana za odrasle pse - palčke za..., 200 g",
-          "url": "https://www.dm.si/p/d/1657327/dein-bestes-dopolnilna-hrana-za-odrasle-pse-palcke-za-grizljanje-s-perutnino-in-govedino",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:07:28.267Z",
-          "lastSeenAt": "2026-11-17T13:17:50.818Z",
-          "currentPriceCents": 75,
-          "currentPriceEurCents": 75,
-          "referencePriceCents": 75,
-          "referencePriceEurCents": 75
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Dopunska hrana za pse – trakice s govedinom i..., 20 kom.",
-          "url": "https://www.dm.hr/p/d/1657327/dein-bestes-dopunska-hrana-za-pse-trakice-s-govedinom-i-peradi",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:15.395Z",
-          "lastSeenAt": "2026-11-17T13:17:54.813Z",
-          "currentPriceCents": 95,
-          "currentPriceEurCents": 95,
-          "referencePriceCents": 95,
-          "referencePriceEurCents": 95
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Hundeleckerli Knabberstreifen Rind & Geflügel, 0,2 kg",
-          "url": "https://www.dm.at/p/d/1657327/dein-bestes-hundeleckerli-knabberstreifen-rind-und-gefluegel",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:31.747Z",
-          "lastSeenAt": "2026-11-17T13:17:57.846Z",
-          "currentPriceCents": 120,
-          "currentPriceEurCents": 120,
-          "referencePriceCents": 120,
-          "referencePriceEurCents": 120
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Snack für Hunde, Knabberstreifen, 200 g",
-          "url": "https://www.dm.de/p/d/1657327/dein-bestes-snack-fuer-hunde-knabberstreifen",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:43:48.726Z",
-          "lastSeenAt": "2026-11-17T13:18:06.311Z",
-          "currentPriceCents": 55,
-          "currentPriceEurCents": 55,
-          "referencePriceCents": 55,
-          "referencePriceEurCents": 55
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Jutalomszeletek felnőtt kutyáknak, szárnyasban és..., 0,2 kg",
-          "url": "https://www.dm.hu/p/d/1657327/dein-bestes-jutalomszeletek-felnott-kutyaknak-szarnyasban-es-marhaban-gazdag",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:28.672Z",
-          "lastSeenAt": "2026-11-17T13:18:13.918Z",
-          "currentPriceCents": 49900,
-          "currentPriceEurCents": 135,
-          "referencePriceCents": 49900,
-          "referencePriceEurCents": 135
+          "referencePriceEurCents": 136
         }
       ]
     }

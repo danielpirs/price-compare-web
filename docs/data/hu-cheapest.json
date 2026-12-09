@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-08T16:23:51.386Z",
+  "generatedAt": "2026-12-09T18:44:36.795Z",
   "fx": {
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "rates": {
-      "USD": 1.0846,
-      "JPY": 174.25,
-      "CZK": 24.485,
-      "DKK": 7.4739,
-      "GBP": 0.8349,
-      "HUF": 368.8,
-      "PLN": 4.4483,
-      "RON": 5.3502,
-      "SEK": 11.2315,
-      "CHF": 0.9278,
-      "ISK": 137,
-      "NOK": 10.6955,
-      "TRY": 55.3539,
-      "AUD": 1.6488,
-      "BRL": 6.2513,
-      "CAD": 1.5469,
-      "CNY": 7.2381,
-      "HKD": 8.4939,
-      "IDR": 19955.01,
-      "ILS": 3.5457,
-      "INR": 100.369,
-      "KRW": 1430.54,
-      "MXN": 21.5791,
-      "MYR": 4.493,
-      "NZD": 2.0072,
-      "PHP": 69.62,
-      "SGD": 1.4028,
-      "THB": 36.725,
-      "ZAR": 18.8969
+      "USD": 1.088,
+      "JPY": 175.38,
+      "CZK": 24.453,
+      "DKK": 7.4742,
+      "GBP": 0.8339,
+      "HUF": 368.08,
+      "PLN": 4.4498,
+      "RON": 5.349,
+      "SEK": 11.243,
+      "CHF": 0.9303,
+      "ISK": 136.8,
+      "NOK": 10.703,
+      "TRY": 55.5669,
+      "AUD": 1.6507,
+      "BRL": 6.1893,
+      "CAD": 1.5491,
+      "CNY": 7.2617,
+      "HKD": 8.5164,
+      "IDR": 19992.38,
+      "ILS": 3.565,
+      "INR": 100.6385,
+      "KRW": 1435.52,
+      "MXN": 21.5384,
+      "MYR": 4.4972,
+      "NZD": 2.0037,
+      "PHP": 69.807,
+      "SGD": 1.4064,
+      "THB": 36.861,
+      "ZAR": 18.9299
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -224,7 +224,7 @@
       "productId": 5466,
       "brand": "Jordan",
       "isCountryExtreme": true,
-      "overallPercentDiff": 183.51,
+      "overallPercentDiff": 180.61,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -251,9 +251,9 @@
           "observedAt": "2026-09-01T12:30:01.877Z",
           "lastSeenAt": "2026-11-22T16:14:10.528Z",
           "currentPriceCents": 35900,
-          "currentPriceEurCents": 97,
+          "currentPriceEurCents": 98,
           "referencePriceCents": 35900,
-          "referencePriceEurCents": 97
+          "referencePriceEurCents": 98
         }
       ]
     },
@@ -453,71 +453,6 @@
       ]
     },
     {
-      "productId": 65216,
-      "brand": "SEINZ.",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 165.77,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Deospray cherry night, 150 ml",
-          "url": "https://www.dm.de/p/d/3155203/seinz-deospray-cherry-night",
-          "isPromo": false,
-          "observedAt": "2026-10-10T14:27:28.236Z",
-          "lastSeenAt": "2026-11-09T18:43:59.156Z",
-          "currentPriceCents": 275,
-          "currentPriceEurCents": 275,
-          "referencePriceCents": 275,
-          "referencePriceEurCents": 275
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Sprej za telo cherry night z vonjem češnje,..., 150 ml",
-          "url": "https://www.dm.si/p/d/3155203/seinz-sprej-za-telo-cherry-night-z-vonjem-cesnje-mosusa-in-sivke",
-          "isPromo": false,
-          "observedAt": "2026-11-09T18:43:50.198Z",
-          "lastSeenAt": "2026-11-09T18:43:50.198Z",
-          "currentPriceCents": 265,
-          "currentPriceEurCents": 265,
-          "referencePriceCents": 265,
-          "referencePriceEurCents": 265
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Deospray Cherry Night, 150 ml",
-          "url": "https://www.dm.at/p/d/3155203/seinz-deospray-cherry-night",
-          "isPromo": false,
-          "observedAt": "2026-11-09T18:43:54.058Z",
-          "lastSeenAt": "2026-11-09T18:43:54.058Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Cherry night deo spray, 150 ml",
-          "url": "https://www.dm.hu/p/d/3155203/seinz-cherry-night-deo-spray",
-          "isPromo": false,
-          "observedAt": "2026-11-09T18:44:06.381Z",
-          "lastSeenAt": "2026-11-09T18:44:06.381Z",
-          "currentPriceCents": 40900,
-          "currentPriceEurCents": 111,
-          "referencePriceCents": 40900,
-          "referencePriceEurCents": 111
-        }
-      ]
-    },
-    {
       "productId": 3190,
       "brand": "Balea med",
       "isCountryExtreme": true,
@@ -586,7 +521,7 @@
       "productId": 11017,
       "brand": "Aquafresh",
       "isCountryExtreme": true,
-      "overallPercentDiff": 159.26,
+      "overallPercentDiff": 157.35,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -613,9 +548,60 @@
           "observedAt": "2026-09-01T12:32:49.604Z",
           "lastSeenAt": "2026-11-17T13:18:12.228Z",
           "currentPriceCents": 49900,
-          "currentPriceEurCents": 135,
+          "currentPriceEurCents": 136,
           "referencePriceCents": 49900,
-          "referencePriceEurCents": 135
+          "referencePriceEurCents": 136
+        }
+      ]
+    },
+    {
+      "productId": 7970,
+      "brand": "Gillette Venus",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 156.07,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Jednokratni brijač Smooth Miami, 6 kom.",
+          "url": "https://www.dm.hr/p/d/3062308/gillette-venus-jednokratni-brijac-smooth-miami",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:47.431Z",
+          "lastSeenAt": "2026-12-08T23:30:15.324Z",
+          "currentPriceCents": 1090,
+          "currentPriceEurCents": 1090,
+          "referencePriceCents": 1090,
+          "referencePriceEurCents": 1090
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Brivniki za enkratno uporabo Extra Comfort Miami, 6 kos",
+          "url": "https://www.dm.si/p/d/3062308/gillette-venus-brivniki-za-enkratno-uporabo-extra-comfort-miami",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:22.881Z",
+          "lastSeenAt": "2026-12-08T23:30:21.892Z",
+          "currentPriceCents": 1370,
+          "currentPriceEurCents": 1370,
+          "referencePriceCents": 1370,
+          "referencePriceEurCents": 1370
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Smooth Miami Női eldobható borotva, 6 db",
+          "url": "https://www.dm.hu/p/d/3062308/gillette-venus-smooth-miami-noi-eldobhato-borotva",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:13.724Z",
+          "lastSeenAt": "2026-12-08T23:30:34.393Z",
+          "currentPriceCents": 196900,
+          "currentPriceEurCents": 535,
+          "referencePriceCents": 196900,
+          "referencePriceEurCents": 535
         }
       ]
     },
@@ -736,43 +722,6 @@
       ]
     },
     {
-      "productId": 1190,
-      "brand": "Balea PROFESSIONAL",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 148.25,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Maska za barvane lase GLOSSY COLOR, 150 ml",
-          "url": "https://www.dm.si/p/d/3060878/balea-professional-maska-za-barvane-lase-glossy-color",
-          "isPromo": true,
-          "observedAt": "2026-09-17T13:24:59.356Z",
-          "lastSeenAt": "2026-11-16T18:28:41.942Z",
-          "currentPriceCents": 245,
-          "currentPriceEurCents": 245,
-          "referencePriceCents": 355,
-          "referencePriceEurCents": 355
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Fényt adó krém Glossy Color, festett és fénytelen..., 150 ml",
-          "url": "https://www.dm.hu/p/d/3060878/balea-professional-fenyt-ado-krem-glossy-color-festett-es-fenytelen-hajra",
-          "isPromo": true,
-          "observedAt": "2026-10-17T12:10:22.820Z",
-          "lastSeenAt": "2026-11-16T18:29:01.872Z",
-          "currentPriceCents": 29900,
-          "currentPriceEurCents": 81,
-          "referencePriceCents": 52900,
-          "referencePriceEurCents": 143
-        }
-      ]
-    },
-    {
       "productId": 11106,
       "brand": "Jordan",
       "isCountryExtreme": true,
@@ -875,6 +824,43 @@
       ]
     },
     {
+      "productId": 1190,
+      "brand": "Balea PROFESSIONAL",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 146.53,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Maska za barvane lase GLOSSY COLOR, 150 ml",
+          "url": "https://www.dm.si/p/d/3060878/balea-professional-maska-za-barvane-lase-glossy-color",
+          "isPromo": true,
+          "observedAt": "2026-09-17T13:24:59.356Z",
+          "lastSeenAt": "2026-11-16T18:28:41.942Z",
+          "currentPriceCents": 245,
+          "currentPriceEurCents": 245,
+          "referencePriceCents": 355,
+          "referencePriceEurCents": 355
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Fényt adó krém Glossy Color, festett és fénytelen..., 150 ml",
+          "url": "https://www.dm.hu/p/d/3060878/balea-professional-fenyt-ado-krem-glossy-color-festett-es-fenytelen-hajra",
+          "isPromo": true,
+          "observedAt": "2026-10-17T12:10:22.820Z",
+          "lastSeenAt": "2026-11-16T18:29:01.872Z",
+          "currentPriceCents": 29900,
+          "currentPriceEurCents": 81,
+          "referencePriceCents": 52900,
+          "referencePriceEurCents": 144
+        }
+      ]
+    },
+    {
       "productId": 4514,
       "brand": "ebelin",
       "isCountryExtreme": true,
@@ -957,7 +943,7 @@
       "productId": 10884,
       "brand": "WILKINSON SWORD",
       "isCountryExtreme": true,
-      "overallPercentDiff": 145.34,
+      "overallPercentDiff": 143.83,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -998,87 +984,8 @@
           "observedAt": "2026-09-01T12:30:45.278Z",
           "lastSeenAt": "2026-11-29T13:18:55.086Z",
           "currentPriceCents": 59500,
-          "currentPriceEurCents": 161,
-          "referencePriceCents": 59500,
-          "referencePriceEurCents": 161
-        }
-      ]
-    },
-    {
-      "productId": 6347,
-      "brand": "ebelin",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 143.83,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Trimer za oblikovanje obrva, više vrsta, 3 kom.",
-          "url": "https://www.dm.hr/p/d/1345197/ebelin-trimer-za-oblikovanje-obrva-vise-vrsta",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:37.197Z",
-          "lastSeenAt": "2026-11-28T16:50:25.107Z",
-          "currentPriceCents": 320,
-          "currentPriceEurCents": 320,
-          "referencePriceCents": 320,
-          "referencePriceEurCents": 320
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Pripomoček za oblikovanje obrvi, več različic, 3 kos",
-          "url": "https://www.dm.si/p/d/1345197/ebelin-pripomocek-za-oblikovanje-obrvi-vec-razlicic",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:44.749Z",
-          "lastSeenAt": "2026-11-28T16:50:23.921Z",
-          "currentPriceCents": 395,
-          "currentPriceEurCents": 395,
-          "referencePriceCents": 395,
-          "referencePriceEurCents": 395
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Augenbrauenformer sortiert, 1 St",
-          "url": "https://www.dm.at/p/d/1345197/ebelin-augenbrauenformer-sortiert",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:00.636Z",
-          "lastSeenAt": "2026-11-28T16:50:28.955Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Augenbrauenformer, 3 St",
-          "url": "https://www.dm.de/p/d/1345197/ebelin-augenbrauenformer",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:43.104Z",
-          "lastSeenAt": "2026-11-28T16:50:36.300Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Szemöldökformázó, többféle, 3 db",
-          "url": "https://www.dm.hu/p/d/1345197/ebelin-szemoldokformazo-tobbfele",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:55.609Z",
-          "lastSeenAt": "2026-11-28T16:50:41.608Z",
-          "currentPriceCents": 59900,
           "currentPriceEurCents": 162,
-          "referencePriceCents": 59900,
+          "referencePriceCents": 59500,
           "referencePriceEurCents": 162
         }
       ]
@@ -1302,6 +1209,85 @@
       ]
     },
     {
+      "productId": 6347,
+      "brand": "ebelin",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 142.33,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Trimer za oblikovanje obrva, više vrsta, 3 kom.",
+          "url": "https://www.dm.hr/p/d/1345197/ebelin-trimer-za-oblikovanje-obrva-vise-vrsta",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:37.197Z",
+          "lastSeenAt": "2026-11-28T16:50:25.107Z",
+          "currentPriceCents": 320,
+          "currentPriceEurCents": 320,
+          "referencePriceCents": 320,
+          "referencePriceEurCents": 320
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Pripomoček za oblikovanje obrvi, več različic, 3 kos",
+          "url": "https://www.dm.si/p/d/1345197/ebelin-pripomocek-za-oblikovanje-obrvi-vec-razlicic",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:44.749Z",
+          "lastSeenAt": "2026-11-28T16:50:23.921Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Augenbrauenformer sortiert, 1 St",
+          "url": "https://www.dm.at/p/d/1345197/ebelin-augenbrauenformer-sortiert",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:00.636Z",
+          "lastSeenAt": "2026-11-28T16:50:28.955Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Augenbrauenformer, 3 St",
+          "url": "https://www.dm.de/p/d/1345197/ebelin-augenbrauenformer",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:43.104Z",
+          "lastSeenAt": "2026-11-28T16:50:36.300Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Szemöldökformázó, többféle, 3 db",
+          "url": "https://www.dm.hu/p/d/1345197/ebelin-szemoldokformazo-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:55.609Z",
+          "lastSeenAt": "2026-11-28T16:50:41.608Z",
+          "currentPriceCents": 59900,
+          "currentPriceEurCents": 163,
+          "referencePriceCents": 59900,
+          "referencePriceEurCents": 163
+        }
+      ]
+    },
+    {
       "productId": 667,
       "brand": "Balea med",
       "isCountryExtreme": true,
@@ -1456,43 +1442,6 @@
           "currentPriceEurCents": 95,
           "referencePriceCents": 34900,
           "referencePriceEurCents": 95
-        }
-      ]
-    },
-    {
-      "productId": 17313,
-      "brand": "Gillette Venus",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 134.29,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Damski brivnik za enkratno uporabo Extra Comfort..., 3 kos",
-          "url": "https://www.dm.si/p/d/2105007/gillette-venus-damski-brivnik-za-enkratno-uporabo-extra-comfort-sensitive",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:11.741Z",
-          "lastSeenAt": "2026-12-05T17:09:33.850Z",
-          "currentPriceCents": 895,
-          "currentPriceEurCents": 895,
-          "referencePriceCents": 895,
-          "referencePriceEurCents": 895
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Sensitive női eldobható borotva, 3 db",
-          "url": "https://www.dm.hu/p/d/2105007/gillette-venus-sensitive-noi-eldobhato-borotva",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:11.497Z",
-          "lastSeenAt": "2026-12-05T17:09:54.356Z",
-          "currentPriceCents": 140900,
-          "currentPriceEurCents": 382,
-          "referencePriceCents": 140900,
-          "referencePriceEurCents": 382
         }
       ]
     },
@@ -1655,10 +1604,47 @@
       ]
     },
     {
+      "productId": 17313,
+      "brand": "Gillette Venus",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 133.68,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Damski brivnik za enkratno uporabo Extra Comfort..., 3 kos",
+          "url": "https://www.dm.si/p/d/2105007/gillette-venus-damski-brivnik-za-enkratno-uporabo-extra-comfort-sensitive",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:11.741Z",
+          "lastSeenAt": "2026-12-05T17:09:33.850Z",
+          "currentPriceCents": 895,
+          "currentPriceEurCents": 895,
+          "referencePriceCents": 895,
+          "referencePriceEurCents": 895
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Sensitive női eldobható borotva, 3 db",
+          "url": "https://www.dm.hu/p/d/2105007/gillette-venus-sensitive-noi-eldobhato-borotva",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:11.497Z",
+          "lastSeenAt": "2026-12-05T17:09:54.356Z",
+          "currentPriceCents": 140900,
+          "currentPriceEurCents": 383,
+          "referencePriceCents": 140900,
+          "referencePriceEurCents": 383
+        }
+      ]
+    },
+    {
       "productId": 1210,
       "brand": "Balea med",
       "isCountryExtreme": true,
-      "overallPercentDiff": 133.33,
+      "overallPercentDiff": 131.13,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1727,9 +1713,9 @@
           "observedAt": "2026-09-01T12:29:46.464Z",
           "lastSeenAt": "2026-12-03T18:08:00.775Z",
           "currentPriceCents": 38900,
-          "currentPriceEurCents": 105,
+          "currentPriceEurCents": 106,
           "referencePriceCents": 38900,
-          "referencePriceEurCents": 105
+          "referencePriceEurCents": 106
         }
       ]
     },
@@ -1737,7 +1723,7 @@
       "productId": 11353,
       "brand": "BIC",
       "isCountryExtreme": true,
-      "overallPercentDiff": 131.53,
+      "overallPercentDiff": 130.88,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1778,9 +1764,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-11-27T21:11:52.608Z",
           "currentPriceCents": 129900,
-          "currentPriceEurCents": 352,
+          "currentPriceEurCents": 353,
           "referencePriceCents": 129900,
-          "referencePriceEurCents": 352
+          "referencePriceEurCents": 353
         }
       ]
     },
@@ -1788,7 +1774,7 @@
       "productId": 3575,
       "brand": "Visiomax",
       "isCountryExtreme": true,
-      "overallPercentDiff": 127.11,
+      "overallPercentDiff": 126.32,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1843,9 +1829,9 @@
           "observedAt": "2026-09-01T12:30:07.326Z",
           "lastSeenAt": "2026-11-18T17:13:25.550Z",
           "currentPriceCents": 104900,
-          "currentPriceEurCents": 284,
+          "currentPriceEurCents": 285,
           "referencePriceCents": 104900,
-          "referencePriceEurCents": 284
+          "referencePriceEurCents": 285
         }
       ]
     }
