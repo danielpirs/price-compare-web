@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-09T18:44:36.795Z",
+  "generatedAt": "2026-12-10T20:40:27.497Z",
   "fx": {
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "rates": {
-      "USD": 1.088,
-      "JPY": 175.38,
-      "CZK": 24.453,
-      "DKK": 7.4742,
-      "GBP": 0.8339,
-      "HUF": 368.08,
-      "PLN": 4.4498,
-      "RON": 5.349,
-      "SEK": 11.243,
-      "CHF": 0.9303,
+      "USD": 1.0855,
+      "JPY": 174.98,
+      "CZK": 24.474,
+      "DKK": 7.474,
+      "GBP": 0.83418,
+      "HUF": 367.63,
+      "PLN": 4.4595,
+      "RON": 5.3495,
+      "SEK": 11.2745,
+      "CHF": 0.9324,
       "ISK": 136.8,
-      "NOK": 10.703,
-      "TRY": 55.5669,
-      "AUD": 1.6507,
-      "BRL": 6.1893,
-      "CAD": 1.5491,
-      "CNY": 7.2617,
-      "HKD": 8.5164,
-      "IDR": 19992.38,
-      "ILS": 3.565,
-      "INR": 100.6385,
-      "KRW": 1435.52,
-      "MXN": 21.5384,
-      "MYR": 4.4972,
-      "NZD": 2.0037,
-      "PHP": 69.807,
-      "SGD": 1.4064,
-      "THB": 36.861,
-      "ZAR": 18.9299
+      "NOK": 10.648,
+      "TRY": 55.4666,
+      "AUD": 1.6486,
+      "BRL": 6.2003,
+      "CAD": 1.553,
+      "CNY": 7.2427,
+      "HKD": 8.5007,
+      "IDR": 19954.1,
+      "ILS": 3.5635,
+      "INR": 100.7088,
+      "KRW": 1435.29,
+      "MXN": 21.5146,
+      "MYR": 4.5016,
+      "NZD": 2.0067,
+      "PHP": 69.532,
+      "SGD": 1.4035,
+      "THB": 36.766,
+      "ZAR": 18.9099
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -43,7 +43,7 @@
       "productId": 2140,
       "brand": "ebelin",
       "isCountryExtreme": true,
-      "overallPercentDiff": 231.67,
+      "overallPercentDiff": 232.22,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -112,9 +112,9 @@
           "observedAt": "2026-09-01T12:31:00.665Z",
           "lastSeenAt": "2026-11-14T11:25:59.531Z",
           "currentPriceCents": 219900,
-          "currentPriceEurCents": 597,
+          "currentPriceEurCents": 598,
           "referencePriceCents": 219900,
-          "referencePriceEurCents": 597
+          "referencePriceEurCents": 598
         }
       ]
     },
@@ -312,7 +312,7 @@
       "productId": 10277,
       "brand": "Erdal",
       "isCountryExtreme": true,
-      "overallPercentDiff": 141.33,
+      "overallPercentDiff": 141.78,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -381,9 +381,111 @@
           "observedAt": "2026-09-01T12:32:51.781Z",
           "lastSeenAt": "2026-11-17T13:18:13.918Z",
           "currentPriceCents": 199900,
-          "currentPriceEurCents": 543,
+          "currentPriceEurCents": 544,
           "referencePriceCents": 199900,
-          "referencePriceEurCents": 543
+          "referencePriceEurCents": 544
+        }
+      ]
+    },
+    {
+      "productId": 802,
+      "brand": "Paradies",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 139.5,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Alkalne baterije AAA – Micro, 50 kom.",
+          "url": "https://www.dm.hr/p/d/3081465/paradies-alkalne-baterije-aaa-micro",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:47:36.157Z",
+          "lastSeenAt": "2026-11-17T13:17:54.813Z",
+          "currentPriceCents": 895,
+          "currentPriceEurCents": 895,
+          "referencePriceCents": 895,
+          "referencePriceEurCents": 895
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "AAA LR 03 1,5 V micro elem, 50 db",
+          "url": "https://www.dm.hu/p/d/3081465/paradies-aaa-lr-03-1-5-v-micro-elem",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:33:11.663Z",
+          "lastSeenAt": "2026-11-17T13:18:12.228Z",
+          "currentPriceCents": 699900,
+          "currentPriceEurCents": 1904,
+          "referencePriceCents": 699900,
+          "referencePriceEurCents": 1904
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Alkalne baterije AAA Micro, LR 03, 1,5 V, 50 par",
+          "url": "https://www.dm.si/p/d/3081465/paradies-alkalne-baterije-aaa-micro-lr-03-1-5-v",
+          "isPromo": false,
+          "observedAt": "2026-11-17T13:17:47.520Z",
+          "lastSeenAt": "2026-11-17T13:17:47.520Z",
+          "currentPriceCents": 795,
+          "currentPriceEurCents": 795,
+          "referencePriceCents": 795,
+          "referencePriceEurCents": 795
+        }
+      ]
+    },
+    {
+      "productId": 7039,
+      "brand": "Paradies",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 139.5,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Alkalne baterije AA, Mignon, 50 kom.",
+          "url": "https://www.dm.hr/p/d/3081457/paradies-alkalne-baterije-aa-mignon",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:40.566Z",
+          "lastSeenAt": "2026-11-16T18:28:48.725Z",
+          "currentPriceCents": 895,
+          "currentPriceEurCents": 895,
+          "referencePriceCents": 895,
+          "referencePriceEurCents": 895
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "AA LR 6 1,5 V mignon elem, 50 db",
+          "url": "https://www.dm.hu/p/d/3081457/paradies-aa-lr-6-1-5-v-mignon-elem",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:33:09.616Z",
+          "lastSeenAt": "2026-11-16T18:29:01.872Z",
+          "currentPriceCents": 699900,
+          "currentPriceEurCents": 1904,
+          "referencePriceCents": 699900,
+          "referencePriceEurCents": 1904
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Alkalne baterije AA Mignon, LR 6, 1,5 V, 50 kos",
+          "url": "https://www.dm.si/p/d/3081457/paradies-alkalne-baterije-aa-mignon-lr-6-1-5-v",
+          "isPromo": false,
+          "observedAt": "2026-11-16T18:28:41.942Z",
+          "lastSeenAt": "2026-11-16T18:28:41.942Z",
+          "currentPriceCents": 795,
+          "currentPriceEurCents": 795,
+          "referencePriceCents": 795,
+          "referencePriceEurCents": 795
         }
       ]
     },
@@ -449,108 +551,6 @@
           "currentPriceEurCents": 845,
           "referencePriceCents": 845,
           "referencePriceEurCents": 845
-        }
-      ]
-    },
-    {
-      "productId": 802,
-      "brand": "Paradies",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 139.12,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Alkalne baterije AAA – Micro, 50 kom.",
-          "url": "https://www.dm.hr/p/d/3081465/paradies-alkalne-baterije-aaa-micro",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:47:36.157Z",
-          "lastSeenAt": "2026-11-17T13:17:54.813Z",
-          "currentPriceCents": 895,
-          "currentPriceEurCents": 895,
-          "referencePriceCents": 895,
-          "referencePriceEurCents": 895
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "AAA LR 03 1,5 V micro elem, 50 db",
-          "url": "https://www.dm.hu/p/d/3081465/paradies-aaa-lr-03-1-5-v-micro-elem",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:33:11.663Z",
-          "lastSeenAt": "2026-11-17T13:18:12.228Z",
-          "currentPriceCents": 699900,
-          "currentPriceEurCents": 1901,
-          "referencePriceCents": 699900,
-          "referencePriceEurCents": 1901
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Alkalne baterije AAA Micro, LR 03, 1,5 V, 50 par",
-          "url": "https://www.dm.si/p/d/3081465/paradies-alkalne-baterije-aaa-micro-lr-03-1-5-v",
-          "isPromo": false,
-          "observedAt": "2026-11-17T13:17:47.520Z",
-          "lastSeenAt": "2026-11-17T13:17:47.520Z",
-          "currentPriceCents": 795,
-          "currentPriceEurCents": 795,
-          "referencePriceCents": 795,
-          "referencePriceEurCents": 795
-        }
-      ]
-    },
-    {
-      "productId": 7039,
-      "brand": "Paradies",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 139.12,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Alkalne baterije AA, Mignon, 50 kom.",
-          "url": "https://www.dm.hr/p/d/3081457/paradies-alkalne-baterije-aa-mignon",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:40.566Z",
-          "lastSeenAt": "2026-11-16T18:28:48.725Z",
-          "currentPriceCents": 895,
-          "currentPriceEurCents": 895,
-          "referencePriceCents": 895,
-          "referencePriceEurCents": 895
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "AA LR 6 1,5 V mignon elem, 50 db",
-          "url": "https://www.dm.hu/p/d/3081457/paradies-aa-lr-6-1-5-v-mignon-elem",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:33:09.616Z",
-          "lastSeenAt": "2026-11-16T18:29:01.872Z",
-          "currentPriceCents": 699900,
-          "currentPriceEurCents": 1901,
-          "referencePriceCents": 699900,
-          "referencePriceEurCents": 1901
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Alkalne baterije AA Mignon, LR 6, 1,5 V, 50 kos",
-          "url": "https://www.dm.si/p/d/3081457/paradies-alkalne-baterije-aa-mignon-lr-6-1-5-v",
-          "isPromo": false,
-          "observedAt": "2026-11-16T18:28:41.942Z",
-          "lastSeenAt": "2026-11-16T18:28:41.942Z",
-          "currentPriceCents": 795,
-          "currentPriceEurCents": 795,
-          "referencePriceCents": 795,
-          "referencePriceEurCents": 795
         }
       ]
     },
@@ -702,7 +702,7 @@
       "productId": 12161,
       "brand": "meridol",
       "isCountryExtreme": true,
-      "overallPercentDiff": 132.7,
+      "overallPercentDiff": 133.02,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -757,9 +757,9 @@
           "observedAt": "2026-09-01T12:32:32.640Z",
           "lastSeenAt": "2026-11-27T21:11:52.608Z",
           "currentPriceCents": 269900,
-          "currentPriceEurCents": 733,
+          "currentPriceEurCents": 734,
           "referencePriceCents": 269900,
-          "referencePriceEurCents": 733
+          "referencePriceEurCents": 734
         }
       ]
     },
@@ -767,7 +767,7 @@
       "productId": 9284,
       "brand": "DEIN BESTES",
       "isCountryExtreme": true,
-      "overallPercentDiff": 125.56,
+      "overallPercentDiff": 126.67,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -836,9 +836,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-11-28T16:50:40.315Z",
           "currentPriceCents": 74900,
-          "currentPriceEurCents": 203,
+          "currentPriceEurCents": 204,
           "referencePriceCents": 74900,
-          "referencePriceEurCents": 203
+          "referencePriceEurCents": 204
         }
       ]
     },
@@ -846,7 +846,7 @@
       "productId": 16745,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 125.54,
+      "overallPercentDiff": 125.85,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -887,9 +887,9 @@
           "observedAt": "2026-09-01T12:30:07.326Z",
           "lastSeenAt": "2026-11-12T16:47:01.536Z",
           "currentPriceCents": 269900,
-          "currentPriceEurCents": 733,
+          "currentPriceEurCents": 734,
           "referencePriceCents": 269900,
-          "referencePriceEurCents": 733
+          "referencePriceEurCents": 734
         }
       ]
     },
@@ -1120,7 +1120,7 @@
       "productId": 1932,
       "brand": "dmBio",
       "isCountryExtreme": true,
-      "overallPercentDiff": 113.68,
+      "overallPercentDiff": 114.74,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1189,9 +1189,9 @@
           "observedAt": "2026-11-15T15:38:48.145Z",
           "lastSeenAt": "2026-11-15T15:38:48.145Z",
           "currentPriceCents": 74900,
-          "currentPriceEurCents": 203,
+          "currentPriceEurCents": 204,
           "referencePriceCents": 74900,
-          "referencePriceEurCents": 203
+          "referencePriceEurCents": 204
         }
       ]
     },
@@ -1451,7 +1451,7 @@
           "url": "https://www.dm.si/p/d/1738834/profissimo-varnostne-vzigalice-velike-vec-razlicic",
           "isPromo": false,
           "observedAt": "2026-08-30T22:34:08.864Z",
-          "lastSeenAt": "2026-11-10T12:34:42.428Z",
+          "lastSeenAt": "2026-12-10T19:36:24.510Z",
           "currentPriceCents": 45,
           "currentPriceEurCents": 45,
           "referencePriceCents": 45,
@@ -1465,7 +1465,7 @@
           "url": "https://www.dm.at/p/d/1738834/profissimo-sicherheits-zuendhoelzer-gross",
           "isPromo": false,
           "observedAt": "2026-08-30T22:36:34.775Z",
-          "lastSeenAt": "2026-11-10T12:34:55.947Z",
+          "lastSeenAt": "2026-12-10T19:36:30.257Z",
           "currentPriceCents": 95,
           "currentPriceEurCents": 95,
           "referencePriceCents": 95,
@@ -1479,7 +1479,7 @@
           "url": "https://www.dm.de/p/d/1738834/profissimo-sicherheits-zuendhoelzer-maxi",
           "isPromo": false,
           "observedAt": "2026-08-31T20:43:09.706Z",
-          "lastSeenAt": "2026-11-10T12:34:59.201Z",
+          "lastSeenAt": "2026-12-10T19:36:32.830Z",
           "currentPriceCents": 95,
           "currentPriceEurCents": 95,
           "referencePriceCents": 95,
@@ -1556,7 +1556,7 @@
       "productId": 3252,
       "brand": "Sanft&Sicher",
       "isCountryExtreme": true,
-      "overallPercentDiff": 108.72,
+      "overallPercentDiff": 109.23,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1625,9 +1625,9 @@
           "observedAt": "2026-09-01T12:30:41.384Z",
           "lastSeenAt": "2026-12-03T18:08:00.775Z",
           "currentPriceCents": 149900,
-          "currentPriceEurCents": 407,
+          "currentPriceEurCents": 408,
           "referencePriceCents": 149900,
-          "referencePriceEurCents": 407
+          "referencePriceEurCents": 408
         }
       ]
     },
@@ -1635,7 +1635,7 @@
       "productId": 17141,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 106.33,
+      "overallPercentDiff": 106.58,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1662,9 +1662,9 @@
           "observedAt": "2026-09-01T12:30:01.877Z",
           "lastSeenAt": "2026-11-11T16:08:05.457Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 815,
+          "currentPriceEurCents": 816,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 815
+          "referencePriceEurCents": 816
         }
       ]
     },

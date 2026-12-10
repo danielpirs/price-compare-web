@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-09T18:44:36.795Z",
+  "generatedAt": "2026-12-10T20:40:27.497Z",
   "fx": {
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "rates": {
-      "USD": 1.088,
-      "JPY": 175.38,
-      "CZK": 24.453,
-      "DKK": 7.4742,
-      "GBP": 0.8339,
-      "HUF": 368.08,
-      "PLN": 4.4498,
-      "RON": 5.349,
-      "SEK": 11.243,
-      "CHF": 0.9303,
+      "USD": 1.0855,
+      "JPY": 174.98,
+      "CZK": 24.474,
+      "DKK": 7.474,
+      "GBP": 0.83418,
+      "HUF": 367.63,
+      "PLN": 4.4595,
+      "RON": 5.3495,
+      "SEK": 11.2745,
+      "CHF": 0.9324,
       "ISK": 136.8,
-      "NOK": 10.703,
-      "TRY": 55.5669,
-      "AUD": 1.6507,
-      "BRL": 6.1893,
-      "CAD": 1.5491,
-      "CNY": 7.2617,
-      "HKD": 8.5164,
-      "IDR": 19992.38,
-      "ILS": 3.565,
-      "INR": 100.6385,
-      "KRW": 1435.52,
-      "MXN": 21.5384,
-      "MYR": 4.4972,
-      "NZD": 2.0037,
-      "PHP": 69.807,
-      "SGD": 1.4064,
-      "THB": 36.861,
-      "ZAR": 18.9299
+      "NOK": 10.648,
+      "TRY": 55.4666,
+      "AUD": 1.6486,
+      "BRL": 6.2003,
+      "CAD": 1.553,
+      "CNY": 7.2427,
+      "HKD": 8.5007,
+      "IDR": 19954.1,
+      "ILS": 3.5635,
+      "INR": 100.7088,
+      "KRW": 1435.29,
+      "MXN": 21.5146,
+      "MYR": 4.5016,
+      "NZD": 2.0067,
+      "PHP": 69.532,
+      "SGD": 1.4035,
+      "THB": 36.766,
+      "ZAR": 18.9099
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -124,6 +124,43 @@
           "currentPriceEurCents": 115,
           "referencePriceCents": 115,
           "referencePriceEurCents": 115
+        }
+      ]
+    },
+    {
+      "productId": 26903,
+      "brand": "Swirl",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 151.9,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Schwerlast Müllsäcke 60 l, 12 St",
+          "url": "https://www.dm.at/p/d/1459954/swirl-schwerlast-muellsaecke-60-l",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:56.392Z",
+          "lastSeenAt": "2026-12-10T02:56:45.047Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Schwerlast Müllsäcke Profi 60 l (3x12 St) mit 100..., 36 St",
+          "url": "https://www.dm.de/p/d/1459954/swirl-schwerlast-muellsaecke-profi-60-l-3x12-st-mit-100-prozent-recyceltem-plastik",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:26.297Z",
+          "lastSeenAt": "2026-12-10T02:56:47.074Z",
+          "currentPriceCents": 995,
+          "currentPriceEurCents": 995,
+          "referencePriceCents": 995,
+          "referencePriceEurCents": 995
         }
       ]
     },
@@ -680,57 +717,6 @@
       ]
     },
     {
-      "productId": 43430,
-      "brand": "SEINZ.",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 80.56,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Tuchmaske hydro effect, 1 St",
-          "url": "https://www.dm.de/p/d/3127078/seinz-tuchmaske-hydro-effect",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:18.143Z",
-          "lastSeenAt": "2026-11-28T16:50:36.300Z",
-          "currentPriceCents": 195,
-          "currentPriceEurCents": 195,
-          "referencePriceCents": 195,
-          "referencePriceEurCents": 195
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Fátyolmaszk férfiaknak, Hydro Effect, 1 db",
-          "url": "https://www.dm.hu/p/d/3127078/seinz-fatyolmaszk-ferfiaknak-hydro-effect",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:01.877Z",
-          "lastSeenAt": "2026-11-28T16:50:40.315Z",
-          "currentPriceCents": 39900,
-          "currentPriceEurCents": 108,
-          "referencePriceCents": 39900,
-          "referencePriceEurCents": 108
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Tuchmaske Hydro Effect, 1 St",
-          "url": "https://www.dm.at/p/d/3127078/seinz-tuchmaske-hydro-effect",
-          "isPromo": false,
-          "observedAt": "2026-09-29T10:39:15.367Z",
-          "lastSeenAt": "2026-11-28T16:50:31.668Z",
-          "currentPriceCents": 195,
-          "currentPriceEurCents": 195,
-          "referencePriceCents": 195,
-          "referencePriceEurCents": 195
-        }
-      ]
-    },
-    {
       "productId": 44030,
       "brand": "Paradies",
       "isCountryExtreme": true,
@@ -764,6 +750,57 @@
           "currentPriceEurCents": 136,
           "referencePriceCents": 49900,
           "referencePriceEurCents": 136
+        }
+      ]
+    },
+    {
+      "productId": 43430,
+      "brand": "SEINZ.",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 78.9,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Tuchmaske hydro effect, 1 St",
+          "url": "https://www.dm.de/p/d/3127078/seinz-tuchmaske-hydro-effect",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:18.143Z",
+          "lastSeenAt": "2026-11-28T16:50:36.300Z",
+          "currentPriceCents": 195,
+          "currentPriceEurCents": 195,
+          "referencePriceCents": 195,
+          "referencePriceEurCents": 195
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Fátyolmaszk férfiaknak, Hydro Effect, 1 db",
+          "url": "https://www.dm.hu/p/d/3127078/seinz-fatyolmaszk-ferfiaknak-hydro-effect",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:01.877Z",
+          "lastSeenAt": "2026-11-28T16:50:40.315Z",
+          "currentPriceCents": 39900,
+          "currentPriceEurCents": 109,
+          "referencePriceCents": 39900,
+          "referencePriceEurCents": 109
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Tuchmaske Hydro Effect, 1 St",
+          "url": "https://www.dm.at/p/d/3127078/seinz-tuchmaske-hydro-effect",
+          "isPromo": false,
+          "observedAt": "2026-09-29T10:39:15.367Z",
+          "lastSeenAt": "2026-11-28T16:50:31.668Z",
+          "currentPriceCents": 195,
+          "currentPriceEurCents": 195,
+          "referencePriceCents": 195,
+          "referencePriceEurCents": 195
         }
       ]
     },
@@ -981,7 +1018,7 @@
           "url": "https://www.dm.si/p/d/3080559/visiomax-mesecna-silikonsko-hidrogelna-kontaktna-leca-dioptrija-5-00",
           "isPromo": false,
           "observedAt": "2026-08-30T22:33:51.120Z",
-          "lastSeenAt": "2026-11-10T12:34:45.730Z",
+          "lastSeenAt": "2026-12-10T19:36:26.026Z",
           "currentPriceCents": 445,
           "currentPriceEurCents": 445,
           "referencePriceCents": 445,
@@ -995,7 +1032,7 @@
           "url": "https://www.dm.de/p/d/3080559/visiomax-silikon-hydrogel-monatslinse-dioptrie-5-00",
           "isPromo": false,
           "observedAt": "2026-08-31T20:41:59.910Z",
-          "lastSeenAt": "2026-11-10T12:35:01.044Z",
+          "lastSeenAt": "2026-12-10T19:36:34.359Z",
           "currentPriceCents": 745,
           "currentPriceEurCents": 745,
           "referencePriceCents": 745,
@@ -1055,7 +1092,7 @@
           "url": "https://www.dm.hr/p/d/3115985/wilkinson-sword-brijac-hydro-3",
           "isPromo": false,
           "observedAt": "2026-08-30T22:33:01.290Z",
-          "lastSeenAt": "2026-11-10T12:34:49.169Z",
+          "lastSeenAt": "2026-12-10T19:36:22.331Z",
           "currentPriceCents": 450,
           "currentPriceEurCents": 450,
           "referencePriceCents": 450,
@@ -1069,7 +1106,7 @@
           "url": "https://www.dm.de/p/d/3115985/wilkinson-sword-rasierer-hydro-3",
           "isPromo": false,
           "observedAt": "2026-08-31T20:44:14.777Z",
-          "lastSeenAt": "2026-11-10T12:34:57.123Z",
+          "lastSeenAt": "2026-12-10T19:36:32.830Z",
           "currentPriceCents": 745,
           "currentPriceEurCents": 745,
           "referencePriceCents": 745,
@@ -1345,7 +1382,7 @@
       "productId": 57534,
       "brand": "WILKINSON SWORD",
       "isCountryExtreme": true,
-      "overallPercentDiff": 57.86,
+      "overallPercentDiff": 57.65,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1358,9 +1395,9 @@
           "observedAt": "2026-09-01T12:31:07.865Z",
           "lastSeenAt": "2026-11-20T16:56:35.048Z",
           "currentPriceCents": 278500,
-          "currentPriceEurCents": 757,
+          "currentPriceEurCents": 758,
           "referencePriceCents": 278500,
-          "referencePriceEurCents": 757
+          "referencePriceEurCents": 758
         },
         {
           "countryCode": "DE",
@@ -1375,43 +1412,6 @@
           "currentPriceEurCents": 1195,
           "referencePriceCents": 1195,
           "referencePriceEurCents": 1195
-        }
-      ]
-    },
-    {
-      "productId": 64429,
-      "brand": "SauBär",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 57.61,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Zauber-Handtucher 30 x 30 cm, 1 St",
-          "url": "https://www.dm.de/p/d/3135742/saubaer-zauber-handtucher-30-x-30-cm",
-          "isPromo": false,
-          "observedAt": "2026-10-02T14:43:08.651Z",
-          "lastSeenAt": "2026-12-02T13:50:39.005Z",
-          "currentPriceCents": 145,
-          "currentPriceEurCents": 145,
-          "referencePriceCents": 145,
-          "referencePriceEurCents": 145
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Varázskendő, többféle, 1 db",
-          "url": "https://www.dm.hu/p/d/3135742/saubar-varazskendo-tobbfele",
-          "isPromo": false,
-          "observedAt": "2026-12-02T13:50:45.329Z",
-          "lastSeenAt": "2026-12-02T13:50:45.329Z",
-          "currentPriceCents": 33900,
-          "currentPriceEurCents": 92,
-          "referencePriceCents": 33900,
-          "referencePriceEurCents": 92
         }
       ]
     }

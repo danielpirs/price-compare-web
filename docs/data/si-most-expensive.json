@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-09T18:44:36.795Z",
+  "generatedAt": "2026-12-10T20:40:27.497Z",
   "fx": {
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "rates": {
-      "USD": 1.088,
-      "JPY": 175.38,
-      "CZK": 24.453,
-      "DKK": 7.4742,
-      "GBP": 0.8339,
-      "HUF": 368.08,
-      "PLN": 4.4498,
-      "RON": 5.349,
-      "SEK": 11.243,
-      "CHF": 0.9303,
+      "USD": 1.0855,
+      "JPY": 174.98,
+      "CZK": 24.474,
+      "DKK": 7.474,
+      "GBP": 0.83418,
+      "HUF": 367.63,
+      "PLN": 4.4595,
+      "RON": 5.3495,
+      "SEK": 11.2745,
+      "CHF": 0.9324,
       "ISK": 136.8,
-      "NOK": 10.703,
-      "TRY": 55.5669,
-      "AUD": 1.6507,
-      "BRL": 6.1893,
-      "CAD": 1.5491,
-      "CNY": 7.2617,
-      "HKD": 8.5164,
-      "IDR": 19992.38,
-      "ILS": 3.565,
-      "INR": 100.6385,
-      "KRW": 1435.52,
-      "MXN": 21.5384,
-      "MYR": 4.4972,
-      "NZD": 2.0037,
-      "PHP": 69.807,
-      "SGD": 1.4064,
-      "THB": 36.861,
-      "ZAR": 18.9299
+      "NOK": 10.648,
+      "TRY": 55.4666,
+      "AUD": 1.6486,
+      "BRL": 6.2003,
+      "CAD": 1.553,
+      "CNY": 7.2427,
+      "HKD": 8.5007,
+      "IDR": 19954.1,
+      "ILS": 3.5635,
+      "INR": 100.7088,
+      "KRW": 1435.29,
+      "MXN": 21.5146,
+      "MYR": 4.5016,
+      "NZD": 2.0067,
+      "PHP": 69.532,
+      "SGD": 1.4035,
+      "THB": 36.766,
+      "ZAR": 18.9099
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -200,9 +200,9 @@
           "observedAt": "2026-09-01T12:30:17.495Z",
           "lastSeenAt": "2026-11-27T21:11:52.608Z",
           "currentPriceCents": 89900,
-          "currentPriceEurCents": 244,
+          "currentPriceEurCents": 245,
           "referencePriceCents": 89900,
-          "referencePriceEurCents": 244
+          "referencePriceEurCents": 245
         }
       ]
     },
@@ -590,9 +590,9 @@
           "observedAt": "2026-09-01T12:32:09.419Z",
           "lastSeenAt": "2026-11-15T15:38:48.145Z",
           "currentPriceCents": 74900,
-          "currentPriceEurCents": 203,
+          "currentPriceEurCents": 204,
           "referencePriceCents": 74900,
-          "referencePriceEurCents": 203
+          "referencePriceEurCents": 204
         }
       ]
     },
@@ -600,7 +600,7 @@
       "productId": 7970,
       "brand": "Gillette Venus",
       "isCountryExtreme": true,
-      "overallPercentDiff": 156.07,
+      "overallPercentDiff": 155.6,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -641,9 +641,9 @@
           "observedAt": "2026-09-01T12:30:13.724Z",
           "lastSeenAt": "2026-12-08T23:30:34.393Z",
           "currentPriceCents": 196900,
-          "currentPriceEurCents": 535,
+          "currentPriceEurCents": 536,
           "referencePriceCents": 196900,
-          "referencePriceEurCents": 535
+          "referencePriceEurCents": 536
         }
       ]
     },
@@ -1156,9 +1156,9 @@
           "observedAt": "2026-10-19T15:34:35.501Z",
           "lastSeenAt": "2026-11-18T17:13:25.550Z",
           "currentPriceCents": 599900,
-          "currentPriceEurCents": 1630,
+          "currentPriceEurCents": 1632,
           "referencePriceCents": 599900,
-          "referencePriceEurCents": 1630
+          "referencePriceEurCents": 1632
         },
         {
           "countryCode": "SI",
@@ -1634,9 +1634,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-11-20T16:56:33.557Z",
           "currentPriceCents": 339900,
-          "currentPriceEurCents": 923,
+          "currentPriceEurCents": 925,
           "referencePriceCents": 339900,
-          "referencePriceEurCents": 923
+          "referencePriceEurCents": 925
         }
       ]
     },
@@ -1743,81 +1743,53 @@
       ]
     },
     {
-      "productId": 3528,
-      "brand": "alverde NATURKOSMETIK",
+      "productId": 1569,
+      "brand": "atrix",
       "isCountryExtreme": true,
-      "overallPercentDiff": 120.15,
+      "overallPercentDiff": 120,
       "gapToExtremePercent": 0,
       "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Četkica za zube – Interdental, drvena, 1 kom.",
-          "url": "https://www.dm.hr/p/d/3097810/alverde-naturkosmetik-cetkica-za-zube-interdental-drvena",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:06:29.111Z",
-          "lastSeenAt": "2026-11-10T12:34:47.512Z",
-          "currentPriceCents": 235,
-          "currentPriceEurCents": 235,
-          "referencePriceCents": 235,
-          "referencePriceEurCents": 235
-        },
         {
           "countryCode": "SI",
           "shopId": "dm-si",
           "currency": "EUR",
-          "name": "Lesena zobna ščetka Interdental, 1 kos",
-          "url": "https://www.dm.si/p/d/3097810/alverde-naturkosmetik-lesena-zobna-scetka-interdental",
+          "name": "Zaščitna krema za roke, 150 ml",
+          "url": "https://www.dm.si/p/d/1026630/atrix-zascitna-krema-za-roke",
           "isPromo": false,
-          "observedAt": "2026-08-30T22:33:41.458Z",
-          "lastSeenAt": "2026-11-10T12:34:45.730Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
+          "observedAt": "2026-08-28T15:53:07.321Z",
+          "lastSeenAt": "2026-11-26T21:27:05.310Z",
+          "currentPriceCents": 385,
+          "currentPriceEurCents": 385,
+          "referencePriceCents": 385,
+          "referencePriceEurCents": 385
         },
         {
-          "countryCode": "AT",
-          "shopId": "dm-at",
+          "countryCode": "HR",
+          "shopId": "dm-hr",
           "currency": "EUR",
-          "name": "Zahnbürste Interdental aus Holz Pro Climate medium, 1 St",
-          "url": "https://www.dm.at/p/d/3097810/alverde-naturkosmetik-zahnbuerste-interdental-aus-holz-pro-climate-medium",
+          "name": "Intensive krema za ruke, 150 ml",
+          "url": "https://www.dm.hr/p/d/1026630/atrix-intensive-krema-za-ruke",
           "isPromo": false,
-          "observedAt": "2026-08-30T22:35:52.153Z",
-          "lastSeenAt": "2026-11-10T12:34:55.947Z",
-          "currentPriceCents": 150,
-          "currentPriceEurCents": 150,
-          "referencePriceCents": 150,
-          "referencePriceEurCents": 150
+          "observedAt": "2026-08-28T16:03:27.910Z",
+          "lastSeenAt": "2026-11-26T21:27:06.647Z",
+          "currentPriceCents": 350,
+          "currentPriceEurCents": 350,
+          "referencePriceCents": 350,
+          "referencePriceEurCents": 350
         },
         {
           "countryCode": "DE",
           "shopId": "dm-de",
           "currency": "EUR",
-          "name": "Interdental Zahnbürste hoch tief, medium, 1 St",
-          "url": "https://www.dm.de/p/d/3097810/alverde-naturkosmetik-interdental-zahnbuerste-hoch-tief-medium",
+          "name": "Handcreme trockene Haut, intensive in der Dose, 150 ml",
+          "url": "https://www.dm.de/p/d/1026630/atrix-handcreme-trockene-haut-intensive-in-der-dose",
           "isPromo": false,
-          "observedAt": "2026-08-31T20:41:20.165Z",
-          "lastSeenAt": "2026-11-10T12:34:57.123Z",
-          "currentPriceCents": 245,
-          "currentPriceEurCents": 245,
-          "referencePriceCents": 245,
-          "referencePriceEurCents": 245
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Fogköztisztító fa fogkefe, 1 db",
-          "url": "https://www.dm.hu/p/d/3097810/alverde-naturkosmetik-fogkoztisztito-fa-fogkefe",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:45.278Z",
-          "lastSeenAt": "2026-11-10T12:35:05.271Z",
-          "currentPriceCents": 49500,
-          "currentPriceEurCents": 134,
-          "referencePriceCents": 49500,
-          "referencePriceEurCents": 134
+          "observedAt": "2026-08-31T20:41:51.516Z",
+          "lastSeenAt": "2026-11-26T21:27:16.593Z",
+          "currentPriceCents": 175,
+          "currentPriceEurCents": 175,
+          "referencePriceCents": 175,
+          "referencePriceEurCents": 175
         }
       ]
     }

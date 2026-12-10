@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-09T18:44:36.795Z",
+  "generatedAt": "2026-12-10T20:40:27.497Z",
   "fx": {
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "rates": {
-      "USD": 1.088,
-      "JPY": 175.38,
-      "CZK": 24.453,
-      "DKK": 7.4742,
-      "GBP": 0.8339,
-      "HUF": 368.08,
-      "PLN": 4.4498,
-      "RON": 5.349,
-      "SEK": 11.243,
-      "CHF": 0.9303,
+      "USD": 1.0855,
+      "JPY": 174.98,
+      "CZK": 24.474,
+      "DKK": 7.474,
+      "GBP": 0.83418,
+      "HUF": 367.63,
+      "PLN": 4.4595,
+      "RON": 5.3495,
+      "SEK": 11.2745,
+      "CHF": 0.9324,
       "ISK": 136.8,
-      "NOK": 10.703,
-      "TRY": 55.5669,
-      "AUD": 1.6507,
-      "BRL": 6.1893,
-      "CAD": 1.5491,
-      "CNY": 7.2617,
-      "HKD": 8.5164,
-      "IDR": 19992.38,
-      "ILS": 3.565,
-      "INR": 100.6385,
-      "KRW": 1435.52,
-      "MXN": 21.5384,
-      "MYR": 4.4972,
-      "NZD": 2.0037,
-      "PHP": 69.807,
-      "SGD": 1.4064,
-      "THB": 36.861,
-      "ZAR": 18.9299
+      "NOK": 10.648,
+      "TRY": 55.4666,
+      "AUD": 1.6486,
+      "BRL": 6.2003,
+      "CAD": 1.553,
+      "CNY": 7.2427,
+      "HKD": 8.5007,
+      "IDR": 19954.1,
+      "ILS": 3.5635,
+      "INR": 100.7088,
+      "KRW": 1435.29,
+      "MXN": 21.5146,
+      "MYR": 4.5016,
+      "NZD": 2.0067,
+      "PHP": 69.532,
+      "SGD": 1.4035,
+      "THB": 36.766,
+      "ZAR": 18.9099
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -230,6 +230,43 @@
       ]
     },
     {
+      "productId": 27247,
+      "brand": "Garnier Skin Active",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 211.76,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Anti Pickel Waschgel Hautklar, 200 ml",
+          "url": "https://www.dm.at/p/d/1032155/garnier-skin-active-anti-pickel-waschgel-hautklar",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:00.636Z",
+          "lastSeenAt": "2026-12-10T02:56:45.047Z",
+          "currentPriceCents": 795,
+          "currentPriceEurCents": 795,
+          "referencePriceCents": 795,
+          "referencePriceEurCents": 795
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Anti Pickel Waschgel Hautklar, 200 ml",
+          "url": "https://www.dm.de/p/d/1032155/garnier-skin-active-anti-pickel-waschgel-hautklar",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:45.137Z",
+          "lastSeenAt": "2026-12-10T02:56:48.419Z",
+          "currentPriceCents": 255,
+          "currentPriceEurCents": 255,
+          "referencePriceCents": 255,
+          "referencePriceEurCents": 255
+        }
+      ]
+    },
+    {
       "productId": 43560,
       "brand": "Tabac Original",
       "isCountryExtreme": true,
@@ -372,7 +409,7 @@
       "productId": 15502,
       "brand": "Balea",
       "isCountryExtreme": true,
-      "overallPercentDiff": 197.13,
+      "overallPercentDiff": 195.92,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -427,9 +464,9 @@
           "observedAt": "2026-09-01T12:30:04.184Z",
           "lastSeenAt": "2026-12-07T21:49:31.390Z",
           "currentPriceCents": 89900,
-          "currentPriceEurCents": 244,
+          "currentPriceEurCents": 245,
           "referencePriceCents": 89900,
-          "referencePriceEurCents": 244
+          "referencePriceEurCents": 245
         }
       ]
     },
@@ -657,6 +694,71 @@
           "currentPriceEurCents": 68,
           "referencePriceCents": 24900,
           "referencePriceEurCents": 68
+        }
+      ]
+    },
+    {
+      "productId": 65216,
+      "brand": "SEINZ.",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 165.77,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Deospray cherry night, 150 ml",
+          "url": "https://www.dm.de/p/d/3155203/seinz-deospray-cherry-night",
+          "isPromo": false,
+          "observedAt": "2026-10-10T14:27:28.236Z",
+          "lastSeenAt": "2026-12-10T02:56:47.074Z",
+          "currentPriceCents": 275,
+          "currentPriceEurCents": 275,
+          "referencePriceCents": 275,
+          "referencePriceEurCents": 275
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Sprej za telo cherry night z vonjem češnje,..., 150 ml",
+          "url": "https://www.dm.si/p/d/3155203/seinz-sprej-za-telo-cherry-night-z-vonjem-cesnje-mosusa-in-sivke",
+          "isPromo": false,
+          "observedAt": "2026-11-09T18:43:50.198Z",
+          "lastSeenAt": "2026-12-10T02:56:41.247Z",
+          "currentPriceCents": 265,
+          "currentPriceEurCents": 265,
+          "referencePriceCents": 265,
+          "referencePriceEurCents": 265
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Deospray Cherry Night, 150 ml",
+          "url": "https://www.dm.at/p/d/3155203/seinz-deospray-cherry-night",
+          "isPromo": false,
+          "observedAt": "2026-11-09T18:43:54.058Z",
+          "lastSeenAt": "2026-12-10T02:56:43.788Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Cherry night deo spray, 150 ml",
+          "url": "https://www.dm.hu/p/d/3155203/seinz-cherry-night-deo-spray",
+          "isPromo": false,
+          "observedAt": "2026-11-09T18:44:06.381Z",
+          "lastSeenAt": "2026-12-10T02:56:51.846Z",
+          "currentPriceCents": 40900,
+          "currentPriceEurCents": 111,
+          "referencePriceCents": 40900,
+          "referencePriceEurCents": 111
         }
       ]
     },
@@ -1021,9 +1123,9 @@
           "observedAt": "2026-09-01T12:32:09.419Z",
           "lastSeenAt": "2026-11-13T12:09:07.830Z",
           "currentPriceCents": 39900,
-          "currentPriceEurCents": 108,
+          "currentPriceEurCents": 109,
           "referencePriceCents": 39900,
-          "referencePriceEurCents": 108
+          "referencePriceEurCents": 109
         }
       ]
     },
@@ -1105,7 +1207,7 @@
       "productId": 4236,
       "brand": "LANGHAARMÄDCHEN",
       "isCountryExtreme": true,
-      "overallPercentDiff": 153.85,
+      "overallPercentDiff": 152.55,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1146,9 +1248,9 @@
           "observedAt": "2026-09-01T12:30:07.326Z",
           "lastSeenAt": "2026-12-02T13:50:46.812Z",
           "currentPriceCents": 71900,
-          "currentPriceEurCents": 195,
+          "currentPriceEurCents": 196,
           "referencePriceCents": 71900,
-          "referencePriceEurCents": 195
+          "referencePriceEurCents": 196
         }
       ]
     },
@@ -1309,7 +1411,7 @@
       "productId": 4514,
       "brand": "ebelin",
       "isCountryExtreme": true,
-      "overallPercentDiff": 145.37,
+      "overallPercentDiff": 143.12,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1378,9 +1480,9 @@
           "observedAt": "2026-09-01T12:30:41.384Z",
           "lastSeenAt": "2026-11-14T11:26:01.094Z",
           "currentPriceCents": 39900,
-          "currentPriceEurCents": 108,
+          "currentPriceEurCents": 109,
           "referencePriceCents": 39900,
-          "referencePriceEurCents": 108
+          "referencePriceEurCents": 109
         }
       ]
     },
@@ -1532,80 +1634,6 @@
           "lastSeenAt": "2026-12-04T10:15:06.015Z",
           "currentPriceCents": 45,
           "currentPriceEurCents": 45,
-          "referencePriceCents": 60,
-          "referencePriceEurCents": 60
-        }
-      ]
-    },
-    {
-      "productId": 27836,
-      "brand": "Schaebens",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 141.67,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Gesichtsmaske Totes Meer Schlamm, 15 ml",
-          "url": "https://www.dm.at/p/d/1076543/schaebens-gesichtsmaske-totes-meer-schlamm",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:06.799Z",
-          "lastSeenAt": "2026-12-06T13:23:44.114Z",
-          "currentPriceCents": 145,
-          "currentPriceEurCents": 145,
-          "referencePriceCents": 145,
-          "referencePriceEurCents": 145
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Gesichtsmaske Totes Meer Schlamm, 15 ml",
-          "url": "https://www.dm.de/p/d/1076543/schaebens-gesichtsmaske-totes-meer-schlamm",
-          "isPromo": false,
-          "observedAt": "2026-10-07T15:32:27.915Z",
-          "lastSeenAt": "2026-12-06T13:23:50.873Z",
-          "currentPriceCents": 60,
-          "currentPriceEurCents": 60,
-          "referencePriceCents": 60,
-          "referencePriceEurCents": 60
-        }
-      ]
-    },
-    {
-      "productId": 27938,
-      "brand": "Schaebens",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 141.67,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Gesichtsmaske Feuchtigkeit (2 x 5 ml), 10 ml",
-          "url": "https://www.dm.at/p/d/1017127/schaebens-gesichtsmaske-feuchtigkeit-2-x-5-ml",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:08.243Z",
-          "lastSeenAt": "2026-12-02T13:50:36.341Z",
-          "currentPriceCents": 145,
-          "currentPriceEurCents": 145,
-          "referencePriceCents": 145,
-          "referencePriceEurCents": 145
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Gesichtsmaske Feuchtigkeit Sofort-Effekt (2 x 5..., 10 ml",
-          "url": "https://www.dm.de/p/d/1017127/schaebens-gesichtsmaske-feuchtigkeit-sofort-effekt-2-x-5-ml",
-          "isPromo": false,
-          "observedAt": "2026-10-02T14:43:08.651Z",
-          "lastSeenAt": "2026-12-02T13:50:40.738Z",
-          "currentPriceCents": 60,
-          "currentPriceEurCents": 60,
           "referencePriceCents": 60,
           "referencePriceEurCents": 60
         }
