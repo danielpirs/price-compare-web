@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-10T20:40:27.497Z",
+  "generatedAt": "2026-12-11T21:47:34.265Z",
   "fx": {
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-11",
     "rates": {
-      "USD": 1.0855,
-      "JPY": 174.98,
-      "CZK": 24.474,
-      "DKK": 7.474,
-      "GBP": 0.83418,
-      "HUF": 367.63,
-      "PLN": 4.4595,
-      "RON": 5.3495,
-      "SEK": 11.2745,
-      "CHF": 0.9324,
+      "USD": 1.082,
+      "JPY": 174.42,
+      "CZK": 24.495,
+      "DKK": 7.4751,
+      "GBP": 0.83505,
+      "HUF": 368.43,
+      "PLN": 4.4675,
+      "RON": 5.3491,
+      "SEK": 11.2785,
+      "CHF": 0.9297,
       "ISK": 136.8,
-      "NOK": 10.648,
-      "TRY": 55.4666,
-      "AUD": 1.6486,
-      "BRL": 6.2003,
-      "CAD": 1.553,
-      "CNY": 7.2427,
-      "HKD": 8.5007,
-      "IDR": 19954.1,
-      "ILS": 3.5635,
-      "INR": 100.7088,
-      "KRW": 1435.29,
-      "MXN": 21.5146,
-      "MYR": 4.5016,
-      "NZD": 2.0067,
-      "PHP": 69.532,
-      "SGD": 1.4035,
-      "THB": 36.766,
-      "ZAR": 18.9099
+      "NOK": 10.726,
+      "TRY": 55.4064,
+      "AUD": 1.6561,
+      "BRL": 6.2078,
+      "CAD": 1.5524,
+      "CNY": 7.2284,
+      "HKD": 8.4751,
+      "IDR": 19898.95,
+      "ILS": 3.5935,
+      "INR": 100.004,
+      "KRW": 1434.19,
+      "MXN": 21.5423,
+      "MYR": 4.5152,
+      "NZD": 2.0065,
+      "PHP": 69.292,
+      "SGD": 1.4024,
+      "THB": 36.745,
+      "ZAR": 18.9058
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -112,9 +112,9 @@
           "observedAt": "2026-10-18T12:36:09.737Z",
           "lastSeenAt": "2026-11-17T13:18:13.918Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 816,
+          "currentPriceEurCents": 814,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 816
+          "referencePriceEurCents": 814
         }
       ]
     },
@@ -280,7 +280,7 @@
       "productId": 11017,
       "brand": "Aquafresh",
       "isCountryExtreme": true,
-      "overallPercentDiff": 157.35,
+      "overallPercentDiff": 159.26,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -307,60 +307,9 @@
           "observedAt": "2026-09-01T12:32:49.604Z",
           "lastSeenAt": "2026-11-17T13:18:12.228Z",
           "currentPriceCents": 49900,
-          "currentPriceEurCents": 136,
+          "currentPriceEurCents": 135,
           "referencePriceCents": 49900,
-          "referencePriceEurCents": 136
-        }
-      ]
-    },
-    {
-      "productId": 11106,
-      "brand": "Jordan",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 147.9,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Pasta za zube Junior, 6 – 12 god., više vrsta, 50 ml",
-          "url": "https://www.dm.hr/p/d/2158438/jordan-pasta-za-zube-junior-6-12-god-vise-vrsta",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:05.887Z",
-          "lastSeenAt": "2026-11-11T16:07:46.721Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Zobna krema za otroke 6-12 let, 50 ml",
-          "url": "https://www.dm.si/p/d/2158438/jordan-zobna-krema-za-otroke-6-12-let",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:19.593Z",
-          "lastSeenAt": "2026-11-11T16:07:49.950Z",
-          "currentPriceCents": 285,
-          "currentPriceEurCents": 285,
-          "referencePriceCents": 285,
-          "referencePriceEurCents": 285
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Fogkrém junior 6 éves kortól, 50 ml",
-          "url": "https://www.dm.hu/p/d/2158438/jordan-fogkrem-junior-6-eves-kortol",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:35.474Z",
-          "lastSeenAt": "2026-11-11T16:08:07.127Z",
-          "currentPriceCents": 43900,
-          "currentPriceEurCents": 119,
-          "referencePriceCents": 43900,
-          "referencePriceEurCents": 119
+          "referencePriceEurCents": 135
         }
       ]
     },
@@ -1050,7 +999,7 @@
       "productId": 12425,
       "brand": "Oral-B",
       "isCountryExtreme": true,
-      "overallPercentDiff": 119.34,
+      "overallPercentDiff": 120.38,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1077,9 +1026,9 @@
           "observedAt": "2026-09-01T12:32:13.914Z",
           "lastSeenAt": "2026-11-14T11:26:01.094Z",
           "currentPriceCents": 77900,
-          "currentPriceEurCents": 212,
+          "currentPriceEurCents": 211,
           "referencePriceCents": 77900,
-          "referencePriceEurCents": 212
+          "referencePriceEurCents": 211
         }
       ]
     },
@@ -1156,9 +1105,9 @@
           "observedAt": "2026-11-23T20:09:25.333Z",
           "lastSeenAt": "2026-11-23T20:09:25.333Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 299,
+          "currentPriceEurCents": 298,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 299
+          "referencePriceEurCents": 298
         }
       ]
     },
@@ -1166,7 +1115,7 @@
       "productId": 1159,
       "brand": "Jordan",
       "isCountryExtreme": true,
-      "overallPercentDiff": 111.86,
+      "overallPercentDiff": 113.07,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1193,9 +1142,9 @@
           "observedAt": "2026-09-01T12:33:05.046Z",
           "lastSeenAt": "2026-12-07T21:49:31.390Z",
           "currentPriceCents": 64900,
-          "currentPriceEurCents": 177,
+          "currentPriceEurCents": 176,
           "referencePriceCents": 64900,
-          "referencePriceEurCents": 177
+          "referencePriceEurCents": 176
         }
       ]
     },
@@ -1203,7 +1152,7 @@
       "productId": 1188,
       "brand": "Jordan",
       "isCountryExtreme": true,
-      "overallPercentDiff": 111.86,
+      "overallPercentDiff": 113.07,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1230,9 +1179,9 @@
           "observedAt": "2026-09-01T12:30:32.566Z",
           "lastSeenAt": "2026-12-06T13:23:55.798Z",
           "currentPriceCents": 64900,
-          "currentPriceEurCents": 177,
+          "currentPriceEurCents": 176,
           "referencePriceCents": 64900,
-          "referencePriceEurCents": 177
+          "referencePriceEurCents": 176
         }
       ]
     },
@@ -1370,7 +1319,7 @@
       "productId": 2237,
       "brand": "Aquafresh",
       "isCountryExtreme": true,
-      "overallPercentDiff": 107.83,
+      "overallPercentDiff": 109.09,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1397,9 +1346,9 @@
           "observedAt": "2026-09-01T12:31:42.358Z",
           "lastSeenAt": "2026-11-23T20:09:23.543Z",
           "currentPriceCents": 60900,
-          "currentPriceEurCents": 166,
+          "currentPriceEurCents": 165,
           "referencePriceCents": 60900,
-          "referencePriceEurCents": 166
+          "referencePriceEurCents": 165
         }
       ]
     },
@@ -1448,9 +1397,9 @@
           "observedAt": "2026-11-08T15:09:21.927Z",
           "lastSeenAt": "2026-12-08T23:30:32.977Z",
           "currentPriceCents": 42900,
-          "currentPriceEurCents": 117,
+          "currentPriceEurCents": 116,
           "referencePriceCents": 42900,
-          "referencePriceEurCents": 117
+          "referencePriceEurCents": 116
         },
         {
           "countryCode": "HR",
@@ -1588,7 +1537,7 @@
       "productId": 2197,
       "brand": "Aquafresh",
       "isCountryExtreme": true,
-      "overallPercentDiff": 105.2,
+      "overallPercentDiff": 106.4,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1615,9 +1564,46 @@
           "observedAt": "2026-09-01T12:29:59.422Z",
           "lastSeenAt": "2026-11-27T21:11:50.939Z",
           "currentPriceCents": 63500,
-          "currentPriceEurCents": 173,
+          "currentPriceEurCents": 172,
           "referencePriceCents": 63500,
-          "referencePriceEurCents": 173
+          "referencePriceEurCents": 172
+        }
+      ]
+    },
+    {
+      "productId": 7648,
+      "brand": "trend !t up",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 103.7,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Powder Blush rumenilo – 090 Purpur, 5 g",
+          "url": "https://www.dm.hr/p/d/3043238/trend-t-up-powder-blush-rumenilo-090-purpur",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:45.205Z",
+          "lastSeenAt": "2026-11-13T12:08:44.682Z",
+          "currentPriceCents": 275,
+          "currentPriceEurCents": 275,
+          "referencePriceCents": 275,
+          "referencePriceEurCents": 275
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Arcpirosító, 090 Purpur, 2 g",
+          "url": "https://www.dm.hu/p/d/3043238/trend-t-up-arcpirosito-090-purpur",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:55.609Z",
+          "lastSeenAt": "2026-11-13T12:09:04.712Z",
+          "currentPriceCents": 49900,
+          "currentPriceEurCents": 135,
+          "referencePriceCents": 49900,
+          "referencePriceEurCents": 135
         }
       ]
     },

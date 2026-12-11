@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-10T20:40:27.497Z",
+  "generatedAt": "2026-12-11T21:47:34.265Z",
   "fx": {
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-11",
     "rates": {
-      "USD": 1.0855,
-      "JPY": 174.98,
-      "CZK": 24.474,
-      "DKK": 7.474,
-      "GBP": 0.83418,
-      "HUF": 367.63,
-      "PLN": 4.4595,
-      "RON": 5.3495,
-      "SEK": 11.2745,
-      "CHF": 0.9324,
+      "USD": 1.082,
+      "JPY": 174.42,
+      "CZK": 24.495,
+      "DKK": 7.4751,
+      "GBP": 0.83505,
+      "HUF": 368.43,
+      "PLN": 4.4675,
+      "RON": 5.3491,
+      "SEK": 11.2785,
+      "CHF": 0.9297,
       "ISK": 136.8,
-      "NOK": 10.648,
-      "TRY": 55.4666,
-      "AUD": 1.6486,
-      "BRL": 6.2003,
-      "CAD": 1.553,
-      "CNY": 7.2427,
-      "HKD": 8.5007,
-      "IDR": 19954.1,
-      "ILS": 3.5635,
-      "INR": 100.7088,
-      "KRW": 1435.29,
-      "MXN": 21.5146,
-      "MYR": 4.5016,
-      "NZD": 2.0067,
-      "PHP": 69.532,
-      "SGD": 1.4035,
-      "THB": 36.766,
-      "ZAR": 18.9099
+      "NOK": 10.726,
+      "TRY": 55.4064,
+      "AUD": 1.6561,
+      "BRL": 6.2078,
+      "CAD": 1.5524,
+      "CNY": 7.2284,
+      "HKD": 8.4751,
+      "IDR": 19898.95,
+      "ILS": 3.5935,
+      "INR": 100.004,
+      "KRW": 1434.19,
+      "MXN": 21.5423,
+      "MYR": 4.5152,
+      "NZD": 2.0065,
+      "PHP": 69.292,
+      "SGD": 1.4024,
+      "THB": 36.745,
+      "ZAR": 18.9058
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -43,7 +43,7 @@
       "productId": 2140,
       "brand": "ebelin",
       "isCountryExtreme": true,
-      "overallPercentDiff": 232.22,
+      "overallPercentDiff": 231.67,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -112,9 +112,9 @@
           "observedAt": "2026-09-01T12:31:00.665Z",
           "lastSeenAt": "2026-11-14T11:25:59.531Z",
           "currentPriceCents": 219900,
-          "currentPriceEurCents": 598,
+          "currentPriceEurCents": 597,
           "referencePriceCents": 219900,
-          "referencePriceEurCents": 598
+          "referencePriceEurCents": 597
         }
       ]
     },
@@ -312,7 +312,7 @@
       "productId": 10277,
       "brand": "Erdal",
       "isCountryExtreme": true,
-      "overallPercentDiff": 141.78,
+      "overallPercentDiff": 141.33,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -381,111 +381,9 @@
           "observedAt": "2026-09-01T12:32:51.781Z",
           "lastSeenAt": "2026-11-17T13:18:13.918Z",
           "currentPriceCents": 199900,
-          "currentPriceEurCents": 544,
+          "currentPriceEurCents": 543,
           "referencePriceCents": 199900,
-          "referencePriceEurCents": 544
-        }
-      ]
-    },
-    {
-      "productId": 802,
-      "brand": "Paradies",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 139.5,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Alkalne baterije AAA – Micro, 50 kom.",
-          "url": "https://www.dm.hr/p/d/3081465/paradies-alkalne-baterije-aaa-micro",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:47:36.157Z",
-          "lastSeenAt": "2026-11-17T13:17:54.813Z",
-          "currentPriceCents": 895,
-          "currentPriceEurCents": 895,
-          "referencePriceCents": 895,
-          "referencePriceEurCents": 895
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "AAA LR 03 1,5 V micro elem, 50 db",
-          "url": "https://www.dm.hu/p/d/3081465/paradies-aaa-lr-03-1-5-v-micro-elem",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:33:11.663Z",
-          "lastSeenAt": "2026-11-17T13:18:12.228Z",
-          "currentPriceCents": 699900,
-          "currentPriceEurCents": 1904,
-          "referencePriceCents": 699900,
-          "referencePriceEurCents": 1904
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Alkalne baterije AAA Micro, LR 03, 1,5 V, 50 par",
-          "url": "https://www.dm.si/p/d/3081465/paradies-alkalne-baterije-aaa-micro-lr-03-1-5-v",
-          "isPromo": false,
-          "observedAt": "2026-11-17T13:17:47.520Z",
-          "lastSeenAt": "2026-11-17T13:17:47.520Z",
-          "currentPriceCents": 795,
-          "currentPriceEurCents": 795,
-          "referencePriceCents": 795,
-          "referencePriceEurCents": 795
-        }
-      ]
-    },
-    {
-      "productId": 7039,
-      "brand": "Paradies",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 139.5,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Alkalne baterije AA, Mignon, 50 kom.",
-          "url": "https://www.dm.hr/p/d/3081457/paradies-alkalne-baterije-aa-mignon",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:40.566Z",
-          "lastSeenAt": "2026-11-16T18:28:48.725Z",
-          "currentPriceCents": 895,
-          "currentPriceEurCents": 895,
-          "referencePriceCents": 895,
-          "referencePriceEurCents": 895
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "AA LR 6 1,5 V mignon elem, 50 db",
-          "url": "https://www.dm.hu/p/d/3081457/paradies-aa-lr-6-1-5-v-mignon-elem",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:33:09.616Z",
-          "lastSeenAt": "2026-11-16T18:29:01.872Z",
-          "currentPriceCents": 699900,
-          "currentPriceEurCents": 1904,
-          "referencePriceCents": 699900,
-          "referencePriceEurCents": 1904
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Alkalne baterije AA Mignon, LR 6, 1,5 V, 50 kos",
-          "url": "https://www.dm.si/p/d/3081457/paradies-alkalne-baterije-aa-mignon-lr-6-1-5-v",
-          "isPromo": false,
-          "observedAt": "2026-11-16T18:28:41.942Z",
-          "lastSeenAt": "2026-11-16T18:28:41.942Z",
-          "currentPriceCents": 795,
-          "currentPriceEurCents": 795,
-          "referencePriceCents": 795,
-          "referencePriceEurCents": 795
+          "referencePriceEurCents": 543
         }
       ]
     },
@@ -551,6 +449,108 @@
           "currentPriceEurCents": 845,
           "referencePriceCents": 845,
           "referencePriceEurCents": 845
+        }
+      ]
+    },
+    {
+      "productId": 802,
+      "brand": "Paradies",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 138.99,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Alkalne baterije AAA – Micro, 50 kom.",
+          "url": "https://www.dm.hr/p/d/3081465/paradies-alkalne-baterije-aaa-micro",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:47:36.157Z",
+          "lastSeenAt": "2026-11-17T13:17:54.813Z",
+          "currentPriceCents": 895,
+          "currentPriceEurCents": 895,
+          "referencePriceCents": 895,
+          "referencePriceEurCents": 895
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "AAA LR 03 1,5 V micro elem, 50 db",
+          "url": "https://www.dm.hu/p/d/3081465/paradies-aaa-lr-03-1-5-v-micro-elem",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:33:11.663Z",
+          "lastSeenAt": "2026-11-17T13:18:12.228Z",
+          "currentPriceCents": 699900,
+          "currentPriceEurCents": 1900,
+          "referencePriceCents": 699900,
+          "referencePriceEurCents": 1900
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Alkalne baterije AAA Micro, LR 03, 1,5 V, 50 par",
+          "url": "https://www.dm.si/p/d/3081465/paradies-alkalne-baterije-aaa-micro-lr-03-1-5-v",
+          "isPromo": false,
+          "observedAt": "2026-11-17T13:17:47.520Z",
+          "lastSeenAt": "2026-11-17T13:17:47.520Z",
+          "currentPriceCents": 795,
+          "currentPriceEurCents": 795,
+          "referencePriceCents": 795,
+          "referencePriceEurCents": 795
+        }
+      ]
+    },
+    {
+      "productId": 7039,
+      "brand": "Paradies",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 138.99,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Alkalne baterije AA, Mignon, 50 kom.",
+          "url": "https://www.dm.hr/p/d/3081457/paradies-alkalne-baterije-aa-mignon",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:40.566Z",
+          "lastSeenAt": "2026-11-16T18:28:48.725Z",
+          "currentPriceCents": 895,
+          "currentPriceEurCents": 895,
+          "referencePriceCents": 895,
+          "referencePriceEurCents": 895
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "AA LR 6 1,5 V mignon elem, 50 db",
+          "url": "https://www.dm.hu/p/d/3081457/paradies-aa-lr-6-1-5-v-mignon-elem",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:33:09.616Z",
+          "lastSeenAt": "2026-11-16T18:29:01.872Z",
+          "currentPriceCents": 699900,
+          "currentPriceEurCents": 1900,
+          "referencePriceCents": 699900,
+          "referencePriceEurCents": 1900
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Alkalne baterije AA Mignon, LR 6, 1,5 V, 50 kos",
+          "url": "https://www.dm.si/p/d/3081457/paradies-alkalne-baterije-aa-mignon-lr-6-1-5-v",
+          "isPromo": false,
+          "observedAt": "2026-11-16T18:28:41.942Z",
+          "lastSeenAt": "2026-11-16T18:28:41.942Z",
+          "currentPriceCents": 795,
+          "currentPriceEurCents": 795,
+          "referencePriceCents": 795,
+          "referencePriceEurCents": 795
         }
       ]
     },
@@ -627,9 +627,9 @@
           "observedAt": "2026-11-24T19:29:23.149Z",
           "lastSeenAt": "2026-11-24T19:29:23.149Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 299,
+          "currentPriceEurCents": 298,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 299
+          "referencePriceEurCents": 298
         }
       ]
     },
@@ -702,7 +702,7 @@
       "productId": 12161,
       "brand": "meridol",
       "isCountryExtreme": true,
-      "overallPercentDiff": 133.02,
+      "overallPercentDiff": 132.7,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -757,9 +757,9 @@
           "observedAt": "2026-09-01T12:32:32.640Z",
           "lastSeenAt": "2026-11-27T21:11:52.608Z",
           "currentPriceCents": 269900,
-          "currentPriceEurCents": 734,
+          "currentPriceEurCents": 733,
           "referencePriceCents": 269900,
-          "referencePriceEurCents": 734
+          "referencePriceEurCents": 733
         }
       ]
     },
@@ -767,7 +767,7 @@
       "productId": 9284,
       "brand": "DEIN BESTES",
       "isCountryExtreme": true,
-      "overallPercentDiff": 126.67,
+      "overallPercentDiff": 125.56,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -836,9 +836,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-11-28T16:50:40.315Z",
           "currentPriceCents": 74900,
-          "currentPriceEurCents": 204,
+          "currentPriceEurCents": 203,
           "referencePriceCents": 74900,
-          "referencePriceEurCents": 204
+          "referencePriceEurCents": 203
         }
       ]
     },
@@ -846,7 +846,7 @@
       "productId": 16745,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 125.85,
+      "overallPercentDiff": 125.54,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -887,9 +887,9 @@
           "observedAt": "2026-09-01T12:30:07.326Z",
           "lastSeenAt": "2026-11-12T16:47:01.536Z",
           "currentPriceCents": 269900,
-          "currentPriceEurCents": 734,
+          "currentPriceEurCents": 733,
           "referencePriceCents": 269900,
-          "referencePriceEurCents": 734
+          "referencePriceEurCents": 733
         }
       ]
     },
@@ -897,7 +897,7 @@
       "productId": 8783,
       "brand": "Profissimo",
       "isCountryExtreme": true,
-      "overallPercentDiff": 121.48,
+      "overallPercentDiff": 120.74,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -966,9 +966,9 @@
           "observedAt": "2026-11-26T21:27:20.172Z",
           "lastSeenAt": "2026-11-26T21:27:20.172Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 299,
+          "currentPriceEurCents": 298,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 299
+          "referencePriceEurCents": 298
         }
       ]
     },
@@ -1110,9 +1110,9 @@
           "observedAt": "2026-11-23T20:09:25.333Z",
           "lastSeenAt": "2026-11-23T20:09:25.333Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 299,
+          "currentPriceEurCents": 298,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 299
+          "referencePriceEurCents": 298
         }
       ]
     },
@@ -1120,7 +1120,7 @@
       "productId": 1932,
       "brand": "dmBio",
       "isCountryExtreme": true,
-      "overallPercentDiff": 114.74,
+      "overallPercentDiff": 113.68,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1189,9 +1189,9 @@
           "observedAt": "2026-11-15T15:38:48.145Z",
           "lastSeenAt": "2026-11-15T15:38:48.145Z",
           "currentPriceCents": 74900,
-          "currentPriceEurCents": 204,
+          "currentPriceEurCents": 203,
           "referencePriceCents": 74900,
-          "referencePriceEurCents": 204
+          "referencePriceEurCents": 203
         }
       ]
     },
@@ -1199,7 +1199,7 @@
       "productId": 16164,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 111.86,
+      "overallPercentDiff": 111.53,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1226,46 +1226,9 @@
           "observedAt": "2026-09-01T12:30:10.466Z",
           "lastSeenAt": "2026-11-12T16:47:01.536Z",
           "currentPriceCents": 229900,
-          "currentPriceEurCents": 625,
+          "currentPriceEurCents": 624,
           "referencePriceCents": 229900,
-          "referencePriceEurCents": 625
-        }
-      ]
-    },
-    {
-      "productId": 22534,
-      "brand": "Fascino",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 111.86,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Dokolenke 30 den odporne proti trganju v črni..., 1 kos",
-          "url": "https://www.dm.si/p/d/1640736/fascino-dokolenke-30-den-odporne-proti-trganju-v-crni-barvi-39-42",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:00.003Z",
-          "lastSeenAt": "2026-11-11T16:07:49.950Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Térdharisnya 30den, szemlefutás-biztos, fekete,..., 1 db",
-          "url": "https://www.dm.hu/p/d/1640736/fascino-terdharisnya-30den-szemlefutas-biztos-fekete-39-42",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:13.724Z",
-          "lastSeenAt": "2026-11-11T16:08:03.442Z",
-          "currentPriceCents": 229900,
-          "currentPriceEurCents": 625,
-          "referencePriceCents": 229900,
-          "referencePriceEurCents": 625
+          "referencePriceEurCents": 624
         }
       ]
     },
@@ -1273,7 +1236,7 @@
       "productId": 22637,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 111.86,
+      "overallPercentDiff": 111.53,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1300,9 +1263,9 @@
           "observedAt": "2026-09-01T12:30:07.326Z",
           "lastSeenAt": "2026-11-15T15:38:48.145Z",
           "currentPriceCents": 229900,
-          "currentPriceEurCents": 625,
+          "currentPriceEurCents": 624,
           "referencePriceCents": 229900,
-          "referencePriceEurCents": 625
+          "referencePriceEurCents": 624
         }
       ]
     },
@@ -1310,7 +1273,7 @@
       "productId": 22665,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 111.86,
+      "overallPercentDiff": 111.53,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1351,9 +1314,9 @@
           "observedAt": "2026-09-01T12:30:10.466Z",
           "lastSeenAt": "2026-11-16T18:29:01.872Z",
           "currentPriceCents": 229900,
-          "currentPriceEurCents": 625,
+          "currentPriceEurCents": 624,
           "referencePriceCents": 229900,
-          "referencePriceEurCents": 625
+          "referencePriceEurCents": 624
         }
       ]
     },
@@ -1556,7 +1519,7 @@
       "productId": 3252,
       "brand": "Sanft&Sicher",
       "isCountryExtreme": true,
-      "overallPercentDiff": 109.23,
+      "overallPercentDiff": 108.72,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1625,46 +1588,9 @@
           "observedAt": "2026-09-01T12:30:41.384Z",
           "lastSeenAt": "2026-12-03T18:08:00.775Z",
           "currentPriceCents": 149900,
-          "currentPriceEurCents": 408,
+          "currentPriceEurCents": 407,
           "referencePriceCents": 149900,
-          "referencePriceEurCents": 408
-        }
-      ]
-    },
-    {
-      "productId": 17141,
-      "brand": "Fascino",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 106.58,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Samostoječe nogavice 15 DEN, 46-48, 1 kos",
-          "url": "https://www.dm.si/p/d/1560162/fascino-samostojece-nogavice-15-den-46-48",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:08.864Z",
-          "lastSeenAt": "2026-11-11T16:07:42.858Z",
-          "currentPriceCents": 395,
-          "currentPriceEurCents": 395,
-          "referencePriceCents": 395,
-          "referencePriceEurCents": 395
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Combfix 15 DEN, 46-48 méret, fekete, 1 db",
-          "url": "https://www.dm.hu/p/d/1560162/fascino-combfix-15-den-46-48-meret-fekete",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:01.877Z",
-          "lastSeenAt": "2026-11-11T16:08:05.457Z",
-          "currentPriceCents": 299900,
-          "currentPriceEurCents": 816,
-          "referencePriceCents": 299900,
-          "referencePriceEurCents": 816
+          "referencePriceEurCents": 407
         }
       ]
     },
@@ -1860,6 +1786,136 @@
           "currentPriceEurCents": 163,
           "referencePriceCents": 59900,
           "referencePriceEurCents": 163
+        }
+      ]
+    },
+    {
+      "productId": 3536,
+      "brand": "Mivolis",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 103.7,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Prehransko dopolnilo z vitamini in minerali, z..., 15 g",
+          "url": "https://www.dm.si/p/d/3104217/mivolis-prehransko-dopolnilo-z-vitamini-in-minerali-z-izvleckom-navadne-konopljike-in-s-plahtico",
+          "isPromo": true,
+          "observedAt": "2026-11-12T16:46:37.945Z",
+          "lastSeenAt": "2026-11-12T16:46:37.945Z",
+          "currentPriceCents": 95,
+          "currentPriceEurCents": 95,
+          "referencePriceCents": 135,
+          "referencePriceEurCents": 135
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Tabletten Mönchspfeffer Female Balance, 15 g",
+          "url": "https://www.dm.at/p/d/3104217/mivolis-tabletten-moenchspfeffer-female-balance",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:03.865Z",
+          "lastSeenAt": "2026-11-12T16:46:52.059Z",
+          "currentPriceCents": 250,
+          "currentPriceEurCents": 250,
+          "referencePriceCents": 250,
+          "referencePriceEurCents": 250
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Mönchspfeffer Tabletten 60 St, 15 g",
+          "url": "https://www.dm.de/p/d/3104217/mivolis-moenchspfeffer-tabletten-60-st",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:11.101Z",
+          "lastSeenAt": "2026-11-12T16:46:57.809Z",
+          "currentPriceCents": 275,
+          "currentPriceEurCents": 275,
+          "referencePriceCents": 275,
+          "referencePriceEurCents": 275
+        }
+      ]
+    },
+    {
+      "productId": 8719,
+      "brand": "Denkmit",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 103.33,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Sredstvo za otklanjanje masnoće u kuhinji – Power, 750 ml",
+          "url": "https://www.dm.hr/p/d/1674066/denkmit-sredstvo-za-otklanjanje-masnoce-u-kuhinji-power",
+          "isPromo": false,
+          "observedAt": "2026-09-13T13:17:43.732Z",
+          "lastSeenAt": "2026-11-12T16:46:42.879Z",
+          "currentPriceCents": 175,
+          "currentPriceEurCents": 175,
+          "referencePriceCents": 175,
+          "referencePriceEurCents": 175
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Razmaščevalec Kraft-Formel, 750 ml",
+          "url": "https://www.dm.si/p/d/1674066/denkmit-razmascevalec-kraft-formel",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:56.419Z",
+          "lastSeenAt": "2026-11-12T16:46:41.162Z",
+          "currentPriceCents": 120,
+          "currentPriceEurCents": 120,
+          "referencePriceCents": 120,
+          "referencePriceEurCents": 120
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Fettreiniger Power Fettlöser, 750 ml",
+          "url": "https://www.dm.at/p/d/1674066/denkmit-fettreiniger-power-fettloeser",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:41.808Z",
+          "lastSeenAt": "2026-11-12T16:46:47.722Z",
+          "currentPriceCents": 185,
+          "currentPriceEurCents": 185,
+          "referencePriceCents": 185,
+          "referencePriceEurCents": 185
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Fettlöser Power-Formel, 750 ml",
+          "url": "https://www.dm.de/p/d/1674066/denkmit-fettloeser-power-formel",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:33.872Z",
+          "lastSeenAt": "2026-11-12T16:46:57.809Z",
+          "currentPriceCents": 125,
+          "currentPriceEurCents": 125,
+          "referencePriceCents": 125,
+          "referencePriceEurCents": 125
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Erős konyhai zsíroldó, 750 ml",
+          "url": "https://www.dm.hu/p/d/1674066/denkmit-eros-konyhai-zsiroldo",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:29:57.331Z",
+          "lastSeenAt": "2026-11-12T16:47:03.782Z",
+          "currentPriceCents": 89900,
+          "currentPriceEurCents": 244,
+          "referencePriceCents": 89900,
+          "referencePriceEurCents": 244
         }
       ]
     }

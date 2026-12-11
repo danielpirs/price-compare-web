@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-10T20:40:27.497Z",
+  "generatedAt": "2026-12-11T21:47:34.265Z",
   "fx": {
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-11",
     "rates": {
-      "USD": 1.0855,
-      "JPY": 174.98,
-      "CZK": 24.474,
-      "DKK": 7.474,
-      "GBP": 0.83418,
-      "HUF": 367.63,
-      "PLN": 4.4595,
-      "RON": 5.3495,
-      "SEK": 11.2745,
-      "CHF": 0.9324,
+      "USD": 1.082,
+      "JPY": 174.42,
+      "CZK": 24.495,
+      "DKK": 7.4751,
+      "GBP": 0.83505,
+      "HUF": 368.43,
+      "PLN": 4.4675,
+      "RON": 5.3491,
+      "SEK": 11.2785,
+      "CHF": 0.9297,
       "ISK": 136.8,
-      "NOK": 10.648,
-      "TRY": 55.4666,
-      "AUD": 1.6486,
-      "BRL": 6.2003,
-      "CAD": 1.553,
-      "CNY": 7.2427,
-      "HKD": 8.5007,
-      "IDR": 19954.1,
-      "ILS": 3.5635,
-      "INR": 100.7088,
-      "KRW": 1435.29,
-      "MXN": 21.5146,
-      "MYR": 4.5016,
-      "NZD": 2.0067,
-      "PHP": 69.532,
-      "SGD": 1.4035,
-      "THB": 36.766,
-      "ZAR": 18.9099
+      "NOK": 10.726,
+      "TRY": 55.4064,
+      "AUD": 1.6561,
+      "BRL": 6.2078,
+      "CAD": 1.5524,
+      "CNY": 7.2284,
+      "HKD": 8.4751,
+      "IDR": 19898.95,
+      "ILS": 3.5935,
+      "INR": 100.004,
+      "KRW": 1434.19,
+      "MXN": 21.5423,
+      "MYR": 4.5152,
+      "NZD": 2.0065,
+      "PHP": 69.292,
+      "SGD": 1.4024,
+      "THB": 36.745,
+      "ZAR": 18.9058
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -376,9 +376,9 @@
           "observedAt": "2026-09-01T12:31:32.921Z",
           "lastSeenAt": "2026-12-05T17:09:54.356Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 299,
+          "currentPriceEurCents": 298,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 299
+          "referencePriceEurCents": 298
         }
       ]
     },
@@ -631,9 +631,9 @@
           "observedAt": "2026-09-01T12:31:46.773Z",
           "lastSeenAt": "2026-11-26T21:27:20.172Z",
           "currentPriceCents": 49900,
-          "currentPriceEurCents": 136,
+          "currentPriceEurCents": 135,
           "referencePriceCents": 49900,
-          "referencePriceEurCents": 136
+          "referencePriceEurCents": 135
         }
       ]
     },
@@ -717,47 +717,10 @@
       ]
     },
     {
-      "productId": 44030,
-      "brand": "Paradies",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 80.15,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Batterien Alkaline Knopfzelle LR 54, 3 St",
-          "url": "https://www.dm.de/p/d/3134543/paradies-batterien-alkaline-knopfzelle-lr-54",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:28.292Z",
-          "lastSeenAt": "2026-11-11T16:08:00.063Z",
-          "currentPriceCents": 245,
-          "currentPriceEurCents": 245,
-          "referencePriceCents": 245,
-          "referencePriceEurCents": 245
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Alkáli gombelem LR 54, 1,5 V, 3 db",
-          "url": "https://www.dm.hu/p/d/3134543/paradies-alkali-gombelem-lr-54-1-5-v",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:45.278Z",
-          "lastSeenAt": "2026-11-11T16:08:05.457Z",
-          "currentPriceCents": 49900,
-          "currentPriceEurCents": 136,
-          "referencePriceCents": 49900,
-          "referencePriceEurCents": 136
-        }
-      ]
-    },
-    {
       "productId": 43430,
       "brand": "SEINZ.",
       "isCountryExtreme": true,
-      "overallPercentDiff": 78.9,
+      "overallPercentDiff": 80.56,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -784,9 +747,9 @@
           "observedAt": "2026-09-01T12:30:01.877Z",
           "lastSeenAt": "2026-11-28T16:50:40.315Z",
           "currentPriceCents": 39900,
-          "currentPriceEurCents": 109,
+          "currentPriceEurCents": 108,
           "referencePriceCents": 39900,
-          "referencePriceEurCents": 109
+          "referencePriceEurCents": 108
         },
         {
           "countryCode": "AT",
@@ -1118,7 +1081,7 @@
       "productId": 63914,
       "brand": "SauBär",
       "isCountryExtreme": true,
-      "overallPercentDiff": 62.34,
+      "overallPercentDiff": 63.04,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1159,9 +1122,9 @@
           "observedAt": "2026-11-24T19:29:23.149Z",
           "lastSeenAt": "2026-11-24T19:29:23.149Z",
           "currentPriceCents": 84900,
-          "currentPriceEurCents": 231,
+          "currentPriceEurCents": 230,
           "referencePriceCents": 84900,
-          "referencePriceEurCents": 231
+          "referencePriceEurCents": 230
         }
       ]
     },
@@ -1342,47 +1305,10 @@
       ]
     },
     {
-      "productId": 35221,
-      "brand": "Jil Sander",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 58.05,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Eau de Toilette Sport For Woman, 50 ml",
-          "url": "https://www.dm.at/p/d/1787653/jil-sander-eau-de-toilette-sport-for-woman",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:37:31.635Z",
-          "lastSeenAt": "2026-11-11T16:07:51.763Z",
-          "currentPriceCents": 1895,
-          "currentPriceEurCents": 1895,
-          "referencePriceCents": 1895,
-          "referencePriceEurCents": 1895
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Sport Woman Eau de Toilette, 50 ml",
-          "url": "https://www.dm.de/p/d/1787653/jil-sander-sport-woman-eau-de-toilette",
-          "isPromo": false,
-          "observedAt": "2026-11-11T16:07:56.168Z",
-          "lastSeenAt": "2026-11-11T16:07:56.168Z",
-          "currentPriceCents": 2995,
-          "currentPriceEurCents": 2995,
-          "referencePriceCents": 2995,
-          "referencePriceEurCents": 2995
-        }
-      ]
-    },
-    {
       "productId": 57534,
       "brand": "WILKINSON SWORD",
       "isCountryExtreme": true,
-      "overallPercentDiff": 57.65,
+      "overallPercentDiff": 58.07,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1395,9 +1321,9 @@
           "observedAt": "2026-09-01T12:31:07.865Z",
           "lastSeenAt": "2026-11-20T16:56:35.048Z",
           "currentPriceCents": 278500,
-          "currentPriceEurCents": 758,
+          "currentPriceEurCents": 756,
           "referencePriceCents": 278500,
-          "referencePriceEurCents": 758
+          "referencePriceEurCents": 756
         },
         {
           "countryCode": "DE",
@@ -1412,6 +1338,94 @@
           "currentPriceEurCents": 1195,
           "referencePriceCents": 1195,
           "referencePriceEurCents": 1195
+        }
+      ]
+    },
+    {
+      "productId": 64429,
+      "brand": "SauBär",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 57.61,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Zauber-Handtucher 30 x 30 cm, 1 St",
+          "url": "https://www.dm.de/p/d/3135742/saubaer-zauber-handtucher-30-x-30-cm",
+          "isPromo": false,
+          "observedAt": "2026-10-02T14:43:08.651Z",
+          "lastSeenAt": "2026-12-02T13:50:39.005Z",
+          "currentPriceCents": 145,
+          "currentPriceEurCents": 145,
+          "referencePriceCents": 145,
+          "referencePriceEurCents": 145
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Varázskendő, többféle, 1 db",
+          "url": "https://www.dm.hu/p/d/3135742/saubar-varazskendo-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-12-02T13:50:45.329Z",
+          "lastSeenAt": "2026-12-02T13:50:45.329Z",
+          "currentPriceCents": 33900,
+          "currentPriceEurCents": 92,
+          "referencePriceCents": 33900,
+          "referencePriceEurCents": 92
+        }
+      ]
+    },
+    {
+      "productId": 2668,
+      "brand": "alverde NATURKOSMETIK",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 56.44,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Roll-on deodorant INVISIBLE, 50 ml",
+          "url": "https://www.dm.si/p/d/3124884/alverde-naturkosmetik-roll-on-deodorant-invisible",
+          "isPromo": false,
+          "observedAt": "2026-12-08T23:30:20.334Z",
+          "lastSeenAt": "2026-12-08T23:30:20.334Z",
+          "currentPriceCents": 245,
+          "currentPriceEurCents": 245,
+          "referencePriceCents": 245,
+          "referencePriceEurCents": 245
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Deo Roll-on Invisible, 50 ml",
+          "url": "https://www.dm.de/p/d/3124884/alverde-naturkosmetik-deo-roll-on-invisible",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:49.548Z",
+          "lastSeenAt": "2026-12-08T23:30:29.750Z",
+          "currentPriceCents": 255,
+          "currentPriceEurCents": 255,
+          "referencePriceCents": 255,
+          "referencePriceEurCents": 255
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Deo roll-on Invisible, 50 ml",
+          "url": "https://www.dm.hu/p/d/3124884/alverde-naturkosmetik-deo-roll-on-invisible",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:45.278Z",
+          "lastSeenAt": "2026-12-08T23:30:32.977Z",
+          "currentPriceCents": 59900,
+          "currentPriceEurCents": 163,
+          "referencePriceCents": 59900,
+          "referencePriceEurCents": 163
         }
       ]
     }

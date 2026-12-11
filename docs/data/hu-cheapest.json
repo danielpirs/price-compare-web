@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-10T20:40:27.497Z",
+  "generatedAt": "2026-12-11T21:47:34.265Z",
   "fx": {
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-11",
     "rates": {
-      "USD": 1.0855,
-      "JPY": 174.98,
-      "CZK": 24.474,
-      "DKK": 7.474,
-      "GBP": 0.83418,
-      "HUF": 367.63,
-      "PLN": 4.4595,
-      "RON": 5.3495,
-      "SEK": 11.2745,
-      "CHF": 0.9324,
+      "USD": 1.082,
+      "JPY": 174.42,
+      "CZK": 24.495,
+      "DKK": 7.4751,
+      "GBP": 0.83505,
+      "HUF": 368.43,
+      "PLN": 4.4675,
+      "RON": 5.3491,
+      "SEK": 11.2785,
+      "CHF": 0.9297,
       "ISK": 136.8,
-      "NOK": 10.648,
-      "TRY": 55.4666,
-      "AUD": 1.6486,
-      "BRL": 6.2003,
-      "CAD": 1.553,
-      "CNY": 7.2427,
-      "HKD": 8.5007,
-      "IDR": 19954.1,
-      "ILS": 3.5635,
-      "INR": 100.7088,
-      "KRW": 1435.29,
-      "MXN": 21.5146,
-      "MYR": 4.5016,
-      "NZD": 2.0067,
-      "PHP": 69.532,
-      "SGD": 1.4035,
-      "THB": 36.766,
-      "ZAR": 18.9099
+      "NOK": 10.726,
+      "TRY": 55.4064,
+      "AUD": 1.6561,
+      "BRL": 6.2078,
+      "CAD": 1.5524,
+      "CNY": 7.2284,
+      "HKD": 8.4751,
+      "IDR": 19898.95,
+      "ILS": 3.5935,
+      "INR": 100.004,
+      "KRW": 1434.19,
+      "MXN": 21.5423,
+      "MYR": 4.5152,
+      "NZD": 2.0065,
+      "PHP": 69.292,
+      "SGD": 1.4024,
+      "THB": 36.745,
+      "ZAR": 18.9058
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -80,7 +80,7 @@
       "productId": 15502,
       "brand": "Balea",
       "isCountryExtreme": true,
-      "overallPercentDiff": 195.92,
+      "overallPercentDiff": 197.13,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -135,9 +135,9 @@
           "observedAt": "2026-09-01T12:30:04.184Z",
           "lastSeenAt": "2026-12-07T21:49:31.390Z",
           "currentPriceCents": 89900,
-          "currentPriceEurCents": 245,
+          "currentPriceEurCents": 244,
           "referencePriceCents": 89900,
-          "referencePriceEurCents": 245
+          "referencePriceEurCents": 244
         }
       ]
     },
@@ -224,7 +224,7 @@
       "productId": 5466,
       "brand": "Jordan",
       "isCountryExtreme": true,
-      "overallPercentDiff": 180.61,
+      "overallPercentDiff": 183.51,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -251,9 +251,9 @@
           "observedAt": "2026-09-01T12:30:01.877Z",
           "lastSeenAt": "2026-11-22T16:14:10.528Z",
           "currentPriceCents": 35900,
-          "currentPriceEurCents": 98,
+          "currentPriceEurCents": 97,
           "referencePriceCents": 35900,
-          "referencePriceEurCents": 98
+          "referencePriceEurCents": 97
         }
       ]
     },
@@ -402,57 +402,6 @@
       ]
     },
     {
-      "productId": 11188,
-      "brand": "Balea",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 171.6,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Kremasto-uljna kupka Sweet Cherry Moment, 500 ml",
-          "url": "https://www.dm.hr/p/d/3090762/balea-kremasto-uljna-kupka-sweet-cherry-moment",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:07.072Z",
-          "lastSeenAt": "2026-11-11T16:07:48.455Z",
-          "currentPriceCents": 215,
-          "currentPriceEurCents": 215,
-          "referencePriceCents": 215,
-          "referencePriceEurCents": 215
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Kremna kopel na oljni osnovi Sweet CHERRY MOMENT, 500 ml",
-          "url": "https://www.dm.si/p/d/3090762/balea-kremna-kopel-na-oljni-osnovi-sweet-cherry-moment",
-          "isPromo": false,
-          "observedAt": "2026-11-11T16:07:49.950Z",
-          "lastSeenAt": "2026-11-11T16:07:49.950Z",
-          "currentPriceCents": 220,
-          "currentPriceEurCents": 220,
-          "referencePriceCents": 220,
-          "referencePriceEurCents": 220
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Krémes-olajos habfürdő Sweet Cherry Moment, 500 ml",
-          "url": "https://www.dm.hu/p/d/3090762/balea-kremes-olajos-habfurdo-sweet-cherry-moment",
-          "isPromo": false,
-          "observedAt": "2026-10-12T17:51:40.619Z",
-          "lastSeenAt": "2026-11-11T16:08:03.442Z",
-          "currentPriceCents": 29900,
-          "currentPriceEurCents": 81,
-          "referencePriceCents": 29900,
-          "referencePriceEurCents": 81
-        }
-      ]
-    },
-    {
       "productId": 65216,
       "brand": "SEINZ.",
       "isCountryExtreme": true,
@@ -586,7 +535,7 @@
       "productId": 11017,
       "brand": "Aquafresh",
       "isCountryExtreme": true,
-      "overallPercentDiff": 157.35,
+      "overallPercentDiff": 159.26,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -613,9 +562,9 @@
           "observedAt": "2026-09-01T12:32:49.604Z",
           "lastSeenAt": "2026-11-17T13:18:12.228Z",
           "currentPriceCents": 49900,
-          "currentPriceEurCents": 136,
+          "currentPriceEurCents": 135,
           "referencePriceCents": 49900,
-          "referencePriceEurCents": 136
+          "referencePriceEurCents": 135
         }
       ]
     },
@@ -623,7 +572,7 @@
       "productId": 7970,
       "brand": "Gillette Venus",
       "isCountryExtreme": true,
-      "overallPercentDiff": 155.6,
+      "overallPercentDiff": 156.55,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -664,9 +613,9 @@
           "observedAt": "2026-09-01T12:30:13.724Z",
           "lastSeenAt": "2026-12-08T23:30:34.393Z",
           "currentPriceCents": 196900,
-          "currentPriceEurCents": 536,
+          "currentPriceEurCents": 534,
           "referencePriceCents": 196900,
-          "referencePriceEurCents": 536
+          "referencePriceEurCents": 534
         }
       ]
     },
@@ -674,7 +623,7 @@
       "productId": 4236,
       "brand": "LANGHAARMÄDCHEN",
       "isCountryExtreme": true,
-      "overallPercentDiff": 152.55,
+      "overallPercentDiff": 153.85,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -715,9 +664,9 @@
           "observedAt": "2026-09-01T12:30:07.326Z",
           "lastSeenAt": "2026-12-02T13:50:46.812Z",
           "currentPriceCents": 71900,
-          "currentPriceEurCents": 196,
+          "currentPriceEurCents": 195,
           "referencePriceCents": 71900,
-          "referencePriceEurCents": 196
+          "referencePriceEurCents": 195
         }
       ]
     },
@@ -783,57 +732,6 @@
           "currentPriceEurCents": 206,
           "referencePriceCents": 75900,
           "referencePriceEurCents": 206
-        }
-      ]
-    },
-    {
-      "productId": 11106,
-      "brand": "Jordan",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 147.9,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Pasta za zube Junior, 6 – 12 god., više vrsta, 50 ml",
-          "url": "https://www.dm.hr/p/d/2158438/jordan-pasta-za-zube-junior-6-12-god-vise-vrsta",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:05.887Z",
-          "lastSeenAt": "2026-11-11T16:07:46.721Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Zobna krema za otroke 6-12 let, 50 ml",
-          "url": "https://www.dm.si/p/d/2158438/jordan-zobna-krema-za-otroke-6-12-let",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:19.593Z",
-          "lastSeenAt": "2026-11-11T16:07:49.950Z",
-          "currentPriceCents": 285,
-          "currentPriceEurCents": 285,
-          "referencePriceCents": 285,
-          "referencePriceEurCents": 285
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Fogkrém junior 6 éves kortól, 50 ml",
-          "url": "https://www.dm.hu/p/d/2158438/jordan-fogkrem-junior-6-eves-kortol",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:35.474Z",
-          "lastSeenAt": "2026-11-11T16:08:07.127Z",
-          "currentPriceCents": 43900,
-          "currentPriceEurCents": 119,
-          "referencePriceCents": 43900,
-          "referencePriceEurCents": 119
         }
       ]
     },
@@ -926,10 +824,89 @@
       ]
     },
     {
+      "productId": 4514,
+      "brand": "ebelin",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 145.37,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Pinzette gekrümmt, 1 St",
+          "url": "https://www.dm.at/p/d/1345151/ebelin-pinzette-gekruemmt",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:43:38.329Z",
+          "lastSeenAt": "2026-11-14T11:25:49.530Z",
+          "currentPriceCents": 265,
+          "currentPriceEurCents": 265,
+          "referencePriceCents": 265,
+          "referencePriceEurCents": 265
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Pinceta od nehrđajućeg čelika, 1 kom.",
+          "url": "https://www.dm.hr/p/d/1345151/ebelin-pinceta-od-nehr-ajuceg-celika",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:41.759Z",
+          "lastSeenAt": "2026-11-14T11:25:45.850Z",
+          "currentPriceCents": 265,
+          "currentPriceEurCents": 265,
+          "referencePriceCents": 265,
+          "referencePriceEurCents": 265
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Pinceta z ukrivljeno konico, 1 kos",
+          "url": "https://www.dm.si/p/d/1345151/ebelin-pinceta-z-ukrivljeno-konico",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:01.846Z",
+          "lastSeenAt": "2026-11-14T11:25:44.387Z",
+          "currentPriceCents": 245,
+          "currentPriceEurCents": 245,
+          "referencePriceCents": 245,
+          "referencePriceEurCents": 245
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Pinzette gekrümmt, 1 St",
+          "url": "https://www.dm.de/p/d/1345151/ebelin-pinzette-gekruemmt",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:48.279Z",
+          "lastSeenAt": "2026-11-14T11:25:58.291Z",
+          "currentPriceCents": 225,
+          "currentPriceEurCents": 225,
+          "referencePriceCents": 225,
+          "referencePriceEurCents": 225
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Szemöldökcsipesz, hajlított végű, 1 db",
+          "url": "https://www.dm.hu/p/d/1345151/ebelin-szemoldokcsipesz-hajlitott-vegu",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:41.384Z",
+          "lastSeenAt": "2026-11-14T11:26:01.094Z",
+          "currentPriceCents": 39900,
+          "currentPriceEurCents": 108,
+          "referencePriceCents": 39900,
+          "referencePriceEurCents": 108
+        }
+      ]
+    },
+    {
       "productId": 10884,
       "brand": "WILKINSON SWORD",
       "isCountryExtreme": true,
-      "overallPercentDiff": 143.83,
+      "overallPercentDiff": 145.34,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -970,9 +947,9 @@
           "observedAt": "2026-09-01T12:30:45.278Z",
           "lastSeenAt": "2026-11-29T13:18:55.086Z",
           "currentPriceCents": 59500,
-          "currentPriceEurCents": 162,
+          "currentPriceEurCents": 161,
           "referencePriceCents": 59500,
-          "referencePriceEurCents": 162
+          "referencePriceEurCents": 161
         }
       ]
     },
@@ -1191,85 +1168,6 @@
           "currentPriceEurCents": 76,
           "referencePriceCents": 27900,
           "referencePriceEurCents": 76
-        }
-      ]
-    },
-    {
-      "productId": 4514,
-      "brand": "ebelin",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 143.12,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Pinzette gekrümmt, 1 St",
-          "url": "https://www.dm.at/p/d/1345151/ebelin-pinzette-gekruemmt",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:43:38.329Z",
-          "lastSeenAt": "2026-11-14T11:25:49.530Z",
-          "currentPriceCents": 265,
-          "currentPriceEurCents": 265,
-          "referencePriceCents": 265,
-          "referencePriceEurCents": 265
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Pinceta od nehrđajućeg čelika, 1 kom.",
-          "url": "https://www.dm.hr/p/d/1345151/ebelin-pinceta-od-nehr-ajuceg-celika",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:41.759Z",
-          "lastSeenAt": "2026-11-14T11:25:45.850Z",
-          "currentPriceCents": 265,
-          "currentPriceEurCents": 265,
-          "referencePriceCents": 265,
-          "referencePriceEurCents": 265
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Pinceta z ukrivljeno konico, 1 kos",
-          "url": "https://www.dm.si/p/d/1345151/ebelin-pinceta-z-ukrivljeno-konico",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:01.846Z",
-          "lastSeenAt": "2026-11-14T11:25:44.387Z",
-          "currentPriceCents": 245,
-          "currentPriceEurCents": 245,
-          "referencePriceCents": 245,
-          "referencePriceEurCents": 245
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Pinzette gekrümmt, 1 St",
-          "url": "https://www.dm.de/p/d/1345151/ebelin-pinzette-gekruemmt",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:48.279Z",
-          "lastSeenAt": "2026-11-14T11:25:58.291Z",
-          "currentPriceCents": 225,
-          "currentPriceEurCents": 225,
-          "referencePriceCents": 225,
-          "referencePriceEurCents": 225
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Szemöldökcsipesz, hajlított végű, 1 db",
-          "url": "https://www.dm.hu/p/d/1345151/ebelin-szemoldokcsipesz-hajlitott-vegu",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:41.384Z",
-          "lastSeenAt": "2026-11-14T11:26:01.094Z",
-          "currentPriceCents": 39900,
-          "currentPriceEurCents": 109,
-          "referencePriceCents": 39900,
-          "referencePriceEurCents": 109
         }
       ]
     },
@@ -1511,6 +1409,43 @@
       ]
     },
     {
+      "productId": 17313,
+      "brand": "Gillette Venus",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 134.29,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Damski brivnik za enkratno uporabo Extra Comfort..., 3 kos",
+          "url": "https://www.dm.si/p/d/2105007/gillette-venus-damski-brivnik-za-enkratno-uporabo-extra-comfort-sensitive",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:11.741Z",
+          "lastSeenAt": "2026-12-05T17:09:33.850Z",
+          "currentPriceCents": 895,
+          "currentPriceEurCents": 895,
+          "referencePriceCents": 895,
+          "referencePriceEurCents": 895
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Sensitive női eldobható borotva, 3 db",
+          "url": "https://www.dm.hu/p/d/2105007/gillette-venus-sensitive-noi-eldobhato-borotva",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:11.497Z",
+          "lastSeenAt": "2026-12-05T17:09:54.356Z",
+          "currentPriceCents": 140900,
+          "currentPriceEurCents": 382,
+          "referencePriceCents": 140900,
+          "referencePriceEurCents": 382
+        }
+      ]
+    },
+    {
       "productId": 7223,
       "brand": "Denkmit",
       "isCountryExtreme": true,
@@ -1669,43 +1604,6 @@
       ]
     },
     {
-      "productId": 17313,
-      "brand": "Gillette Venus",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 133.68,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Damski brivnik za enkratno uporabo Extra Comfort..., 3 kos",
-          "url": "https://www.dm.si/p/d/2105007/gillette-venus-damski-brivnik-za-enkratno-uporabo-extra-comfort-sensitive",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:11.741Z",
-          "lastSeenAt": "2026-12-05T17:09:33.850Z",
-          "currentPriceCents": 895,
-          "currentPriceEurCents": 895,
-          "referencePriceCents": 895,
-          "referencePriceEurCents": 895
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Sensitive női eldobható borotva, 3 db",
-          "url": "https://www.dm.hu/p/d/2105007/gillette-venus-sensitive-noi-eldobhato-borotva",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:11.497Z",
-          "lastSeenAt": "2026-12-05T17:09:54.356Z",
-          "currentPriceCents": 140900,
-          "currentPriceEurCents": 383,
-          "referencePriceCents": 140900,
-          "referencePriceEurCents": 383
-        }
-      ]
-    },
-    {
       "productId": 1210,
       "brand": "Balea med",
       "isCountryExtreme": true,
@@ -1832,6 +1730,150 @@
           "currentPriceEurCents": 353,
           "referencePriceCents": 129900,
           "referencePriceEurCents": 353
+        }
+      ]
+    },
+    {
+      "productId": 3575,
+      "brand": "Visiomax",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 126.32,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Kapljice za oči s hialuronsko kislino 0,1 %, 15 ml",
+          "url": "https://www.dm.si/p/d/1314957/visiomax-kapljice-za-oci-s-hialuronsko-kislino-0-1",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:06:53.717Z",
+          "lastSeenAt": "2026-11-18T17:13:03.181Z",
+          "currentPriceCents": 545,
+          "currentPriceEurCents": 545,
+          "referencePriceCents": 545,
+          "referencePriceEurCents": 545
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Augentropfen mit Hyaluron, 15 ml",
+          "url": "https://www.dm.at/p/d/1314957/visiomax-augentropfen-mit-hyaluron",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:14.610Z",
+          "lastSeenAt": "2026-11-18T17:13:11.432Z",
+          "currentPriceCents": 625,
+          "currentPriceEurCents": 625,
+          "referencePriceCents": 625,
+          "referencePriceEurCents": 625
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Augentropfen mit 0,1% Hyaluron, 15 ml",
+          "url": "https://www.dm.de/p/d/1314957/visiomax-augentropfen-mit-0-1-prozent-hyaluron",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:21.148Z",
+          "lastSeenAt": "2026-11-18T17:13:17.468Z",
+          "currentPriceCents": 645,
+          "currentPriceEurCents": 645,
+          "referencePriceCents": 645,
+          "referencePriceEurCents": 645
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Szemcsepp 0,1% hialuronsavval, 15 ml",
+          "url": "https://www.dm.hu/p/d/1314957/visiomax-szemcsepp-0-1-hialuronsavval",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:07.326Z",
+          "lastSeenAt": "2026-11-18T17:13:25.550Z",
+          "currentPriceCents": 104900,
+          "currentPriceEurCents": 285,
+          "referencePriceCents": 104900,
+          "referencePriceEurCents": 285
+        }
+      ]
+    },
+    {
+      "productId": 2245,
+      "brand": "Dontodent PRO+",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 125.41,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Četkica za zube – soft, više vrsta, 2 kom.",
+          "url": "https://www.dm.hr/p/d/3042915/dontodent-pro-cetkica-za-zube-soft-vise-vrsta",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:57:35.873Z",
+          "lastSeenAt": "2026-11-16T18:28:45.899Z",
+          "currentPriceCents": 275,
+          "currentPriceEurCents": 275,
+          "referencePriceCents": 275,
+          "referencePriceEurCents": 275
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Zobna ščetka za krepitev in zaščito dlesni PRO+,..., 2 kos",
+          "url": "https://www.dm.si/p/d/3042915/dontodent-pro-zobna-scetka-za-krepitev-in-zascito-dlesni-pro-soft-vec-razlicic",
+          "isPromo": false,
+          "observedAt": "2026-08-30T21:47:45.469Z",
+          "lastSeenAt": "2026-11-16T18:28:44.569Z",
+          "currentPriceCents": 230,
+          "currentPriceEurCents": 230,
+          "referencePriceCents": 230,
+          "referencePriceEurCents": 230
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Zahnbürste Pro+ Sensitive Complete Care weich..., 2 St",
+          "url": "https://www.dm.at/p/d/3042915/dontodent-pro-zahnbuerste-pro-sensitive-complete-care-weich-sortiert",
+          "isPromo": false,
+          "observedAt": "2026-08-30T21:47:47.920Z",
+          "lastSeenAt": "2026-11-16T18:28:51.701Z",
+          "currentPriceCents": 245,
+          "currentPriceEurCents": 245,
+          "referencePriceCents": 245,
+          "referencePriceEurCents": 245
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Zahnbürste PRO+ Zahnfleischschutz & Stärkung weich, 2 St",
+          "url": "https://www.dm.de/p/d/3042915/dontodent-pro-zahnbuerste-pro-zahnfleischschutz-und-staerkung-weich",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:11.101Z",
+          "lastSeenAt": "2026-11-16T18:28:57.667Z",
+          "currentPriceCents": 245,
+          "currentPriceEurCents": 245,
+          "referencePriceCents": 245,
+          "referencePriceEurCents": 245
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Ínyvédő és erősítő fogkefe PRO+, puha, többféle, 2 db",
+          "url": "https://www.dm.hu/p/d/3042915/dontodent-pro-inyvedo-es-erosito-fogkefe-pro-puha-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-11-16T18:29:01.872Z",
+          "lastSeenAt": "2026-11-16T18:29:01.872Z",
+          "currentPriceCents": 44900,
+          "currentPriceEurCents": 122,
+          "referencePriceCents": 44900,
+          "referencePriceEurCents": 122
         }
       ]
     }
