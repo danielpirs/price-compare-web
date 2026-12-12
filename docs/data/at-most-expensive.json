@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:47:34.265Z",
+  "generatedAt": "2026-12-12T20:30:13.879Z",
   "fx": {
     "asOf": "2026-12-11",
     "rates": {
@@ -101,57 +101,6 @@
           "currentPriceEurCents": 190,
           "referencePriceCents": 69900,
           "referencePriceEurCents": 190
-        }
-      ]
-    },
-    {
-      "productId": 25199,
-      "brand": "Paradies",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 292.31,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Baterija CR 2025, 3 V, 2 kos",
-          "url": "https://www.dm.si/p/d/2979016/paradies-baterija-cr-2025-3-v",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:28.786Z",
-          "lastSeenAt": "2026-11-12T16:46:37.945Z",
-          "currentPriceCents": 135,
-          "currentPriceEurCents": 135,
-          "referencePriceCents": 135,
-          "referencePriceEurCents": 135
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Batterie Knopfzelle CR 2025, 2 St",
-          "url": "https://www.dm.at/p/d/2979016/paradies-batterie-knopfzelle-cr-2025",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:37:56.104Z",
-          "lastSeenAt": "2026-11-12T16:46:47.722Z",
-          "currentPriceCents": 255,
-          "currentPriceEurCents": 255,
-          "referencePriceCents": 255,
-          "referencePriceEurCents": 255
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Batterien Lithium Knopfzelle CR 2025, 2 St",
-          "url": "https://www.dm.de/p/d/2979016/paradies-batterien-lithium-knopfzelle-cr-2025",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:44:29.975Z",
-          "lastSeenAt": "2026-11-12T16:46:55.883Z",
-          "currentPriceCents": 65,
-          "currentPriceEurCents": 65,
-          "referencePriceCents": 65,
-          "referencePriceEurCents": 65
         }
       ]
     },
@@ -1634,6 +1583,43 @@
           "lastSeenAt": "2026-12-04T10:15:06.015Z",
           "currentPriceCents": 45,
           "currentPriceEurCents": 45,
+          "referencePriceCents": 60,
+          "referencePriceEurCents": 60
+        }
+      ]
+    },
+    {
+      "productId": 27836,
+      "brand": "Schaebens",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 141.67,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Gesichtsmaske Totes Meer Schlamm, 15 ml",
+          "url": "https://www.dm.at/p/d/1076543/schaebens-gesichtsmaske-totes-meer-schlamm",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:06.799Z",
+          "lastSeenAt": "2026-12-06T13:23:44.114Z",
+          "currentPriceCents": 145,
+          "currentPriceEurCents": 145,
+          "referencePriceCents": 145,
+          "referencePriceEurCents": 145
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Gesichtsmaske Totes Meer Schlamm, 15 ml",
+          "url": "https://www.dm.de/p/d/1076543/schaebens-gesichtsmaske-totes-meer-schlamm",
+          "isPromo": false,
+          "observedAt": "2026-10-07T15:32:27.915Z",
+          "lastSeenAt": "2026-12-06T13:23:50.873Z",
+          "currentPriceCents": 60,
+          "currentPriceEurCents": 60,
           "referencePriceCents": 60,
           "referencePriceEurCents": 60
         }

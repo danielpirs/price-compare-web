@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:47:34.265Z",
+  "generatedAt": "2026-12-12T20:30:13.879Z",
   "fx": {
     "asOf": "2026-12-11",
     "rates": {
@@ -305,6 +305,85 @@
           "currentPriceEurCents": 353,
           "referencePriceCents": 129900,
           "referencePriceEurCents": 353
+        }
+      ]
+    },
+    {
+      "productId": 3296,
+      "brand": "alverde NATURKOSMETIK",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 170,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Maska za kosu 5u1 Nutri-Care, 20 ml",
+          "url": "https://www.dm.hr/p/d/1503242/alverde-naturkosmetik-maska-za-kosu-5u1-nutri-care",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:04:45.304Z",
+          "lastSeenAt": "2026-12-12T05:49:32.113Z",
+          "currentPriceCents": 50,
+          "currentPriceEurCents": 50,
+          "referencePriceCents": 50,
+          "referencePriceEurCents": 50
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "BB-negovalna maska za lase NUTRI-CARE z oljnim..., 20 ml",
+          "url": "https://www.dm.si/p/d/1503242/alverde-naturkosmetik-bb-negovalna-maska-za-lase-nutri-care-z-oljnim-kompleksom",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:18.489Z",
+          "lastSeenAt": "2026-12-12T05:49:28.308Z",
+          "currentPriceCents": 135,
+          "currentPriceEurCents": 135,
+          "referencePriceCents": 135,
+          "referencePriceEurCents": 135
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Haarmaske 5in1 BB Nutri-Care, 20 ml",
+          "url": "https://www.dm.at/p/d/1503242/alverde-naturkosmetik-haarmaske-5in1-bb-nutri-care",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:44.201Z",
+          "lastSeenAt": "2026-12-12T05:49:38.842Z",
+          "currentPriceCents": 125,
+          "currentPriceEurCents": 125,
+          "referencePriceCents": 125,
+          "referencePriceEurCents": 125
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Haarmaske 5in1 BB Nutri-Care, 20 ml",
+          "url": "https://www.dm.de/p/d/1503242/alverde-naturkosmetik-haarmaske-5in1-bb-nutri-care",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:43:11.842Z",
+          "lastSeenAt": "2026-12-12T05:49:42.807Z",
+          "currentPriceCents": 95,
+          "currentPriceEurCents": 95,
+          "referencePriceCents": 95,
+          "referencePriceEurCents": 95
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "BB hajpakolás Nutri-Care 5in1, 20 ml",
+          "url": "https://www.dm.hu/p/d/1503242/alverde-naturkosmetik-bb-hajpakolas-nutri-care-5in1",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:04.843Z",
+          "lastSeenAt": "2026-12-12T05:49:45.345Z",
+          "currentPriceCents": 29900,
+          "currentPriceEurCents": 81,
+          "referencePriceCents": 29900,
+          "referencePriceEurCents": 81
         }
       ]
     },
@@ -1178,43 +1257,6 @@
           "currentPriceEurCents": 81,
           "referencePriceCents": 29900,
           "referencePriceEurCents": 81
-        }
-      ]
-    },
-    {
-      "productId": 3477,
-      "brand": "Paradies",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 120.63,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Power Alkaline Micro AAA baterije, 8 kom.",
-          "url": "https://www.dm.hr/p/d/3059759/paradies-power-alkaline-micro-aaa-baterije",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:06:07.061Z",
-          "lastSeenAt": "2026-11-12T16:46:44.585Z",
-          "currentPriceCents": 160,
-          "currentPriceEurCents": 160,
-          "referencePriceCents": 160,
-          "referencePriceEurCents": 160
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Alkáli ceruzaelem AAA, LR 03 Micro, 1,5 V, 8 db",
-          "url": "https://www.dm.hu/p/d/3059759/paradies-alkali-ceruzaelem-aaa-lr-03-micro-1-5-v",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:47.738Z",
-          "lastSeenAt": "2026-11-12T16:47:03.782Z",
-          "currentPriceCents": 129900,
-          "currentPriceEurCents": 353,
-          "referencePriceCents": 129900,
-          "referencePriceEurCents": 353
         }
       ]
     },

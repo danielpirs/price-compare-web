@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:47:34.265Z",
+  "generatedAt": "2026-12-12T20:30:13.879Z",
   "fx": {
     "asOf": "2026-12-11",
     "rates": {
@@ -894,57 +894,6 @@
       ]
     },
     {
-      "productId": 29754,
-      "brand": "Profissimo",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 112.17,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Duftlichter Apfel-Zimt, 1 St",
-          "url": "https://www.dm.at/p/d/2969701/profissimo-duftlichter-apfel-zimt",
-          "isPromo": false,
-          "observedAt": "2026-09-13T13:17:58.300Z",
-          "lastSeenAt": "2026-11-12T16:46:50.084Z",
-          "currentPriceCents": 115,
-          "currentPriceEurCents": 115,
-          "referencePriceCents": 115,
-          "referencePriceEurCents": 115
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Duftlichter Apfel-Zimt, 18 St",
-          "url": "https://www.dm.de/p/d/2969701/profissimo-duftlichter-apfel-zimt",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:44.209Z",
-          "lastSeenAt": "2026-11-12T16:46:57.809Z",
-          "currentPriceCents": 195,
-          "currentPriceEurCents": 195,
-          "referencePriceCents": 195,
-          "referencePriceEurCents": 195
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Illatgyertya alma és fahéj illattal, 18 db",
-          "url": "https://www.dm.hu/p/d/2969701/profissimo-illatgyertya-alma-es-fahej-illattal",
-          "isPromo": false,
-          "observedAt": "2026-11-12T16:47:01.536Z",
-          "lastSeenAt": "2026-11-12T16:47:01.536Z",
-          "currentPriceCents": 89900,
-          "currentPriceEurCents": 244,
-          "referencePriceCents": 89900,
-          "referencePriceEurCents": 244
-        }
-      ]
-    },
-    {
       "productId": 4508,
       "brand": "babylove",
       "isCountryExtreme": true,
@@ -992,6 +941,85 @@
           "currentPriceEurCents": 265,
           "referencePriceCents": 265,
           "referencePriceEurCents": 265
+        }
+      ]
+    },
+    {
+      "productId": 3686,
+      "brand": "dmBio",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 110.4,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Kus-kus, 500 g",
+          "url": "https://www.dm.hr/p/d/1454942/dmbio-kus-kus",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:07:39.464Z",
+          "lastSeenAt": "2026-12-12T05:49:33.554Z",
+          "currentPriceCents": 175,
+          "currentPriceEurCents": 175,
+          "referencePriceCents": 175,
+          "referencePriceEurCents": 175
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Bio kuskus, 500 g",
+          "url": "https://www.dm.si/p/d/1454942/dmbio-bio-kuskus",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:03.751Z",
+          "lastSeenAt": "2026-12-12T05:49:30.826Z",
+          "currentPriceCents": 145,
+          "currentPriceEurCents": 145,
+          "referencePriceCents": 145,
+          "referencePriceEurCents": 145
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Couscous, 500 g",
+          "url": "https://www.dm.at/p/d/1454942/dmbio-couscous",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:41.260Z",
+          "lastSeenAt": "2026-12-12T05:49:38.842Z",
+          "currentPriceCents": 125,
+          "currentPriceEurCents": 125,
+          "referencePriceCents": 125,
+          "referencePriceEurCents": 125
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Couscous, 500 g",
+          "url": "https://www.dm.de/p/d/1454942/dmbio-couscous",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:43:27.891Z",
+          "lastSeenAt": "2026-12-12T05:49:41.451Z",
+          "currentPriceCents": 125,
+          "currentPriceEurCents": 125,
+          "referencePriceCents": 125,
+          "referencePriceEurCents": 125
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Bio kuszkusz, 500 g",
+          "url": "https://www.dm.hu/p/d/1454942/dmbio-bio-kuszkusz",
+          "isPromo": false,
+          "observedAt": "2026-11-11T16:08:03.442Z",
+          "lastSeenAt": "2026-12-12T05:49:45.345Z",
+          "currentPriceCents": 96900,
+          "currentPriceEurCents": 263,
+          "referencePriceCents": 96900,
+          "referencePriceEurCents": 263
         }
       ]
     },
