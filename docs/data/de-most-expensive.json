@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-13T19:46:30.168Z",
+  "generatedAt": "2026-12-14T22:07:03.645Z",
   "fx": {
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-14",
     "rates": {
-      "USD": 1.082,
-      "JPY": 174.42,
-      "CZK": 24.495,
-      "DKK": 7.4751,
-      "GBP": 0.83505,
-      "HUF": 368.43,
-      "PLN": 4.4675,
-      "RON": 5.3491,
-      "SEK": 11.2785,
-      "CHF": 0.9297,
+      "USD": 1.0754,
+      "JPY": 174.07,
+      "CZK": 24.515,
+      "DKK": 7.4754,
+      "GBP": 0.83538,
+      "HUF": 368.15,
+      "PLN": 4.4663,
+      "RON": 5.3487,
+      "SEK": 11.2915,
+      "CHF": 0.9306,
       "ISK": 136.8,
-      "NOK": 10.726,
-      "TRY": 55.4064,
-      "AUD": 1.6561,
-      "BRL": 6.2078,
-      "CAD": 1.5524,
-      "CNY": 7.2284,
-      "HKD": 8.4751,
-      "IDR": 19898.95,
-      "ILS": 3.5935,
-      "INR": 100.004,
-      "KRW": 1434.19,
-      "MXN": 21.5423,
-      "MYR": 4.5152,
-      "NZD": 2.0065,
-      "PHP": 69.292,
-      "SGD": 1.4024,
-      "THB": 36.745,
-      "ZAR": 18.9058
+      "NOK": 10.7695,
+      "TRY": 55.0944,
+      "AUD": 1.6583,
+      "BRL": 6.2002,
+      "CAD": 1.5507,
+      "CNY": 7.1966,
+      "HKD": 8.4236,
+      "IDR": 19806.18,
+      "ILS": 3.5726,
+      "INR": 99.145,
+      "KRW": 1425.31,
+      "MXN": 21.4352,
+      "MYR": 4.4887,
+      "NZD": 2.0043,
+      "PHP": 68.947,
+      "SGD": 1.3968,
+      "THB": 36.628,
+      "ZAR": 18.8983
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -325,9 +325,9 @@
           "observedAt": "2026-09-01T12:31:32.921Z",
           "lastSeenAt": "2026-12-05T17:09:54.356Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 298,
+          "currentPriceEurCents": 299,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 298
+          "referencePriceEurCents": 299
         }
       ]
     },
@@ -580,9 +580,9 @@
           "observedAt": "2026-09-01T12:31:46.773Z",
           "lastSeenAt": "2026-11-26T21:27:20.172Z",
           "currentPriceCents": 49900,
-          "currentPriceEurCents": 135,
+          "currentPriceEurCents": 136,
           "referencePriceCents": 49900,
-          "referencePriceEurCents": 135
+          "referencePriceEurCents": 136
         }
       ]
     },
@@ -666,43 +666,6 @@
       ]
     },
     {
-      "productId": 44030,
-      "brand": "Paradies",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 81.48,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Batterien Alkaline Knopfzelle LR 54, 3 St",
-          "url": "https://www.dm.de/p/d/3134543/paradies-batterien-alkaline-knopfzelle-lr-54",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:28.292Z",
-          "lastSeenAt": "2026-12-12T05:49:42.807Z",
-          "currentPriceCents": 245,
-          "currentPriceEurCents": 245,
-          "referencePriceCents": 245,
-          "referencePriceEurCents": 245
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Alkáli gombelem LR 54, 1,5 V, 3 db",
-          "url": "https://www.dm.hu/p/d/3134543/paradies-alkali-gombelem-lr-54-1-5-v",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:45.278Z",
-          "lastSeenAt": "2026-12-12T05:49:46.649Z",
-          "currentPriceCents": 49900,
-          "currentPriceEurCents": 135,
-          "referencePriceCents": 49900,
-          "referencePriceEurCents": 135
-        }
-      ]
-    },
-    {
       "productId": 43430,
       "brand": "SEINZ.",
       "isCountryExtreme": true,
@@ -750,6 +713,43 @@
           "currentPriceEurCents": 195,
           "referencePriceCents": 195,
           "referencePriceEurCents": 195
+        }
+      ]
+    },
+    {
+      "productId": 44030,
+      "brand": "Paradies",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 80.15,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Batterien Alkaline Knopfzelle LR 54, 3 St",
+          "url": "https://www.dm.de/p/d/3134543/paradies-batterien-alkaline-knopfzelle-lr-54",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:28.292Z",
+          "lastSeenAt": "2026-12-12T05:49:42.807Z",
+          "currentPriceCents": 245,
+          "currentPriceEurCents": 245,
+          "referencePriceCents": 245,
+          "referencePriceEurCents": 245
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Alkáli gombelem LR 54, 1,5 V, 3 db",
+          "url": "https://www.dm.hu/p/d/3134543/paradies-alkali-gombelem-lr-54-1-5-v",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:45.278Z",
+          "lastSeenAt": "2026-12-12T05:49:46.649Z",
+          "currentPriceCents": 49900,
+          "currentPriceEurCents": 136,
+          "referencePriceCents": 49900,
+          "referencePriceEurCents": 136
         }
       ]
     },
@@ -1104,7 +1104,7 @@
       "productId": 63914,
       "brand": "SauBär",
       "isCountryExtreme": true,
-      "overallPercentDiff": 63.04,
+      "overallPercentDiff": 62.34,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1145,9 +1145,9 @@
           "observedAt": "2026-11-24T19:29:23.149Z",
           "lastSeenAt": "2026-11-24T19:29:23.149Z",
           "currentPriceCents": 84900,
-          "currentPriceEurCents": 230,
+          "currentPriceEurCents": 231,
           "referencePriceCents": 84900,
-          "referencePriceEurCents": 230
+          "referencePriceEurCents": 231
         }
       ]
     },
