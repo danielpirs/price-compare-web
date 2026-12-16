@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-16T00:57:39.188Z",
+  "generatedAt": "2026-12-16T15:51:52.944Z",
   "fx": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "rates": {
-      "USD": 1.0733,
-      "JPY": 173.92,
-      "CZK": 24.494,
+      "USD": 1.0704,
+      "JPY": 173.42,
+      "CZK": 24.519,
       "DKK": 7.4758,
-      "GBP": 0.83685,
-      "HUF": 368.45,
-      "PLN": 4.4655,
-      "RON": 5.3463,
-      "SEK": 11.3465,
-      "CHF": 0.9321,
+      "GBP": 0.83885,
+      "HUF": 367.48,
+      "PLN": 4.4683,
+      "RON": 5.3471,
+      "SEK": 11.3685,
+      "CHF": 0.9326,
       "ISK": 136.6,
-      "NOK": 10.845,
-      "TRY": 55.0071,
-      "AUD": 1.6661,
-      "BRL": 6.2064,
-      "CAD": 1.549,
-      "CNY": 7.1896,
-      "HKD": 8.408,
-      "IDR": 19765.89,
-      "ILS": 3.6025,
-      "INR": 98.7385,
-      "KRW": 1439.89,
-      "MXN": 21.2325,
-      "MYR": 4.4864,
-      "NZD": 2.0054,
-      "PHP": 68.759,
-      "SGD": 1.3963,
-      "THB": 36.46,
-      "ZAR": 18.8728
+      "NOK": 10.8365,
+      "TRY": 54.8929,
+      "AUD": 1.6723,
+      "BRL": 6.1585,
+      "CAD": 1.5461,
+      "CNY": 7.1843,
+      "HKD": 8.3858,
+      "IDR": 19708.26,
+      "ILS": 3.6166,
+      "INR": 98.5785,
+      "KRW": 1446.65,
+      "MXN": 21.263,
+      "MYR": 4.4753,
+      "NZD": 2.0058,
+      "PHP": 68.544,
+      "SGD": 1.3944,
+      "THB": 36.383,
+      "ZAR": 18.9176
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -43,7 +43,7 @@
       "productId": 27011,
       "brand": "Frosch",
       "isCountryExtreme": true,
-      "overallPercentDiff": 194.24,
+      "overallPercentDiff": 195.25,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -84,9 +84,9 @@
           "observedAt": "2026-09-01T12:31:43.995Z",
           "lastSeenAt": "2026-12-04T10:15:12.899Z",
           "currentPriceCents": 319900,
-          "currentPriceEurCents": 868,
+          "currentPriceEurCents": 871,
           "referencePriceCents": 319900,
-          "referencePriceEurCents": 868
+          "referencePriceEurCents": 871
         }
       ]
     },
@@ -168,7 +168,7 @@
       "productId": 3432,
       "brand": "NIVEA",
       "isCountryExtreme": true,
-      "overallPercentDiff": 148,
+      "overallPercentDiff": 148.57,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -223,9 +223,9 @@
           "observedAt": "2026-09-01T12:32:49.604Z",
           "lastSeenAt": "2026-12-14T06:24:06.675Z",
           "currentPriceCents": 159900,
-          "currentPriceEurCents": 434,
+          "currentPriceEurCents": 435,
           "referencePriceCents": 159900,
-          "referencePriceEurCents": 434
+          "referencePriceEurCents": 435
         }
       ]
     },
@@ -391,7 +391,7 @@
       "productId": 540,
       "brand": "dmBio",
       "isCountryExtreme": true,
-      "overallPercentDiff": 122.56,
+      "overallPercentDiff": 123.08,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -460,9 +460,9 @@
           "observedAt": "2026-11-06T12:04:33.350Z",
           "lastSeenAt": "2026-12-06T13:23:53.983Z",
           "currentPriceCents": 159900,
-          "currentPriceEurCents": 434,
+          "currentPriceEurCents": 435,
           "referencePriceCents": 159900,
-          "referencePriceEurCents": 434
+          "referencePriceEurCents": 435
         }
       ]
     },
@@ -470,7 +470,7 @@
       "productId": 31378,
       "brand": "Frosch",
       "isCountryExtreme": true,
-      "overallPercentDiff": 121.63,
+      "overallPercentDiff": 122.04,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -511,9 +511,74 @@
           "observedAt": "2026-09-01T12:31:22.301Z",
           "lastSeenAt": "2026-11-17T13:18:12.228Z",
           "currentPriceCents": 199900,
-          "currentPriceEurCents": 543,
+          "currentPriceEurCents": 544,
           "referencePriceCents": 199900,
-          "referencePriceEurCents": 543
+          "referencePriceEurCents": 544
+        }
+      ]
+    },
+    {
+      "productId": 8539,
+      "brand": "Pampers Splashers",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 120,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Jednokratne pelene za kupanje vel. 3-4 (6-11 kg), 12 kom.",
+          "url": "https://www.dm.hr/p/d/1582118/pampers-splashers-jednokratne-pelene-za-kupanje-vel-3-4-6-11-kg",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:50.495Z",
+          "lastSeenAt": "2026-11-26T21:27:08.419Z",
+          "currentPriceCents": 795,
+          "currentPriceEurCents": 795,
+          "referencePriceCents": 795,
+          "referencePriceEurCents": 795
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Schwimmwindeln Splashers Gr.3-4 (6-11 kg), 12 St",
+          "url": "https://www.dm.at/p/d/1582118/pampers-splashers-schwimmwindeln-splashers-gr-3-4-6-11-kg",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:24.251Z",
+          "lastSeenAt": "2026-11-26T21:27:11.985Z",
+          "currentPriceCents": 445,
+          "currentPriceEurCents": 445,
+          "referencePriceCents": 445,
+          "referencePriceEurCents": 445
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Schwimmwindeln Gr. 3-4 (6-11 kg), 12 St",
+          "url": "https://www.dm.de/p/d/1582118/pampers-splashers-schwimmwindeln-gr-3-4-6-11-kg",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:48.945Z",
+          "lastSeenAt": "2026-11-26T21:27:15.399Z",
+          "currentPriceCents": 695,
+          "currentPriceEurCents": 695,
+          "referencePriceCents": 695,
+          "referencePriceEurCents": 695
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Úszópelenka midi 6-11 kg, 12 db",
+          "url": "https://www.dm.hu/p/d/1582118/pampers-splashers-uszopelenka-midi-6-11-kg",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:02.558Z",
+          "lastSeenAt": "2026-11-26T21:27:20.172Z",
+          "currentPriceCents": 359900,
+          "currentPriceEurCents": 979,
+          "referencePriceCents": 359900,
+          "referencePriceEurCents": 979
         }
       ]
     },
@@ -583,75 +648,10 @@
       ]
     },
     {
-      "productId": 8539,
-      "brand": "Pampers Splashers",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 119.55,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Jednokratne pelene za kupanje vel. 3-4 (6-11 kg), 12 kom.",
-          "url": "https://www.dm.hr/p/d/1582118/pampers-splashers-jednokratne-pelene-za-kupanje-vel-3-4-6-11-kg",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:50.495Z",
-          "lastSeenAt": "2026-11-26T21:27:08.419Z",
-          "currentPriceCents": 795,
-          "currentPriceEurCents": 795,
-          "referencePriceCents": 795,
-          "referencePriceEurCents": 795
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Schwimmwindeln Splashers Gr.3-4 (6-11 kg), 12 St",
-          "url": "https://www.dm.at/p/d/1582118/pampers-splashers-schwimmwindeln-splashers-gr-3-4-6-11-kg",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:24.251Z",
-          "lastSeenAt": "2026-11-26T21:27:11.985Z",
-          "currentPriceCents": 445,
-          "currentPriceEurCents": 445,
-          "referencePriceCents": 445,
-          "referencePriceEurCents": 445
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Schwimmwindeln Gr. 3-4 (6-11 kg), 12 St",
-          "url": "https://www.dm.de/p/d/1582118/pampers-splashers-schwimmwindeln-gr-3-4-6-11-kg",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:48.945Z",
-          "lastSeenAt": "2026-11-26T21:27:15.399Z",
-          "currentPriceCents": 695,
-          "currentPriceEurCents": 695,
-          "referencePriceCents": 695,
-          "referencePriceEurCents": 695
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Úszópelenka midi 6-11 kg, 12 db",
-          "url": "https://www.dm.hu/p/d/1582118/pampers-splashers-uszopelenka-midi-6-11-kg",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:02.558Z",
-          "lastSeenAt": "2026-11-26T21:27:20.172Z",
-          "currentPriceCents": 359900,
-          "currentPriceEurCents": 977,
-          "referencePriceCents": 359900,
-          "referencePriceEurCents": 977
-        }
-      ]
-    },
-    {
       "productId": 10708,
       "brand": "dmBio",
       "isCountryExtreme": true,
-      "overallPercentDiff": 118.33,
+      "overallPercentDiff": 118.89,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -692,9 +692,9 @@
           "observedAt": "2026-11-08T15:09:21.927Z",
           "lastSeenAt": "2026-12-08T23:30:32.977Z",
           "currentPriceCents": 144900,
-          "currentPriceEurCents": 393,
+          "currentPriceEurCents": 394,
           "referencePriceCents": 144900,
-          "referencePriceEurCents": 393
+          "referencePriceEurCents": 394
         }
       ]
     },
@@ -757,9 +757,9 @@
           "observedAt": "2026-09-01T12:32:09.419Z",
           "lastSeenAt": "2026-12-02T13:50:46.812Z",
           "currentPriceCents": 1999900,
-          "currentPriceEurCents": 5428,
+          "currentPriceEurCents": 5442,
           "referencePriceCents": 1999900,
-          "referencePriceEurCents": 5428
+          "referencePriceEurCents": 5442
         }
       ]
     },
@@ -767,7 +767,7 @@
       "productId": 11362,
       "brand": "MAX FACTOR",
       "isCountryExtreme": true,
-      "overallPercentDiff": 112.91,
+      "overallPercentDiff": 113.42,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -822,9 +822,60 @@
           "observedAt": "2026-09-01T12:31:26.625Z",
           "lastSeenAt": "2026-11-22T16:14:10.528Z",
           "currentPriceCents": 309900,
-          "currentPriceEurCents": 841,
+          "currentPriceEurCents": 843,
           "referencePriceCents": 309900,
-          "referencePriceEurCents": 841
+          "referencePriceEurCents": 843
+        }
+      ]
+    },
+    {
+      "productId": 29754,
+      "brand": "Profissimo",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 113.04,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Duftlichter Apfel-Zimt, 1 St",
+          "url": "https://www.dm.at/p/d/2969701/profissimo-duftlichter-apfel-zimt",
+          "isPromo": false,
+          "observedAt": "2026-09-13T13:17:58.300Z",
+          "lastSeenAt": "2026-12-13T00:01:43.022Z",
+          "currentPriceCents": 115,
+          "currentPriceEurCents": 115,
+          "referencePriceCents": 115,
+          "referencePriceEurCents": 115
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Duftlichter Apfel-Zimt, 18 St",
+          "url": "https://www.dm.de/p/d/2969701/profissimo-duftlichter-apfel-zimt",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:44.209Z",
+          "lastSeenAt": "2026-12-13T00:01:49.680Z",
+          "currentPriceCents": 195,
+          "currentPriceEurCents": 195,
+          "referencePriceCents": 195,
+          "referencePriceEurCents": 195
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Illatgyertya alma és fahéj illattal, 18 db",
+          "url": "https://www.dm.hu/p/d/2969701/profissimo-illatgyertya-alma-es-fahej-illattal",
+          "isPromo": false,
+          "observedAt": "2026-11-12T16:47:01.536Z",
+          "lastSeenAt": "2026-12-13T00:01:52.775Z",
+          "currentPriceCents": 89900,
+          "currentPriceEurCents": 245,
+          "referencePriceCents": 89900,
+          "referencePriceEurCents": 245
         }
       ]
     },
@@ -887,60 +938,9 @@
           "observedAt": "2026-10-26T15:09:43.287Z",
           "lastSeenAt": "2026-11-25T14:15:57.962Z",
           "currentPriceCents": 1299900,
-          "currentPriceEurCents": 3528,
+          "currentPriceEurCents": 3537,
           "referencePriceCents": 1299900,
-          "referencePriceEurCents": 3528
-        }
-      ]
-    },
-    {
-      "productId": 29754,
-      "brand": "Profissimo",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 112.17,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Duftlichter Apfel-Zimt, 1 St",
-          "url": "https://www.dm.at/p/d/2969701/profissimo-duftlichter-apfel-zimt",
-          "isPromo": false,
-          "observedAt": "2026-09-13T13:17:58.300Z",
-          "lastSeenAt": "2026-12-13T00:01:43.022Z",
-          "currentPriceCents": 115,
-          "currentPriceEurCents": 115,
-          "referencePriceCents": 115,
-          "referencePriceEurCents": 115
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Duftlichter Apfel-Zimt, 18 St",
-          "url": "https://www.dm.de/p/d/2969701/profissimo-duftlichter-apfel-zimt",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:44.209Z",
-          "lastSeenAt": "2026-12-13T00:01:49.680Z",
-          "currentPriceCents": 195,
-          "currentPriceEurCents": 195,
-          "referencePriceCents": 195,
-          "referencePriceEurCents": 195
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Illatgyertya alma és fahéj illattal, 18 db",
-          "url": "https://www.dm.hu/p/d/2969701/profissimo-illatgyertya-alma-es-fahej-illattal",
-          "isPromo": false,
-          "observedAt": "2026-11-12T16:47:01.536Z",
-          "lastSeenAt": "2026-12-13T00:01:52.775Z",
-          "currentPriceCents": 89900,
-          "currentPriceEurCents": 244,
-          "referencePriceCents": 89900,
-          "referencePriceEurCents": 244
+          "referencePriceEurCents": 3537
         }
       ]
     },
@@ -999,7 +999,7 @@
       "productId": 3686,
       "brand": "dmBio",
       "isCountryExtreme": true,
-      "overallPercentDiff": 110.4,
+      "overallPercentDiff": 111.2,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1068,9 +1068,9 @@
           "observedAt": "2026-11-11T16:08:03.442Z",
           "lastSeenAt": "2026-12-12T05:49:45.345Z",
           "currentPriceCents": 96900,
-          "currentPriceEurCents": 263,
+          "currentPriceEurCents": 264,
           "referencePriceCents": 96900,
-          "referencePriceEurCents": 263
+          "referencePriceEurCents": 264
         }
       ]
     },
@@ -1143,7 +1143,7 @@
       "productId": 68228,
       "brand": "Kneipp",
       "isCountryExtreme": true,
-      "overallPercentDiff": 106.08,
+      "overallPercentDiff": 106.58,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1170,9 +1170,60 @@
           "observedAt": "2026-12-14T06:24:05.416Z",
           "lastSeenAt": "2026-12-14T06:24:05.416Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 814,
+          "currentPriceEurCents": 816,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 814
+          "referencePriceEurCents": 816
+        }
+      ]
+    },
+    {
+      "productId": 28728,
+      "brand": "Calvin Klein",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 104.7,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Eau de Toilette ck be, 50 ml",
+          "url": "https://www.dm.at/p/d/1489431/calvin-klein-eau-de-toilette-ck-be",
+          "isPromo": false,
+          "observedAt": "2026-10-27T14:27:14.810Z",
+          "lastSeenAt": "2026-11-26T21:27:10.571Z",
+          "currentPriceCents": 1595,
+          "currentPriceEurCents": 1595,
+          "referencePriceCents": 1595,
+          "referencePriceEurCents": 1595
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "ck be Eau de Toilette, 50 ml",
+          "url": "https://www.dm.de/p/d/1489431/calvin-klein-ck-be-eau-de-toilette",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:37.315Z",
+          "lastSeenAt": "2026-11-26T21:27:16.593Z",
+          "currentPriceCents": 1995,
+          "currentPriceEurCents": 1995,
+          "referencePriceCents": 1995,
+          "referencePriceEurCents": 1995
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Uniszex EdT Be, 50 ml",
+          "url": "https://www.dm.hu/p/d/1489431/calvin-klein-uniszex-edt-be",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:22.301Z",
+          "lastSeenAt": "2026-11-26T21:27:19.013Z",
+          "currentPriceCents": 1199900,
+          "currentPriceEurCents": 3265,
+          "referencePriceCents": 1199900,
+          "referencePriceEurCents": 3265
         }
       ]
     },
@@ -1249,60 +1300,9 @@
           "observedAt": "2026-09-01T12:32:13.914Z",
           "lastSeenAt": "2026-12-07T21:49:32.850Z",
           "currentPriceCents": 1099900,
-          "currentPriceEurCents": 2985,
+          "currentPriceEurCents": 2993,
           "referencePriceCents": 1099900,
-          "referencePriceEurCents": 2985
-        }
-      ]
-    },
-    {
-      "productId": 28728,
-      "brand": "Calvin Klein",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 104.2,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Eau de Toilette ck be, 50 ml",
-          "url": "https://www.dm.at/p/d/1489431/calvin-klein-eau-de-toilette-ck-be",
-          "isPromo": false,
-          "observedAt": "2026-10-27T14:27:14.810Z",
-          "lastSeenAt": "2026-11-26T21:27:10.571Z",
-          "currentPriceCents": 1595,
-          "currentPriceEurCents": 1595,
-          "referencePriceCents": 1595,
-          "referencePriceEurCents": 1595
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "ck be Eau de Toilette, 50 ml",
-          "url": "https://www.dm.de/p/d/1489431/calvin-klein-ck-be-eau-de-toilette",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:37.315Z",
-          "lastSeenAt": "2026-11-26T21:27:16.593Z",
-          "currentPriceCents": 1995,
-          "currentPriceEurCents": 1995,
-          "referencePriceCents": 1995,
-          "referencePriceEurCents": 1995
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Uniszex EdT Be, 50 ml",
-          "url": "https://www.dm.hu/p/d/1489431/calvin-klein-uniszex-edt-be",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:22.301Z",
-          "lastSeenAt": "2026-11-26T21:27:19.013Z",
-          "currentPriceCents": 1199900,
-          "currentPriceEurCents": 3257,
-          "referencePriceCents": 1199900,
-          "referencePriceEurCents": 3257
+          "referencePriceEurCents": 2993
         }
       ]
     },
@@ -1439,9 +1439,9 @@
           "observedAt": "2026-09-01T12:31:32.921Z",
           "lastSeenAt": "2026-12-05T17:09:54.356Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 298,
+          "currentPriceEurCents": 299,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 298
+          "referencePriceEurCents": 299
         }
       ]
     },

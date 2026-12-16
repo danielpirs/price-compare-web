@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-16T00:57:39.188Z",
+  "generatedAt": "2026-12-16T15:51:52.944Z",
   "fx": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "rates": {
-      "USD": 1.0733,
-      "JPY": 173.92,
-      "CZK": 24.494,
+      "USD": 1.0704,
+      "JPY": 173.42,
+      "CZK": 24.519,
       "DKK": 7.4758,
-      "GBP": 0.83685,
-      "HUF": 368.45,
-      "PLN": 4.4655,
-      "RON": 5.3463,
-      "SEK": 11.3465,
-      "CHF": 0.9321,
+      "GBP": 0.83885,
+      "HUF": 367.48,
+      "PLN": 4.4683,
+      "RON": 5.3471,
+      "SEK": 11.3685,
+      "CHF": 0.9326,
       "ISK": 136.6,
-      "NOK": 10.845,
-      "TRY": 55.0071,
-      "AUD": 1.6661,
-      "BRL": 6.2064,
-      "CAD": 1.549,
-      "CNY": 7.1896,
-      "HKD": 8.408,
-      "IDR": 19765.89,
-      "ILS": 3.6025,
-      "INR": 98.7385,
-      "KRW": 1439.89,
-      "MXN": 21.2325,
-      "MYR": 4.4864,
-      "NZD": 2.0054,
-      "PHP": 68.759,
-      "SGD": 1.3963,
-      "THB": 36.46,
-      "ZAR": 18.8728
+      "NOK": 10.8365,
+      "TRY": 54.8929,
+      "AUD": 1.6723,
+      "BRL": 6.1585,
+      "CAD": 1.5461,
+      "CNY": 7.1843,
+      "HKD": 8.3858,
+      "IDR": 19708.26,
+      "ILS": 3.6166,
+      "INR": 98.5785,
+      "KRW": 1446.65,
+      "MXN": 21.263,
+      "MYR": 4.4753,
+      "NZD": 2.0058,
+      "PHP": 68.544,
+      "SGD": 1.3944,
+      "THB": 36.383,
+      "ZAR": 18.9176
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -39,6 +39,57 @@
   "countryCode": "SI",
   "kind": "most-expensive",
   "items": [
+    {
+      "productId": 24058,
+      "brand": "MAX FACTOR",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 210.14,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Svinčnik za obrvi 002 Hazel, 1 kos",
+          "url": "https://www.dm.si/p/d/1450321/max-factor-svincnik-za-obrvi-002-hazel",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:18.144Z",
+          "lastSeenAt": "2026-12-16T15:20:38.357Z",
+          "currentPriceCents": 1070,
+          "currentPriceEurCents": 1070,
+          "referencePriceCents": 1070,
+          "referencePriceEurCents": 1070
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Szemöldökceruza - Nr. 02 Hazel, 1 db",
+          "url": "https://www.dm.hu/p/d/1450321/max-factor-szemoldokceruza-nr-02-hazel",
+          "isPromo": false,
+          "observedAt": "2026-10-17T12:10:22.820Z",
+          "lastSeenAt": "2026-12-16T15:20:55.566Z",
+          "currentPriceCents": 299900,
+          "currentPriceEurCents": 816,
+          "referencePriceCents": 299900,
+          "referencePriceEurCents": 816
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Augenbrauenstift 002 Hazel, 1 g",
+          "url": "https://www.dm.de/p/d/1450321/max-factor-augenbrauenstift-002-hazel",
+          "isPromo": false,
+          "observedAt": "2026-12-16T15:20:47.771Z",
+          "lastSeenAt": "2026-12-16T15:20:47.771Z",
+          "currentPriceCents": 345,
+          "currentPriceEurCents": 345,
+          "referencePriceCents": 345,
+          "referencePriceEurCents": 345
+        }
+      ]
+    },
     {
       "productId": 17970,
       "brand": "Colgate",
@@ -200,9 +251,9 @@
           "observedAt": "2026-09-01T12:30:17.495Z",
           "lastSeenAt": "2026-11-27T21:11:52.608Z",
           "currentPriceCents": 89900,
-          "currentPriceEurCents": 244,
+          "currentPriceEurCents": 245,
           "referencePriceCents": 89900,
-          "referencePriceEurCents": 244
+          "referencePriceEurCents": 245
         }
       ]
     },
@@ -210,7 +261,7 @@
       "productId": 5466,
       "brand": "Jordan",
       "isCountryExtreme": true,
-      "overallPercentDiff": 183.51,
+      "overallPercentDiff": 180.61,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -237,9 +288,9 @@
           "observedAt": "2026-09-01T12:30:01.877Z",
           "lastSeenAt": "2026-11-22T16:14:10.528Z",
           "currentPriceCents": 35900,
-          "currentPriceEurCents": 97,
+          "currentPriceEurCents": 98,
           "referencePriceCents": 35900,
-          "referencePriceEurCents": 97
+          "referencePriceEurCents": 98
         }
       ]
     },
@@ -518,10 +569,75 @@
       ]
     },
     {
+      "productId": 6535,
+      "brand": "Denkmit",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 157.89,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Sol za odstranjevanje madežev, 500 g",
+          "url": "https://www.dm.si/p/d/1046013/denkmit-sol-za-odstranjevanje-madezev",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:21.479Z",
+          "lastSeenAt": "2026-12-16T03:41:58.176Z",
+          "currentPriceCents": 245,
+          "currentPriceEurCents": 245,
+          "referencePriceCents": 245,
+          "referencePriceEurCents": 245
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Fleckenentferner Salz Soda-Power, 500 g",
+          "url": "https://www.dm.at/p/d/1046013/denkmit-fleckenentferner-salz-soda-power",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:56.392Z",
+          "lastSeenAt": "2026-12-16T03:42:03.861Z",
+          "currentPriceCents": 155,
+          "currentPriceEurCents": 155,
+          "referencePriceCents": 155,
+          "referencePriceEurCents": 155
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Fleckenentferner Salz für Weiß- & Buntwäsche, 500 g",
+          "url": "https://www.dm.de/p/d/1046013/denkmit-fleckenentferner-salz-fuer-weiss-und-buntwaesche",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:19.091Z",
+          "lastSeenAt": "2026-12-16T03:42:11.602Z",
+          "currentPriceCents": 95,
+          "currentPriceEurCents": 95,
+          "referencePriceCents": 95,
+          "referencePriceEurCents": 95
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Folttisztító só, 500 g",
+          "url": "https://www.dm.hu/p/d/1046013/denkmit-folttisztito-so",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:09.419Z",
+          "lastSeenAt": "2026-12-16T03:42:08.433Z",
+          "currentPriceCents": 74900,
+          "currentPriceEurCents": 204,
+          "referencePriceCents": 74900,
+          "referencePriceEurCents": 204
+        }
+      ]
+    },
+    {
       "productId": 7970,
       "brand": "Gillette Venus",
       "isCountryExtreme": true,
-      "overallPercentDiff": 156.55,
+      "overallPercentDiff": 155.6,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -562,9 +678,9 @@
           "observedAt": "2026-09-01T12:30:13.724Z",
           "lastSeenAt": "2026-12-08T23:30:34.393Z",
           "currentPriceCents": 196900,
-          "currentPriceEurCents": 534,
+          "currentPriceEurCents": 536,
           "referencePriceCents": 196900,
-          "referencePriceEurCents": 534
+          "referencePriceEurCents": 536
         }
       ]
     },
@@ -572,7 +688,7 @@
       "productId": 7293,
       "brand": "BIC",
       "isCountryExtreme": true,
-      "overallPercentDiff": 152.43,
+      "overallPercentDiff": 151.21,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -627,9 +743,9 @@
           "observedAt": "2026-09-01T12:32:59.257Z",
           "lastSeenAt": "2026-11-29T13:18:55.086Z",
           "currentPriceCents": 75900,
-          "currentPriceEurCents": 206,
+          "currentPriceEurCents": 207,
           "referencePriceCents": 75900,
-          "referencePriceEurCents": 206
+          "referencePriceEurCents": 207
         }
       ]
     },
@@ -711,7 +827,7 @@
       "productId": 10884,
       "brand": "WILKINSON SWORD",
       "isCountryExtreme": true,
-      "overallPercentDiff": 145.34,
+      "overallPercentDiff": 143.83,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -752,9 +868,9 @@
           "observedAt": "2026-09-01T12:30:45.278Z",
           "lastSeenAt": "2026-11-29T13:18:55.086Z",
           "currentPriceCents": 59500,
-          "currentPriceEurCents": 161,
+          "currentPriceEurCents": 162,
           "referencePriceCents": 59500,
-          "referencePriceEurCents": 161
+          "referencePriceEurCents": 162
         }
       ]
     },
@@ -1077,9 +1193,9 @@
           "observedAt": "2026-10-19T15:34:35.501Z",
           "lastSeenAt": "2026-11-18T17:13:25.550Z",
           "currentPriceCents": 599900,
-          "currentPriceEurCents": 1628,
+          "currentPriceEurCents": 1632,
           "referencePriceCents": 599900,
-          "referencePriceEurCents": 1628
+          "referencePriceEurCents": 1632
         },
         {
           "countryCode": "SI",
@@ -1198,9 +1314,9 @@
           "observedAt": "2026-09-01T12:30:45.278Z",
           "lastSeenAt": "2026-11-18T17:13:27.543Z",
           "currentPriceCents": 119900,
-          "currentPriceEurCents": 325,
+          "currentPriceEurCents": 326,
           "referencePriceCents": 119900,
-          "referencePriceEurCents": 325
+          "referencePriceEurCents": 326
         }
       ]
     },
@@ -1242,10 +1358,47 @@
       ]
     },
     {
+      "productId": 6230,
+      "brand": "encian",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 135.48,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Vražja kandža krema, 250 ml",
+          "url": "https://www.dm.hr/p/d/2230926/encian-vrazja-kandza-krema",
+          "isPromo": false,
+          "observedAt": "2026-12-16T15:20:39.708Z",
+          "lastSeenAt": "2026-12-16T15:20:39.708Z",
+          "currentPriceCents": 310,
+          "currentPriceEurCents": 310,
+          "referencePriceCents": 310,
+          "referencePriceEurCents": 310
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Krema Vražji krempelj, 250 ml",
+          "url": "https://www.dm.si/p/d/2230926/encian-krema-vrazji-krempelj",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:19.947Z",
+          "lastSeenAt": "2026-12-16T15:20:38.357Z",
+          "currentPriceCents": 730,
+          "currentPriceEurCents": 730,
+          "referencePriceCents": 730,
+          "referencePriceEurCents": 730
+        }
+      ]
+    },
+    {
       "productId": 17313,
       "brand": "Gillette Venus",
       "isCountryExtreme": true,
-      "overallPercentDiff": 134.29,
+      "overallPercentDiff": 133.68,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1272,9 +1425,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-12-05T17:09:54.356Z",
           "currentPriceCents": 140900,
-          "currentPriceEurCents": 382,
+          "currentPriceEurCents": 383,
           "referencePriceCents": 140900,
-          "referencePriceEurCents": 382
+          "referencePriceEurCents": 383
         }
       ]
     },
@@ -1555,9 +1708,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-11-20T16:56:33.557Z",
           "currentPriceCents": 339900,
-          "currentPriceEurCents": 923,
+          "currentPriceEurCents": 925,
           "referencePriceCents": 339900,
-          "referencePriceEurCents": 923
+          "referencePriceEurCents": 925
         }
       ]
     },
@@ -1595,215 +1748,6 @@
           "currentPriceEurCents": 165,
           "referencePriceCents": 165,
           "referencePriceEurCents": 165
-        }
-      ]
-    },
-    {
-      "productId": 2041,
-      "brand": "Balea",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 121.74,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Depilacijska krema, 125 ml",
-          "url": "https://www.dm.si/p/d/3143412/balea-depilacijska-krema",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:56:11.756Z",
-          "lastSeenAt": "2026-12-13T00:01:32.557Z",
-          "currentPriceCents": 255,
-          "currentPriceEurCents": 255,
-          "referencePriceCents": 255,
-          "referencePriceEurCents": 255
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Enthaarungscreme, 125 ml",
-          "url": "https://www.dm.at/p/d/3143412/balea-enthaarungscreme",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:46.229Z",
-          "lastSeenAt": "2026-12-13T00:01:44.795Z",
-          "currentPriceCents": 165,
-          "currentPriceEurCents": 165,
-          "referencePriceCents": 165,
-          "referencePriceEurCents": 165
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Enthaarungscreme, 125 ml",
-          "url": "https://www.dm.de/p/d/3143412/balea-enthaarungscreme",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:20.964Z",
-          "lastSeenAt": "2026-12-13T00:01:48.111Z",
-          "currentPriceCents": 115,
-          "currentPriceEurCents": 115,
-          "referencePriceCents": 115,
-          "referencePriceEurCents": 115
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Szőrtelenítő krém, 125 ml",
-          "url": "https://www.dm.hu/p/d/3143412/balea-szortelenito-krem",
-          "isPromo": false,
-          "observedAt": "2026-09-13T13:18:19.823Z",
-          "lastSeenAt": "2026-12-13T00:01:52.775Z",
-          "currentPriceCents": 49900,
-          "currentPriceEurCents": 135,
-          "referencePriceCents": 49900,
-          "referencePriceEurCents": 135
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Krema za depilaciju, 125 ml",
-          "url": "https://www.dm.hr/p/d/3143412/balea-krema-za-depilaciju",
-          "isPromo": false,
-          "observedAt": "2026-12-13T00:01:36.884Z",
-          "lastSeenAt": "2026-12-13T00:01:36.884Z",
-          "currentPriceCents": 155,
-          "currentPriceEurCents": 155,
-          "referencePriceCents": 155,
-          "referencePriceEurCents": 155
-        }
-      ]
-    },
-    {
-      "productId": 3528,
-      "brand": "alverde NATURKOSMETIK",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 120.15,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Četkica za zube – Interdental, drvena, 1 kom.",
-          "url": "https://www.dm.hr/p/d/3097810/alverde-naturkosmetik-cetkica-za-zube-interdental-drvena",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:06:29.111Z",
-          "lastSeenAt": "2026-12-10T19:36:19.203Z",
-          "currentPriceCents": 235,
-          "currentPriceEurCents": 235,
-          "referencePriceCents": 235,
-          "referencePriceEurCents": 235
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Lesena zobna ščetka Interdental, 1 kos",
-          "url": "https://www.dm.si/p/d/3097810/alverde-naturkosmetik-lesena-zobna-scetka-interdental",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:41.458Z",
-          "lastSeenAt": "2026-12-10T19:36:26.026Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Zahnbürste Interdental aus Holz Pro Climate medium, 1 St",
-          "url": "https://www.dm.at/p/d/3097810/alverde-naturkosmetik-zahnbuerste-interdental-aus-holz-pro-climate-medium",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:52.153Z",
-          "lastSeenAt": "2026-12-10T19:36:30.257Z",
-          "currentPriceCents": 150,
-          "currentPriceEurCents": 150,
-          "referencePriceCents": 150,
-          "referencePriceEurCents": 150
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Interdental Zahnbürste hoch tief, medium, 1 St",
-          "url": "https://www.dm.de/p/d/3097810/alverde-naturkosmetik-interdental-zahnbuerste-hoch-tief-medium",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:20.165Z",
-          "lastSeenAt": "2026-12-10T19:36:31.207Z",
-          "currentPriceCents": 245,
-          "currentPriceEurCents": 245,
-          "referencePriceCents": 245,
-          "referencePriceEurCents": 245
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Fogköztisztító fa fogkefe, 1 db",
-          "url": "https://www.dm.hu/p/d/3097810/alverde-naturkosmetik-fogkoztisztito-fa-fogkefe",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:45.278Z",
-          "lastSeenAt": "2026-12-10T19:36:37.124Z",
-          "currentPriceCents": 49500,
-          "currentPriceEurCents": 134,
-          "referencePriceCents": 49500,
-          "referencePriceEurCents": 134
-        }
-      ]
-    },
-    {
-      "productId": 1569,
-      "brand": "atrix",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 120,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Zaščitna krema za roke, 150 ml",
-          "url": "https://www.dm.si/p/d/1026630/atrix-zascitna-krema-za-roke",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:53:07.321Z",
-          "lastSeenAt": "2026-11-26T21:27:05.310Z",
-          "currentPriceCents": 385,
-          "currentPriceEurCents": 385,
-          "referencePriceCents": 385,
-          "referencePriceEurCents": 385
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Intensive krema za ruke, 150 ml",
-          "url": "https://www.dm.hr/p/d/1026630/atrix-intensive-krema-za-ruke",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:03:27.910Z",
-          "lastSeenAt": "2026-11-26T21:27:06.647Z",
-          "currentPriceCents": 350,
-          "currentPriceEurCents": 350,
-          "referencePriceCents": 350,
-          "referencePriceEurCents": 350
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Handcreme trockene Haut, intensive in der Dose, 150 ml",
-          "url": "https://www.dm.de/p/d/1026630/atrix-handcreme-trockene-haut-intensive-in-der-dose",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:51.516Z",
-          "lastSeenAt": "2026-11-26T21:27:16.593Z",
-          "currentPriceCents": 175,
-          "currentPriceEurCents": 175,
-          "referencePriceCents": 175,
-          "referencePriceEurCents": 175
         }
       ]
     }
