@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-14T22:07:03.645Z",
+  "generatedAt": "2026-12-16T00:57:39.188Z",
   "fx": {
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-15",
     "rates": {
-      "USD": 1.0754,
-      "JPY": 174.07,
-      "CZK": 24.515,
-      "DKK": 7.4754,
-      "GBP": 0.83538,
-      "HUF": 368.15,
-      "PLN": 4.4663,
-      "RON": 5.3487,
-      "SEK": 11.2915,
-      "CHF": 0.9306,
-      "ISK": 136.8,
-      "NOK": 10.7695,
-      "TRY": 55.0944,
-      "AUD": 1.6583,
-      "BRL": 6.2002,
-      "CAD": 1.5507,
-      "CNY": 7.1966,
-      "HKD": 8.4236,
-      "IDR": 19806.18,
-      "ILS": 3.5726,
-      "INR": 99.145,
-      "KRW": 1425.31,
-      "MXN": 21.4352,
-      "MYR": 4.4887,
-      "NZD": 2.0043,
-      "PHP": 68.947,
-      "SGD": 1.3968,
-      "THB": 36.628,
-      "ZAR": 18.8983
+      "USD": 1.0733,
+      "JPY": 173.92,
+      "CZK": 24.494,
+      "DKK": 7.4758,
+      "GBP": 0.83685,
+      "HUF": 368.45,
+      "PLN": 4.4655,
+      "RON": 5.3463,
+      "SEK": 11.3465,
+      "CHF": 0.9321,
+      "ISK": 136.6,
+      "NOK": 10.845,
+      "TRY": 55.0071,
+      "AUD": 1.6661,
+      "BRL": 6.2064,
+      "CAD": 1.549,
+      "CNY": 7.1896,
+      "HKD": 8.408,
+      "IDR": 19765.89,
+      "ILS": 3.6025,
+      "INR": 98.7385,
+      "KRW": 1439.89,
+      "MXN": 21.2325,
+      "MYR": 4.4864,
+      "NZD": 2.0054,
+      "PHP": 68.759,
+      "SGD": 1.3963,
+      "THB": 36.46,
+      "ZAR": 18.8728
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -112,9 +112,9 @@
           "observedAt": "2026-10-18T12:36:09.737Z",
           "lastSeenAt": "2026-11-17T13:18:13.918Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 815,
+          "currentPriceEurCents": 814,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 815
+          "referencePriceEurCents": 814
         }
       ]
     },
@@ -280,7 +280,7 @@
       "productId": 11017,
       "brand": "Aquafresh",
       "isCountryExtreme": true,
-      "overallPercentDiff": 157.35,
+      "overallPercentDiff": 159.26,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -307,9 +307,9 @@
           "observedAt": "2026-09-01T12:32:49.604Z",
           "lastSeenAt": "2026-11-17T13:18:12.228Z",
           "currentPriceCents": 49900,
-          "currentPriceEurCents": 136,
+          "currentPriceEurCents": 135,
           "referencePriceCents": 49900,
-          "referencePriceEurCents": 136
+          "referencePriceEurCents": 135
         }
       ]
     },
@@ -1084,6 +1084,43 @@
       ]
     },
     {
+      "productId": 12425,
+      "brand": "Oral-B",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 120.38,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Pasta za zube Professional Sensitivity & Gum Calm, 75 ml",
+          "url": "https://www.dm.hr/p/d/3131848/oral-b-pasta-za-zube-professional-sensitivity-gum-calm",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:14.196Z",
+          "lastSeenAt": "2026-12-15T05:00:17.638Z",
+          "currentPriceCents": 465,
+          "currentPriceEurCents": 465,
+          "referencePriceCents": 465,
+          "referencePriceEurCents": 465
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Fogkrém Pro-expert Refreshing Clean, 75 ml",
+          "url": "https://www.dm.hu/p/d/3131848/oral-b-fogkrem-pro-expert-refreshing-clean",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:13.914Z",
+          "lastSeenAt": "2026-12-15T05:00:36.681Z",
+          "currentPriceCents": 77900,
+          "currentPriceEurCents": 211,
+          "referencePriceCents": 77900,
+          "referencePriceEurCents": 211
+        }
+      ]
+    },
+    {
       "productId": 5345,
       "brand": "dmBio",
       "isCountryExtreme": true,
@@ -1156,9 +1193,9 @@
           "observedAt": "2026-11-23T20:09:25.333Z",
           "lastSeenAt": "2026-11-23T20:09:25.333Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 299,
+          "currentPriceEurCents": 298,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 299
+          "referencePriceEurCents": 298
         }
       ]
     },
@@ -1288,85 +1325,6 @@
       ]
     },
     {
-      "productId": 5201,
-      "brand": "Balea PROFESSIONAL",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 109.22,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Šampon za kosu Plex Care, 250 ml",
-          "url": "https://www.dm.hr/p/d/1674700/balea-professional-sampon-za-kosu-plex-care",
-          "isPromo": false,
-          "observedAt": "2026-08-30T21:47:41.623Z",
-          "lastSeenAt": "2026-11-15T15:38:32.044Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Šampon za lase PLEX CARE, 250 ml",
-          "url": "https://www.dm.si/p/d/1674700/balea-professional-sampon-za-lase-plex-care",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:14.426Z",
-          "lastSeenAt": "2026-11-15T15:38:21.341Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Shampoo Plex Care, 250 ml",
-          "url": "https://www.dm.at/p/d/1674700/balea-professional-shampoo-plex-care",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:09.884Z",
-          "lastSeenAt": "2026-11-15T15:38:35.239Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Shampoo Plex Care, 250 ml",
-          "url": "https://www.dm.de/p/d/1674700/balea-professional-shampoo-plex-care",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:43:09.706Z",
-          "lastSeenAt": "2026-11-15T15:38:44.644Z",
-          "currentPriceCents": 195,
-          "currentPriceEurCents": 195,
-          "referencePriceCents": 195,
-          "referencePriceEurCents": 195
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Sampon Plex Care, kémiailag kezelt és sérült hajra, 250 ml",
-          "url": "https://www.dm.hu/p/d/1674700/balea-professional-sampon-plex-care-kemiailag-kezelt-es-serult-hajra",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:35.276Z",
-          "lastSeenAt": "2026-11-15T15:38:48.145Z",
-          "currentPriceCents": 51900,
-          "currentPriceEurCents": 141,
-          "referencePriceCents": 51900,
-          "referencePriceEurCents": 141
-        }
-      ]
-    },
-    {
       "productId": 2237,
       "brand": "Aquafresh",
       "isCountryExtreme": true,
@@ -1448,9 +1406,9 @@
           "observedAt": "2026-11-08T15:09:21.927Z",
           "lastSeenAt": "2026-12-08T23:30:32.977Z",
           "currentPriceCents": 42900,
-          "currentPriceEurCents": 117,
+          "currentPriceEurCents": 116,
           "referencePriceCents": 42900,
-          "referencePriceEurCents": 117
+          "referencePriceEurCents": 116
         },
         {
           "countryCode": "HR",
@@ -1622,6 +1580,43 @@
       ]
     },
     {
+      "productId": 7648,
+      "brand": "trend !t up",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 103.7,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Powder Blush rumenilo – 090 Purpur, 5 g",
+          "url": "https://www.dm.hr/p/d/3043238/trend-t-up-powder-blush-rumenilo-090-purpur",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:45.205Z",
+          "lastSeenAt": "2026-12-14T06:23:51.854Z",
+          "currentPriceCents": 275,
+          "currentPriceEurCents": 275,
+          "referencePriceCents": 275,
+          "referencePriceEurCents": 275
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Arcpirosító, 090 Purpur, 2 g",
+          "url": "https://www.dm.hu/p/d/3043238/trend-t-up-arcpirosito-090-purpur",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:55.609Z",
+          "lastSeenAt": "2026-12-14T06:24:05.416Z",
+          "currentPriceCents": 49900,
+          "currentPriceEurCents": 135,
+          "referencePriceCents": 49900,
+          "referencePriceEurCents": 135
+        }
+      ]
+    },
+    {
       "productId": 7199,
       "brand": "Weißer Riese",
       "isCountryExtreme": true,
@@ -1651,57 +1646,6 @@
           "isPromo": false,
           "observedAt": "2026-08-30T22:36:22.891Z",
           "lastSeenAt": "2026-12-02T13:50:36.341Z",
-          "currentPriceCents": 785,
-          "currentPriceEurCents": 785,
-          "referencePriceCents": 785,
-          "referencePriceEurCents": 785
-        }
-      ]
-    },
-    {
-      "productId": 7214,
-      "brand": "Weißer Riese",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 103.18,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Floral Sensation tekući deterdžent za rublje..., 2,25 l",
-          "url": "https://www.dm.hr/p/d/1895536/wei-er-riese-floral-sensation-tekuci-deterdzent-za-rublje-lotus-50-pranja",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:41.759Z",
-          "lastSeenAt": "2026-11-29T13:18:38.339Z",
-          "currentPriceCents": 1595,
-          "currentPriceEurCents": 1595,
-          "referencePriceCents": 1595,
-          "referencePriceEurCents": 1595
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Tekoči detergent za pranje perila Universal..., 50 pranj",
-          "url": "https://www.dm.si/p/d/1895536/wei-er-riese-tekoci-detergent-za-pranje-perila-universal-floral-sensation-lotus",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:27.343Z",
-          "lastSeenAt": "2026-11-29T13:18:36.695Z",
-          "currentPriceCents": 1295,
-          "currentPriceEurCents": 1295,
-          "referencePriceCents": 1295,
-          "referencePriceEurCents": 1295
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Universalwaschmittel Gel Aromatherapie Floral..., 50 Wl",
-          "url": "https://www.dm.at/p/d/1895536/weisser-riese-universalwaschmittel-gel-aromatherapie-floral-sensation",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:37:48.407Z",
-          "lastSeenAt": "2026-11-29T13:18:44.095Z",
           "currentPriceCents": 785,
           "currentPriceEurCents": 785,
           "referencePriceCents": 785,

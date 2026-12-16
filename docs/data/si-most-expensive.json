@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-14T22:07:03.645Z",
+  "generatedAt": "2026-12-16T00:57:39.188Z",
   "fx": {
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-15",
     "rates": {
-      "USD": 1.0754,
-      "JPY": 174.07,
-      "CZK": 24.515,
-      "DKK": 7.4754,
-      "GBP": 0.83538,
-      "HUF": 368.15,
-      "PLN": 4.4663,
-      "RON": 5.3487,
-      "SEK": 11.2915,
-      "CHF": 0.9306,
-      "ISK": 136.8,
-      "NOK": 10.7695,
-      "TRY": 55.0944,
-      "AUD": 1.6583,
-      "BRL": 6.2002,
-      "CAD": 1.5507,
-      "CNY": 7.1966,
-      "HKD": 8.4236,
-      "IDR": 19806.18,
-      "ILS": 3.5726,
-      "INR": 99.145,
-      "KRW": 1425.31,
-      "MXN": 21.4352,
-      "MYR": 4.4887,
-      "NZD": 2.0043,
-      "PHP": 68.947,
-      "SGD": 1.3968,
-      "THB": 36.628,
-      "ZAR": 18.8983
+      "USD": 1.0733,
+      "JPY": 173.92,
+      "CZK": 24.494,
+      "DKK": 7.4758,
+      "GBP": 0.83685,
+      "HUF": 368.45,
+      "PLN": 4.4655,
+      "RON": 5.3463,
+      "SEK": 11.3465,
+      "CHF": 0.9321,
+      "ISK": 136.6,
+      "NOK": 10.845,
+      "TRY": 55.0071,
+      "AUD": 1.6661,
+      "BRL": 6.2064,
+      "CAD": 1.549,
+      "CNY": 7.1896,
+      "HKD": 8.408,
+      "IDR": 19765.89,
+      "ILS": 3.6025,
+      "INR": 98.7385,
+      "KRW": 1439.89,
+      "MXN": 21.2325,
+      "MYR": 4.4864,
+      "NZD": 2.0054,
+      "PHP": 68.759,
+      "SGD": 1.3963,
+      "THB": 36.46,
+      "ZAR": 18.8728
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -210,7 +210,7 @@
       "productId": 5466,
       "brand": "Jordan",
       "isCountryExtreme": true,
-      "overallPercentDiff": 180.61,
+      "overallPercentDiff": 183.51,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -237,9 +237,9 @@
           "observedAt": "2026-09-01T12:30:01.877Z",
           "lastSeenAt": "2026-11-22T16:14:10.528Z",
           "currentPriceCents": 35900,
-          "currentPriceEurCents": 98,
+          "currentPriceEurCents": 97,
           "referencePriceCents": 35900,
-          "referencePriceEurCents": 98
+          "referencePriceEurCents": 97
         }
       ]
     },
@@ -518,89 +518,10 @@
       ]
     },
     {
-      "productId": 6535,
-      "brand": "Denkmit",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 157.89,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Sol za odstranjivanje mrlja, 500 g",
-          "url": "https://www.dm.hr/p/d/1046013/denkmit-sol-za-odstranjivanje-mrlja",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:38.262Z",
-          "lastSeenAt": "2026-11-15T15:38:32.044Z",
-          "currentPriceCents": 155,
-          "currentPriceEurCents": 155,
-          "referencePriceCents": 155,
-          "referencePriceEurCents": 155
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Sol za odstranjevanje madežev, 500 g",
-          "url": "https://www.dm.si/p/d/1046013/denkmit-sol-za-odstranjevanje-madezev",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:21.479Z",
-          "lastSeenAt": "2026-11-15T15:38:21.341Z",
-          "currentPriceCents": 245,
-          "currentPriceEurCents": 245,
-          "referencePriceCents": 245,
-          "referencePriceEurCents": 245
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Fleckenentferner Salz Soda-Power, 500 g",
-          "url": "https://www.dm.at/p/d/1046013/denkmit-fleckenentferner-salz-soda-power",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:56.392Z",
-          "lastSeenAt": "2026-11-15T15:38:35.239Z",
-          "currentPriceCents": 155,
-          "currentPriceEurCents": 155,
-          "referencePriceCents": 155,
-          "referencePriceEurCents": 155
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Fleckenentferner Salz für Weiß- & Buntwäsche, 500 g",
-          "url": "https://www.dm.de/p/d/1046013/denkmit-fleckenentferner-salz-fuer-weiss-und-buntwaesche",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:19.091Z",
-          "lastSeenAt": "2026-11-15T15:38:40.886Z",
-          "currentPriceCents": 95,
-          "currentPriceEurCents": 95,
-          "referencePriceCents": 95,
-          "referencePriceEurCents": 95
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Folttisztító só, 500 g",
-          "url": "https://www.dm.hu/p/d/1046013/denkmit-folttisztito-so",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:09.419Z",
-          "lastSeenAt": "2026-11-15T15:38:48.145Z",
-          "currentPriceCents": 74900,
-          "currentPriceEurCents": 203,
-          "referencePriceCents": 74900,
-          "referencePriceEurCents": 203
-        }
-      ]
-    },
-    {
       "productId": 7970,
       "brand": "Gillette Venus",
       "isCountryExtreme": true,
-      "overallPercentDiff": 156.07,
+      "overallPercentDiff": 156.55,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -641,9 +562,9 @@
           "observedAt": "2026-09-01T12:30:13.724Z",
           "lastSeenAt": "2026-12-08T23:30:34.393Z",
           "currentPriceCents": 196900,
-          "currentPriceEurCents": 535,
+          "currentPriceEurCents": 534,
           "referencePriceCents": 196900,
-          "referencePriceEurCents": 535
+          "referencePriceEurCents": 534
         }
       ]
     },
@@ -790,7 +711,7 @@
       "productId": 10884,
       "brand": "WILKINSON SWORD",
       "isCountryExtreme": true,
-      "overallPercentDiff": 143.83,
+      "overallPercentDiff": 145.34,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -831,9 +752,9 @@
           "observedAt": "2026-09-01T12:30:45.278Z",
           "lastSeenAt": "2026-11-29T13:18:55.086Z",
           "currentPriceCents": 59500,
-          "currentPriceEurCents": 162,
+          "currentPriceEurCents": 161,
           "referencePriceCents": 59500,
-          "referencePriceEurCents": 162
+          "referencePriceEurCents": 161
         }
       ]
     },
@@ -1156,9 +1077,9 @@
           "observedAt": "2026-10-19T15:34:35.501Z",
           "lastSeenAt": "2026-11-18T17:13:25.550Z",
           "currentPriceCents": 599900,
-          "currentPriceEurCents": 1629,
+          "currentPriceEurCents": 1628,
           "referencePriceCents": 599900,
-          "referencePriceEurCents": 1629
+          "referencePriceEurCents": 1628
         },
         {
           "countryCode": "SI",
@@ -1277,9 +1198,9 @@
           "observedAt": "2026-09-01T12:30:45.278Z",
           "lastSeenAt": "2026-11-18T17:13:27.543Z",
           "currentPriceCents": 119900,
-          "currentPriceEurCents": 326,
+          "currentPriceEurCents": 325,
           "referencePriceCents": 119900,
-          "referencePriceEurCents": 326
+          "referencePriceEurCents": 325
         }
       ]
     },
@@ -1324,7 +1245,7 @@
       "productId": 17313,
       "brand": "Gillette Venus",
       "isCountryExtreme": true,
-      "overallPercentDiff": 133.68,
+      "overallPercentDiff": 134.29,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1351,9 +1272,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-12-05T17:09:54.356Z",
           "currentPriceCents": 140900,
-          "currentPriceEurCents": 383,
+          "currentPriceEurCents": 382,
           "referencePriceCents": 140900,
-          "referencePriceEurCents": 383
+          "referencePriceEurCents": 382
         }
       ]
     },
@@ -1736,9 +1657,9 @@
           "observedAt": "2026-09-13T13:18:19.823Z",
           "lastSeenAt": "2026-12-13T00:01:52.775Z",
           "currentPriceCents": 49900,
-          "currentPriceEurCents": 136,
+          "currentPriceEurCents": 135,
           "referencePriceCents": 49900,
-          "referencePriceEurCents": 136
+          "referencePriceEurCents": 135
         },
         {
           "countryCode": "HR",
@@ -1832,6 +1753,57 @@
           "currentPriceEurCents": 134,
           "referencePriceCents": 49500,
           "referencePriceEurCents": 134
+        }
+      ]
+    },
+    {
+      "productId": 1569,
+      "brand": "atrix",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 120,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Zaščitna krema za roke, 150 ml",
+          "url": "https://www.dm.si/p/d/1026630/atrix-zascitna-krema-za-roke",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:53:07.321Z",
+          "lastSeenAt": "2026-11-26T21:27:05.310Z",
+          "currentPriceCents": 385,
+          "currentPriceEurCents": 385,
+          "referencePriceCents": 385,
+          "referencePriceEurCents": 385
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Intensive krema za ruke, 150 ml",
+          "url": "https://www.dm.hr/p/d/1026630/atrix-intensive-krema-za-ruke",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:03:27.910Z",
+          "lastSeenAt": "2026-11-26T21:27:06.647Z",
+          "currentPriceCents": 350,
+          "currentPriceEurCents": 350,
+          "referencePriceCents": 350,
+          "referencePriceEurCents": 350
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Handcreme trockene Haut, intensive in der Dose, 150 ml",
+          "url": "https://www.dm.de/p/d/1026630/atrix-handcreme-trockene-haut-intensive-in-der-dose",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:51.516Z",
+          "lastSeenAt": "2026-11-26T21:27:16.593Z",
+          "currentPriceCents": 175,
+          "currentPriceEurCents": 175,
+          "referencePriceCents": 175,
+          "referencePriceEurCents": 175
         }
       ]
     }

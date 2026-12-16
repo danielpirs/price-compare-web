@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-14T22:07:03.645Z",
+  "generatedAt": "2026-12-16T00:57:39.188Z",
   "fx": {
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-15",
     "rates": {
-      "USD": 1.0754,
-      "JPY": 174.07,
-      "CZK": 24.515,
-      "DKK": 7.4754,
-      "GBP": 0.83538,
-      "HUF": 368.15,
-      "PLN": 4.4663,
-      "RON": 5.3487,
-      "SEK": 11.2915,
-      "CHF": 0.9306,
-      "ISK": 136.8,
-      "NOK": 10.7695,
-      "TRY": 55.0944,
-      "AUD": 1.6583,
-      "BRL": 6.2002,
-      "CAD": 1.5507,
-      "CNY": 7.1966,
-      "HKD": 8.4236,
-      "IDR": 19806.18,
-      "ILS": 3.5726,
-      "INR": 99.145,
-      "KRW": 1425.31,
-      "MXN": 21.4352,
-      "MYR": 4.4887,
-      "NZD": 2.0043,
-      "PHP": 68.947,
-      "SGD": 1.3968,
-      "THB": 36.628,
-      "ZAR": 18.8983
+      "USD": 1.0733,
+      "JPY": 173.92,
+      "CZK": 24.494,
+      "DKK": 7.4758,
+      "GBP": 0.83685,
+      "HUF": 368.45,
+      "PLN": 4.4655,
+      "RON": 5.3463,
+      "SEK": 11.3465,
+      "CHF": 0.9321,
+      "ISK": 136.6,
+      "NOK": 10.845,
+      "TRY": 55.0071,
+      "AUD": 1.6661,
+      "BRL": 6.2064,
+      "CAD": 1.549,
+      "CNY": 7.1896,
+      "HKD": 8.408,
+      "IDR": 19765.89,
+      "ILS": 3.6025,
+      "INR": 98.7385,
+      "KRW": 1439.89,
+      "MXN": 21.2325,
+      "MYR": 4.4864,
+      "NZD": 2.0054,
+      "PHP": 68.759,
+      "SGD": 1.3963,
+      "THB": 36.46,
+      "ZAR": 18.8728
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -325,9 +325,9 @@
           "observedAt": "2026-09-01T12:31:32.921Z",
           "lastSeenAt": "2026-12-05T17:09:54.356Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 299,
+          "currentPriceEurCents": 298,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 299
+          "referencePriceEurCents": 298
         }
       ]
     },
@@ -580,9 +580,9 @@
           "observedAt": "2026-09-01T12:31:46.773Z",
           "lastSeenAt": "2026-11-26T21:27:20.172Z",
           "currentPriceCents": 49900,
-          "currentPriceEurCents": 136,
+          "currentPriceEurCents": 135,
           "referencePriceCents": 49900,
-          "referencePriceEurCents": 136
+          "referencePriceEurCents": 135
         }
       ]
     },
@@ -666,6 +666,43 @@
       ]
     },
     {
+      "productId": 44030,
+      "brand": "Paradies",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 81.48,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Batterien Alkaline Knopfzelle LR 54, 3 St",
+          "url": "https://www.dm.de/p/d/3134543/paradies-batterien-alkaline-knopfzelle-lr-54",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:28.292Z",
+          "lastSeenAt": "2026-12-12T05:49:42.807Z",
+          "currentPriceCents": 245,
+          "currentPriceEurCents": 245,
+          "referencePriceCents": 245,
+          "referencePriceEurCents": 245
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Alkáli gombelem LR 54, 1,5 V, 3 db",
+          "url": "https://www.dm.hu/p/d/3134543/paradies-alkali-gombelem-lr-54-1-5-v",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:45.278Z",
+          "lastSeenAt": "2026-12-12T05:49:46.649Z",
+          "currentPriceCents": 49900,
+          "currentPriceEurCents": 135,
+          "referencePriceCents": 49900,
+          "referencePriceEurCents": 135
+        }
+      ]
+    },
+    {
       "productId": 43430,
       "brand": "SEINZ.",
       "isCountryExtreme": true,
@@ -713,43 +750,6 @@
           "currentPriceEurCents": 195,
           "referencePriceCents": 195,
           "referencePriceEurCents": 195
-        }
-      ]
-    },
-    {
-      "productId": 44030,
-      "brand": "Paradies",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 80.15,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Batterien Alkaline Knopfzelle LR 54, 3 St",
-          "url": "https://www.dm.de/p/d/3134543/paradies-batterien-alkaline-knopfzelle-lr-54",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:28.292Z",
-          "lastSeenAt": "2026-12-12T05:49:42.807Z",
-          "currentPriceCents": 245,
-          "currentPriceEurCents": 245,
-          "referencePriceCents": 245,
-          "referencePriceEurCents": 245
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Alkáli gombelem LR 54, 1,5 V, 3 db",
-          "url": "https://www.dm.hu/p/d/3134543/paradies-alkali-gombelem-lr-54-1-5-v",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:45.278Z",
-          "lastSeenAt": "2026-12-12T05:49:46.649Z",
-          "currentPriceCents": 49900,
-          "currentPriceEurCents": 136,
-          "referencePriceCents": 49900,
-          "referencePriceEurCents": 136
         }
       ]
     },
@@ -1101,10 +1101,75 @@
       ]
     },
     {
+      "productId": 63512,
+      "brand": "Dein Bestes",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 63.16,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Katzenleckerli Cremesnack reich an Geflügel,..., 96 g",
+          "url": "https://www.dm.de/p/d/3133042/dein-bestes-katzenleckerli-cremesnack-reich-an-gefluegel-spezial-niere-6x16-g",
+          "isPromo": false,
+          "observedAt": "2026-09-15T13:31:12.124Z",
+          "lastSeenAt": "2026-12-15T05:00:29.602Z",
+          "currentPriceCents": 155,
+          "currentPriceEurCents": 155,
+          "referencePriceCents": 155,
+          "referencePriceEurCents": 155
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "6 x kremni prigrizek s perutnino, 96 g",
+          "url": "https://www.dm.si/p/d/3133042/dein-bestes-6-x-kremni-prigrizek-s-perutnino",
+          "isPromo": false,
+          "observedAt": "2026-12-15T05:00:06.045Z",
+          "lastSeenAt": "2026-12-15T05:00:06.045Z",
+          "currentPriceCents": 95,
+          "currentPriceEurCents": 95,
+          "referencePriceCents": 95,
+          "referencePriceEurCents": 95
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Dopunska hrana za mačke - krema s mesom peradi, 96 g",
+          "url": "https://www.dm.hr/p/d/3133042/dein-bestes-dopunska-hrana-za-macke-krema-s-mesom-peradi",
+          "isPromo": false,
+          "observedAt": "2026-12-15T05:00:13.695Z",
+          "lastSeenAt": "2026-12-15T05:00:13.695Z",
+          "currentPriceCents": 155,
+          "currentPriceEurCents": 155,
+          "referencePriceCents": 155,
+          "referencePriceEurCents": 155
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Katzensnack feine Spezial-Creme reich an Geflügel, 96 g",
+          "url": "https://www.dm.at/p/d/3133042/dein-bestes-katzensnack-feine-spezial-creme-reich-an-gefluegel",
+          "isPromo": false,
+          "observedAt": "2026-12-15T05:00:19.007Z",
+          "lastSeenAt": "2026-12-15T05:00:19.007Z",
+          "currentPriceCents": 155,
+          "currentPriceEurCents": 155,
+          "referencePriceCents": 155,
+          "referencePriceEurCents": 155
+        }
+      ]
+    },
+    {
       "productId": 63914,
       "brand": "SauBär",
       "isCountryExtreme": true,
-      "overallPercentDiff": 62.34,
+      "overallPercentDiff": 63.04,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1145,9 +1210,9 @@
           "observedAt": "2026-11-24T19:29:23.149Z",
           "lastSeenAt": "2026-11-24T19:29:23.149Z",
           "currentPriceCents": 84900,
-          "currentPriceEurCents": 231,
+          "currentPriceEurCents": 230,
           "referencePriceCents": 84900,
-          "referencePriceEurCents": 231
+          "referencePriceEurCents": 230
         }
       ]
     },
@@ -1361,43 +1426,6 @@
           "currentPriceEurCents": 1195,
           "referencePriceCents": 1195,
           "referencePriceEurCents": 1195
-        }
-      ]
-    },
-    {
-      "productId": 35221,
-      "brand": "Jil Sander",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 58.05,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Eau de Toilette Sport For Woman, 50 ml",
-          "url": "https://www.dm.at/p/d/1787653/jil-sander-eau-de-toilette-sport-for-woman",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:37:31.635Z",
-          "lastSeenAt": "2026-12-12T05:49:35.814Z",
-          "currentPriceCents": 1895,
-          "currentPriceEurCents": 1895,
-          "referencePriceCents": 1895,
-          "referencePriceEurCents": 1895
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Sport Woman Eau de Toilette, 50 ml",
-          "url": "https://www.dm.de/p/d/1787653/jil-sander-sport-woman-eau-de-toilette",
-          "isPromo": false,
-          "observedAt": "2026-11-11T16:07:56.168Z",
-          "lastSeenAt": "2026-12-12T05:49:39.906Z",
-          "currentPriceCents": 2995,
-          "currentPriceEurCents": 2995,
-          "referencePriceCents": 2995,
-          "referencePriceEurCents": 2995
         }
       ]
     }
