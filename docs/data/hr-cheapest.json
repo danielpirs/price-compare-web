@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:51:52.944Z",
+  "generatedAt": "2026-12-17T11:30:17.681Z",
   "fx": {
     "asOf": "2026-12-16",
     "rates": {
@@ -1409,6 +1409,43 @@
       ]
     },
     {
+      "productId": 7039,
+      "brand": "Paradies",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 112.85,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Alkalne baterije AA, Mignon, 50 kom.",
+          "url": "https://www.dm.hr/p/d/3081457/paradies-alkalne-baterije-aa-mignon",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:40.566Z",
+          "lastSeenAt": "2026-12-16T15:20:42.590Z",
+          "currentPriceCents": 895,
+          "currentPriceEurCents": 895,
+          "referencePriceCents": 895,
+          "referencePriceEurCents": 895
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "AA LR 6 1,5 V mignon elem, 50 db",
+          "url": "https://www.dm.hu/p/d/3081457/paradies-aa-lr-6-1-5-v-mignon-elem",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:33:09.616Z",
+          "lastSeenAt": "2026-12-16T15:20:55.566Z",
+          "currentPriceCents": 699900,
+          "currentPriceEurCents": 1905,
+          "referencePriceCents": 699900,
+          "referencePriceEurCents": 1905
+        }
+      ]
+    },
+    {
       "productId": 4407,
       "brand": "Denkmit",
       "isCountryExtreme": true,
@@ -1795,85 +1832,6 @@
           "currentPriceEurCents": 217,
           "referencePriceCents": 79900,
           "referencePriceEurCents": 217
-        }
-      ]
-    },
-    {
-      "productId": 695,
-      "brand": "ebelin",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 102.71,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Mini spiralna četka za kosu, više vrsta, 1 kom.",
-          "url": "https://www.dm.hr/p/d/2975761/ebelin-mini-spiralna-cetka-za-kosu-vise-vrsta",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:46:56.090Z",
-          "lastSeenAt": "2026-12-14T06:23:51.854Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Mini spiralna krtača za lase, več različic, 1 kos",
-          "url": "https://www.dm.si/p/d/2975761/ebelin-mini-spiralna-krtaca-za-lase-vec-razlicic",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:06:10.560Z",
-          "lastSeenAt": "2026-12-14T06:23:53.786Z",
-          "currentPriceCents": 315,
-          "currentPriceEurCents": 315,
-          "referencePriceCents": 315,
-          "referencePriceEurCents": 315
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Spiralentwirrbürste mini sortiert, 1 St",
-          "url": "https://www.dm.at/p/d/2975761/ebelin-spiralentwirrbuerste-mini-sortiert",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:33.242Z",
-          "lastSeenAt": "2026-12-14T06:23:57.328Z",
-          "currentPriceCents": 345,
-          "currentPriceEurCents": 345,
-          "referencePriceCents": 345,
-          "referencePriceEurCents": 345
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Spiralentwirrbürste mini, 1 St",
-          "url": "https://www.dm.de/p/d/2975761/ebelin-spiralentwirrbuerste-mini",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:53.255Z",
-          "lastSeenAt": "2026-12-14T06:24:04.293Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Mini spirálalakú hajbontó kefe, többféle, 1 db",
-          "url": "https://www.dm.hu/p/d/2975761/ebelin-mini-spiralalaku-hajbonto-kefe-tobbfele",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:01.877Z",
-          "lastSeenAt": "2026-12-14T06:24:06.675Z",
-          "currentPriceCents": 219900,
-          "currentPriceEurCents": 598,
-          "referencePriceCents": 219900,
-          "referencePriceEurCents": 598
         }
       ]
     }
