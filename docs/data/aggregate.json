@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-18T11:00:13.675Z",
+  "generatedAt": "2026-12-19T10:31:30.021Z",
   "fx": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "rates": {
-      "USD": 1.0711,
-      "JPY": 172.65,
-      "CZK": 24.495,
-      "DKK": 7.4758,
-      "GBP": 0.83848,
-      "HUF": 365.68,
-      "PLN": 4.4565,
-      "RON": 5.3492,
-      "SEK": 11.3355,
-      "CHF": 0.9302,
+      "USD": 1.0704,
+      "JPY": 172.87,
+      "CZK": 24.5,
+      "DKK": 7.4756,
+      "GBP": 0.83648,
+      "HUF": 365.7,
+      "PLN": 4.4383,
+      "RON": 5.3497,
+      "SEK": 11.283,
+      "CHF": 0.9293,
       "ISK": 136.4,
-      "NOK": 10.76,
-      "TRY": 54.9552,
-      "AUD": 1.6631,
-      "BRL": 6.1274,
-      "CAD": 1.5465,
-      "CNY": 7.1818,
-      "HKD": 8.3904,
-      "IDR": 19759.17,
-      "ILS": 3.6033,
-      "INR": 98.864,
-      "KRW": 1440.18,
-      "MXN": 21.2684,
-      "MYR": 4.4799,
-      "NZD": 2.0071,
-      "PHP": 68.709,
-      "SGD": 1.3942,
-      "THB": 36.455,
-      "ZAR": 18.9361
+      "NOK": 10.7,
+      "TRY": 55.0372,
+      "AUD": 1.6548,
+      "BRL": 6.0752,
+      "CAD": 1.5453,
+      "CNY": 7.1757,
+      "HKD": 8.3868,
+      "IDR": 19717.36,
+      "ILS": 3.5508,
+      "INR": 98.813,
+      "KRW": 1439.74,
+      "MXN": 21.3959,
+      "MYR": 4.4807,
+      "NZD": 1.9989,
+      "PHP": 68.66,
+      "SGD": 1.3933,
+      "THB": 36.608,
+      "ZAR": 18.9676
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -3560,8 +3560,8 @@
         "priceCents": 29900,
         "currency": "HUF",
         "priceEurCents": 82,
-        "isPromo": false,
-        "observedAt": "2026-10-19T15:34:35.501Z"
+        "isPromo": true,
+        "observedAt": "2026-12-18T14:58:55.247Z"
       },
       "mostExpensive": {
         "countryCode": "SI",
@@ -3576,11 +3576,11 @@
         {
           "countryCode": "HR",
           "shopId": "dm-hr",
-          "priceCents": 215,
+          "priceCents": 190,
           "currency": "EUR",
-          "priceEurCents": 215,
+          "priceEurCents": 190,
           "isPromo": false,
-          "observedAt": "2026-08-30T22:32:56.123Z"
+          "observedAt": "2026-12-18T14:58:43.309Z"
         },
         {
           "countryCode": "SI",
@@ -3606,8 +3606,8 @@
           "priceCents": 29900,
           "currency": "HUF",
           "priceEurCents": 82,
-          "isPromo": false,
-          "observedAt": "2026-10-19T15:34:35.501Z"
+          "isPromo": true,
+          "observedAt": "2026-12-18T14:58:55.247Z"
         }
       ]
     },
@@ -4163,7 +4163,7 @@
           "shopId": "dm-hu",
           "priceCents": 30900,
           "currency": "HUF",
-          "priceEurCents": 85,
+          "priceEurCents": 84,
           "isPromo": false,
           "observedAt": "2026-09-01T12:30:28.210Z"
         }
@@ -5308,6 +5308,59 @@
           "priceEurCents": 538,
           "isPromo": false,
           "observedAt": "2026-09-01T12:30:13.724Z"
+        }
+      ]
+    },
+    {
+      "productId": 2174,
+      "name": "Bio strok bourbonske vanilje, 2 kos",
+      "brand": "dmBio",
+      "percentDiff": 153.85,
+      "cheapest": {
+        "countryCode": "AT",
+        "shopId": "dm-at",
+        "priceCents": 195,
+        "currency": "EUR",
+        "priceEurCents": 195,
+        "isPromo": true,
+        "observedAt": "2026-12-18T14:58:45.536Z"
+      },
+      "mostExpensive": {
+        "countryCode": "DE",
+        "shopId": "dm-de",
+        "priceCents": 495,
+        "currency": "EUR",
+        "priceEurCents": 495,
+        "isPromo": false,
+        "observedAt": "2026-10-19T15:34:28.669Z"
+      },
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 195,
+          "currency": "EUR",
+          "priceEurCents": 195,
+          "isPromo": true,
+          "observedAt": "2026-12-18T14:58:45.536Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 129900,
+          "currency": "HUF",
+          "priceEurCents": 355,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:25.549Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 495,
+          "currency": "EUR",
+          "priceEurCents": 495,
+          "isPromo": false,
+          "observedAt": "2026-10-19T15:34:28.669Z"
         }
       ]
     },
@@ -8242,7 +8295,7 @@
           "shopId": "dm-hu",
           "priceCents": 599900,
           "currency": "HUF",
-          "priceEurCents": 1641,
+          "priceEurCents": 1640,
           "isPromo": false,
           "observedAt": "2026-10-19T15:34:35.501Z"
         },
@@ -8657,6 +8710,77 @@
       ]
     },
     {
+      "productId": 14966,
+      "name": "Telescopic Lift maskara – Extra Black, 9,9 ml",
+      "brand": "L'ORÉAL PARiS",
+      "percentDiff": 137.68,
+      "cheapest": {
+        "countryCode": "HR",
+        "shopId": "dm-hr",
+        "priceCents": 690,
+        "currency": "EUR",
+        "priceEurCents": 690,
+        "isPromo": true,
+        "observedAt": "2026-12-18T14:58:43.309Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 599900,
+        "currency": "HUF",
+        "priceEurCents": 1640,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:32:04.843Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 690,
+          "currency": "EUR",
+          "priceEurCents": 690,
+          "isPromo": true,
+          "observedAt": "2026-12-18T14:58:43.309Z"
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 1495,
+          "currency": "EUR",
+          "priceEurCents": 1495,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:03.284Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 1595,
+          "currency": "EUR",
+          "priceEurCents": 1595,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:38:12.450Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 1495,
+          "currency": "EUR",
+          "priceEurCents": 1495,
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:16.762Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 599900,
+          "currency": "HUF",
+          "priceEurCents": 1640,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:04.843Z"
+        }
+      ]
+    },
+    {
       "productId": 8566,
       "name": "Sprej za intenzivnu njegu osjetljive kože lica i..., 150 ml",
       "brand": "SUNDANCE",
@@ -9011,103 +9135,6 @@
       ]
     },
     {
-      "productId": 11653,
-      "name": "Blush edt, 20 ml",
-      "brand": "Betty Barclay",
-      "percentDiff": 136.12,
-      "cheapest": {
-        "countryCode": "HR",
-        "shopId": "dm-hr",
-        "priceCents": 695,
-        "currency": "EUR",
-        "priceEurCents": 695,
-        "isPromo": true,
-        "observedAt": "2026-12-14T06:23:49.863Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 599900,
-        "currency": "HUF",
-        "priceEurCents": 1641,
-        "isPromo": false,
-        "observedAt": "2026-10-14T13:41:20.909Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 695,
-          "currency": "EUR",
-          "priceEurCents": 695,
-          "isPromo": true,
-          "observedAt": "2026-12-14T06:23:49.863Z"
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 1595,
-          "currency": "EUR",
-          "priceEurCents": 1595,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:37.949Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 599900,
-          "currency": "HUF",
-          "priceEurCents": 1641,
-          "isPromo": false,
-          "observedAt": "2026-10-14T13:41:20.909Z"
-        }
-      ]
-    },
-    {
-      "productId": 48704,
-      "name": "Eau de Toilette, 20 ml",
-      "brand": "Gabriela Sabatini",
-      "percentDiff": 136.12,
-      "cheapest": {
-        "countryCode": "DE",
-        "shopId": "dm-de",
-        "priceCents": 695,
-        "currency": "EUR",
-        "priceEurCents": 695,
-        "isPromo": false,
-        "observedAt": "2026-11-14T11:25:53.463Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 599900,
-        "currency": "HUF",
-        "priceEurCents": 1641,
-        "isPromo": false,
-        "observedAt": "2026-10-15T13:23:25.815Z"
-      },
-      "countries": [
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 695,
-          "currency": "EUR",
-          "priceEurCents": 695,
-          "isPromo": false,
-          "observedAt": "2026-11-14T11:25:53.463Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 599900,
-          "currency": "HUF",
-          "priceEurCents": 1641,
-          "isPromo": false,
-          "observedAt": "2026-10-15T13:23:25.815Z"
-        }
-      ]
-    },
-    {
       "productId": 2254,
       "name": "Vaba za muhe, v obliki nalepk, 4 kos",
       "brand": "Profissimo",
@@ -9281,6 +9308,103 @@
           "priceEurCents": 125,
           "isPromo": false,
           "observedAt": "2026-08-31T20:44:14.777Z"
+        }
+      ]
+    },
+    {
+      "productId": 11653,
+      "name": "Blush edt, 20 ml",
+      "brand": "Betty Barclay",
+      "percentDiff": 135.97,
+      "cheapest": {
+        "countryCode": "HR",
+        "shopId": "dm-hr",
+        "priceCents": 695,
+        "currency": "EUR",
+        "priceEurCents": 695,
+        "isPromo": true,
+        "observedAt": "2026-12-14T06:23:49.863Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 599900,
+        "currency": "HUF",
+        "priceEurCents": 1640,
+        "isPromo": false,
+        "observedAt": "2026-10-14T13:41:20.909Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 695,
+          "currency": "EUR",
+          "priceEurCents": 695,
+          "isPromo": true,
+          "observedAt": "2026-12-14T06:23:49.863Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 1595,
+          "currency": "EUR",
+          "priceEurCents": 1595,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:37.949Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 599900,
+          "currency": "HUF",
+          "priceEurCents": 1640,
+          "isPromo": false,
+          "observedAt": "2026-10-14T13:41:20.909Z"
+        }
+      ]
+    },
+    {
+      "productId": 48704,
+      "name": "Eau de Toilette, 20 ml",
+      "brand": "Gabriela Sabatini",
+      "percentDiff": 135.97,
+      "cheapest": {
+        "countryCode": "DE",
+        "shopId": "dm-de",
+        "priceCents": 695,
+        "currency": "EUR",
+        "priceEurCents": 695,
+        "isPromo": false,
+        "observedAt": "2026-11-14T11:25:53.463Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 599900,
+        "currency": "HUF",
+        "priceEurCents": 1640,
+        "isPromo": false,
+        "observedAt": "2026-10-15T13:23:25.815Z"
+      },
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 695,
+          "currency": "EUR",
+          "priceEurCents": 695,
+          "isPromo": false,
+          "observedAt": "2026-11-14T11:25:53.463Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 599900,
+          "currency": "HUF",
+          "priceEurCents": 1640,
+          "isPromo": false,
+          "observedAt": "2026-10-15T13:23:25.815Z"
         }
       ]
     },
@@ -11797,112 +11921,6 @@
           "priceEurCents": 218,
           "isPromo": false,
           "observedAt": "2026-10-23T13:22:55.166Z"
-        }
-      ]
-    },
-    {
-      "productId": 29995,
-      "name": "Schaumbad Knuddelwetter, 40 ml",
-      "brand": "tetesept: KIDS",
-      "percentDiff": 129.47,
-      "cheapest": {
-        "countryCode": "DE",
-        "shopId": "dm-de",
-        "priceCents": 95,
-        "currency": "EUR",
-        "priceEurCents": 95,
-        "isPromo": false,
-        "observedAt": "2026-08-31T20:42:59.460Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 79900,
-        "currency": "HUF",
-        "priceEurCents": 218,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:31:46.773Z"
-      },
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 195,
-          "currency": "EUR",
-          "priceEurCents": 195,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:36.315Z"
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 95,
-          "currency": "EUR",
-          "priceEurCents": 95,
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:59.460Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 79900,
-          "currency": "HUF",
-          "priceEurCents": 218,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:46.773Z"
-        }
-      ]
-    },
-    {
-      "productId": 36221,
-      "name": "Schaumbad Mein Einhorn, 40 ml",
-      "brand": "tetesept: KIDS",
-      "percentDiff": 129.47,
-      "cheapest": {
-        "countryCode": "DE",
-        "shopId": "dm-de",
-        "priceCents": 95,
-        "currency": "EUR",
-        "priceEurCents": 95,
-        "isPromo": false,
-        "observedAt": "2026-08-31T20:40:46.322Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 79900,
-        "currency": "HUF",
-        "priceEurCents": 218,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:31:14.536Z"
-      },
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 195,
-          "currency": "EUR",
-          "priceEurCents": 195,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:37:41.089Z"
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 95,
-          "currency": "EUR",
-          "priceEurCents": 95,
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:46.322Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 79900,
-          "currency": "HUF",
-          "priceEurCents": 218,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:14.536Z"
         }
       ]
     }
