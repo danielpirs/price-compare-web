@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:39:27.299Z",
+  "generatedAt": "2026-12-21T12:45:54.232Z",
   "fx": {
     "asOf": "2026-12-18",
     "rates": {
@@ -37,6 +37,68 @@
     "fallback": false
   },
   "items": [
+    {
+      "productId": 17240,
+      "name": "Dopolnilna hrana za odrasle mačke – kremasti..., 120 g",
+      "brand": "DEIN BESTES",
+      "percentDiff": 992,
+      "cheapest": {
+        "countryCode": "HR",
+        "shopId": "dm-hr",
+        "priceCents": 25,
+        "currency": "EUR",
+        "priceEurCents": 25,
+        "isPromo": true,
+        "observedAt": "2026-12-20T14:28:39.535Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 99900,
+        "currency": "HUF",
+        "priceEurCents": 273,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:31:05.211Z"
+      },
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 95,
+          "currency": "EUR",
+          "priceEurCents": 95,
+          "isPromo": true,
+          "observedAt": "2026-12-20T14:28:42.325Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 145,
+          "currency": "EUR",
+          "priceEurCents": 145,
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:43:48.726Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 99900,
+          "currency": "HUF",
+          "priceEurCents": 273,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:05.211Z"
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 25,
+          "currency": "EUR",
+          "priceEurCents": 25,
+          "isPromo": true,
+          "observedAt": "2026-12-20T14:28:39.535Z"
+        }
+      ]
+    },
     {
       "productId": 44253,
       "name": "Toner Beauty Expert Hydration, 300 ml",
@@ -3117,6 +3179,59 @@
       ]
     },
     {
+      "productId": 18335,
+      "name": "Parfumska voda za ženske Cool Water, 30 ml",
+      "brand": "DAVIDOFF",
+      "percentDiff": 175.73,
+      "cheapest": {
+        "countryCode": "DE",
+        "shopId": "dm-de",
+        "priceCents": 1195,
+        "currency": "EUR",
+        "priceEurCents": 1195,
+        "isPromo": true,
+        "observedAt": "2026-12-20T14:28:49.815Z"
+      },
+      "mostExpensive": {
+        "countryCode": "SI",
+        "shopId": "dm-si",
+        "priceCents": 3295,
+        "currency": "EUR",
+        "priceEurCents": 3295,
+        "isPromo": false,
+        "observedAt": "2026-08-30T22:34:22.881Z"
+      },
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 3295,
+          "currency": "EUR",
+          "priceEurCents": 3295,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:22.881Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 999900,
+          "currency": "HUF",
+          "priceEurCents": 2734,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:22.301Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 1195,
+          "currency": "EUR",
+          "priceEurCents": 1195,
+          "isPromo": true,
+          "observedAt": "2026-12-20T14:28:49.815Z"
+        }
+      ]
+    },
+    {
       "productId": 802,
       "name": "Alkalne baterije AAA – Micro, 50 kom.",
       "brand": "Paradies",
@@ -3272,59 +3387,6 @@
           "priceEurCents": 1094,
           "isPromo": false,
           "observedAt": "2026-09-01T12:29:46.464Z"
-        }
-      ]
-    },
-    {
-      "productId": 8781,
-      "name": "Proteinska pločica s okusom kokosa i badema s..., 40 g",
-      "brand": "Sportness",
-      "percentDiff": 173.33,
-      "cheapest": {
-        "countryCode": "SI",
-        "shopId": "dm-si",
-        "priceCents": 60,
-        "currency": "EUR",
-        "priceEurCents": 60,
-        "isPromo": true,
-        "observedAt": "2026-11-20T16:56:17.681Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 59900,
-        "currency": "HUF",
-        "priceEurCents": 164,
-        "isPromo": false,
-        "observedAt": "2026-11-20T16:56:10.718Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 95,
-          "currency": "EUR",
-          "priceEurCents": 95,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:51.588Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 60,
-          "currency": "EUR",
-          "priceEurCents": 60,
-          "isPromo": true,
-          "observedAt": "2026-11-20T16:56:17.681Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 59900,
-          "currency": "HUF",
-          "priceEurCents": 164,
-          "isPromo": false,
-          "observedAt": "2026-11-20T16:56:10.718Z"
         }
       ]
     },
@@ -11509,6 +11571,50 @@
       ]
     },
     {
+      "productId": 66173,
+      "name": "Nassfutter Katze 60% Rind Pastete mit..., 85 g",
+      "brand": "Dein Bestes",
+      "percentDiff": 131.11,
+      "cheapest": {
+        "countryCode": "DE",
+        "shopId": "dm-de",
+        "priceCents": 45,
+        "currency": "EUR",
+        "priceEurCents": 45,
+        "isPromo": false,
+        "observedAt": "2026-10-21T13:44:43.221Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 37900,
+        "currency": "HUF",
+        "priceEurCents": 104,
+        "isPromo": false,
+        "observedAt": "2026-12-20T14:28:56.004Z"
+      },
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 45,
+          "currency": "EUR",
+          "priceEurCents": 45,
+          "isPromo": false,
+          "observedAt": "2026-10-21T13:44:43.221Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 37900,
+          "currency": "HUF",
+          "priceEurCents": 104,
+          "isPromo": false,
+          "observedAt": "2026-12-20T14:28:56.004Z"
+        }
+      ]
+    },
+    {
       "productId": 1810,
       "name": "Predloge za inkontinenco Ultra Mini Plus, 20 kos",
       "brand": "Jessa DISKRET",
@@ -11824,121 +11930,6 @@
           "priceEurCents": 215,
           "isPromo": false,
           "observedAt": "2026-08-31T20:42:31.622Z"
-        }
-      ]
-    },
-    {
-      "productId": 41176,
-      "name": "Pflasterstrips für Kinder, 20 St",
-      "brand": "Mivolis",
-      "percentDiff": 130,
-      "cheapest": {
-        "countryCode": "DE",
-        "shopId": "dm-de",
-        "priceCents": 50,
-        "currency": "EUR",
-        "priceEurCents": 50,
-        "isPromo": false,
-        "observedAt": "2026-08-31T20:40:35.778Z"
-      },
-      "mostExpensive": {
-        "countryCode": "AT",
-        "shopId": "dm-at",
-        "priceCents": 115,
-        "currency": "EUR",
-        "priceEurCents": 115,
-        "isPromo": false,
-        "observedAt": "2026-12-16T03:42:02.271Z"
-      },
-      "countries": [
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 50,
-          "currency": "EUR",
-          "priceEurCents": 50,
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:35.778Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 65,
-          "currency": "EUR",
-          "priceEurCents": 65,
-          "isPromo": false,
-          "observedAt": "2026-11-15T15:38:21.341Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 32900,
-          "currency": "HUF",
-          "priceEurCents": 90,
-          "isPromo": false,
-          "observedAt": "2026-11-15T15:38:46.072Z"
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 115,
-          "currency": "EUR",
-          "priceEurCents": 115,
-          "isPromo": false,
-          "observedAt": "2026-12-16T03:42:02.271Z"
-        }
-      ]
-    },
-    {
-      "productId": 11353,
-      "name": "Soleil Escape jednokratne britvice, 2 kom.",
-      "brand": "BIC",
-      "percentDiff": 129.58,
-      "cheapest": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 129900,
-        "currency": "HUF",
-        "priceEurCents": 355,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:32:11.497Z"
-      },
-      "mostExpensive": {
-        "countryCode": "SI",
-        "shopId": "dm-si",
-        "priceCents": 815,
-        "currency": "EUR",
-        "priceEurCents": 815,
-        "isPromo": false,
-        "observedAt": "2026-11-27T21:11:33.827Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 550,
-          "currency": "EUR",
-          "priceEurCents": 550,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:08.143Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 815,
-          "currency": "EUR",
-          "priceEurCents": 815,
-          "isPromo": false,
-          "observedAt": "2026-11-27T21:11:33.827Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 129900,
-          "currency": "HUF",
-          "priceEurCents": 355,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:11.497Z"
         }
       ]
     }
