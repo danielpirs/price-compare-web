@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-21T12:45:54.232Z",
+  "generatedAt": "2026-12-22T12:28:58.293Z",
   "fx": {
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-21",
     "rates": {
-      "USD": 1.0704,
-      "JPY": 172.87,
-      "CZK": 24.5,
-      "DKK": 7.4756,
-      "GBP": 0.83648,
-      "HUF": 365.7,
-      "PLN": 4.4383,
-      "RON": 5.3497,
-      "SEK": 11.283,
-      "CHF": 0.9293,
-      "ISK": 136.4,
-      "NOK": 10.7,
-      "TRY": 55.0372,
-      "AUD": 1.6548,
-      "BRL": 6.0752,
-      "CAD": 1.5453,
-      "CNY": 7.1757,
-      "HKD": 8.3868,
-      "IDR": 19717.36,
-      "ILS": 3.5508,
-      "INR": 98.813,
-      "KRW": 1439.74,
-      "MXN": 21.3959,
-      "MYR": 4.4807,
-      "NZD": 1.9989,
-      "PHP": 68.66,
-      "SGD": 1.3933,
-      "THB": 36.608,
-      "ZAR": 18.9676
+      "USD": 1.0707,
+      "JPY": 173.05,
+      "CZK": 24.491,
+      "DKK": 7.4757,
+      "GBP": 0.83743,
+      "HUF": 365.4,
+      "PLN": 4.4253,
+      "RON": 5.3488,
+      "SEK": 11.2465,
+      "CHF": 0.9277,
+      "ISK": 136.3,
+      "NOK": 10.6535,
+      "TRY": 55.0748,
+      "AUD": 1.6517,
+      "BRL": 6.0768,
+      "CAD": 1.5431,
+      "CNY": 7.1782,
+      "HKD": 8.384,
+      "IDR": 19679.73,
+      "ILS": 3.5601,
+      "INR": 98.906,
+      "KRW": 1427.52,
+      "MXN": 21.3899,
+      "MYR": 4.483,
+      "NZD": 1.9953,
+      "PHP": 68.824,
+      "SGD": 1.3934,
+      "THB": 36.586,
+      "ZAR": 18.9817
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -434,7 +434,7 @@
           "url": "https://www.dm.at/p/d/2951627/calvin-klein-eau-de-toilette-one-gold",
           "isPromo": false,
           "observedAt": "2026-09-23T13:37:10.239Z",
-          "lastSeenAt": "2026-11-22T16:14:02.771Z",
+          "lastSeenAt": "2026-12-22T11:29:34.925Z",
           "currentPriceCents": 2390,
           "currentPriceEurCents": 2390,
           "referencePriceCents": 2390,
@@ -448,11 +448,48 @@
           "url": "https://www.dm.de/p/d/2951627/calvin-klein-one-gold-eau-de-toilette",
           "isPromo": false,
           "observedAt": "2026-10-23T13:22:46.439Z",
-          "lastSeenAt": "2026-11-22T16:14:12.825Z",
+          "lastSeenAt": "2026-12-22T11:29:38.207Z",
           "currentPriceCents": 4495,
           "currentPriceEurCents": 4495,
           "referencePriceCents": 4495,
           "referencePriceEurCents": 4495
+        }
+      ]
+    },
+    {
+      "productId": 10846,
+      "brand": "DEIN BESTES",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 87.5,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Ogrlica za pse protiv buha i krpelja, 1 kom.",
+          "url": "https://www.dm.hr/p/d/1377238/dein-bestes-ogrlica-za-pse-protiv-buha-i-krpelja",
+          "isPromo": true,
+          "observedAt": "2026-12-21T17:52:40.396Z",
+          "lastSeenAt": "2026-12-21T17:52:40.396Z",
+          "currentPriceCents": 40,
+          "currentPriceEurCents": 40,
+          "referencePriceCents": 120,
+          "referencePriceEurCents": 120
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Dein Bestes Ungezieferhalsband Hund, 1 St",
+          "url": "https://www.dm.de/p/d/1377238/dein-bestes-dein-bestes-ungezieferhalsband-hund",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:10.408Z",
+          "lastSeenAt": "2026-12-21T17:52:51.363Z",
+          "currentPriceCents": 225,
+          "currentPriceEurCents": 225,
+          "referencePriceCents": 225,
+          "referencePriceEurCents": 225
         }
       ]
     },
@@ -580,9 +617,9 @@
           "observedAt": "2026-09-01T12:31:46.773Z",
           "lastSeenAt": "2026-11-26T21:27:20.172Z",
           "currentPriceCents": 49900,
-          "currentPriceEurCents": 136,
+          "currentPriceEurCents": 137,
           "referencePriceCents": 49900,
-          "referencePriceEurCents": 136
+          "referencePriceEurCents": 137
         }
       ]
     },
@@ -590,7 +627,7 @@
       "productId": 40990,
       "brand": "LANGHAARMÄDCHEN",
       "isCountryExtreme": true,
-      "overallPercentDiff": 81.19,
+      "overallPercentDiff": 80.37,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -617,9 +654,9 @@
           "observedAt": "2026-09-01T12:29:59.422Z",
           "lastSeenAt": "2026-12-19T14:05:57.371Z",
           "currentPriceCents": 79900,
-          "currentPriceEurCents": 218,
+          "currentPriceEurCents": 219,
           "referencePriceCents": 79900,
-          "referencePriceEurCents": 218
+          "referencePriceEurCents": 219
         },
         {
           "countryCode": "AT",
@@ -641,7 +678,7 @@
       "productId": 41878,
       "brand": "Balea",
       "isCountryExtreme": true,
-      "overallPercentDiff": 81.19,
+      "overallPercentDiff": 80.37,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -696,9 +733,9 @@
           "observedAt": "2026-10-07T15:32:33.137Z",
           "lastSeenAt": "2026-12-06T13:23:53.983Z",
           "currentPriceCents": 79900,
-          "currentPriceEurCents": 218,
+          "currentPriceEurCents": 219,
           "referencePriceCents": 79900,
-          "referencePriceEurCents": 218
+          "referencePriceEurCents": 219
         },
         {
           "countryCode": "HR",
@@ -713,43 +750,6 @@
           "currentPriceEurCents": 395,
           "referencePriceCents": 395,
           "referencePriceEurCents": 395
-        }
-      ]
-    },
-    {
-      "productId": 44030,
-      "brand": "Paradies",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 80.15,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Batterien Alkaline Knopfzelle LR 54, 3 St",
-          "url": "https://www.dm.de/p/d/3134543/paradies-batterien-alkaline-knopfzelle-lr-54",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:28.292Z",
-          "lastSeenAt": "2026-12-12T05:49:42.807Z",
-          "currentPriceCents": 245,
-          "currentPriceEurCents": 245,
-          "referencePriceCents": 245,
-          "referencePriceEurCents": 245
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Alkáli gombelem LR 54, 1,5 V, 3 db",
-          "url": "https://www.dm.hu/p/d/3134543/paradies-alkali-gombelem-lr-54-1-5-v",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:45.278Z",
-          "lastSeenAt": "2026-12-12T05:49:46.649Z",
-          "currentPriceCents": 49900,
-          "currentPriceEurCents": 136,
-          "referencePriceCents": 49900,
-          "referencePriceEurCents": 136
         }
       ]
     },
@@ -801,6 +801,43 @@
           "currentPriceEurCents": 195,
           "referencePriceCents": 195,
           "referencePriceEurCents": 195
+        }
+      ]
+    },
+    {
+      "productId": 44030,
+      "brand": "Paradies",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 78.83,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Batterien Alkaline Knopfzelle LR 54, 3 St",
+          "url": "https://www.dm.de/p/d/3134543/paradies-batterien-alkaline-knopfzelle-lr-54",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:28.292Z",
+          "lastSeenAt": "2026-12-12T05:49:42.807Z",
+          "currentPriceCents": 245,
+          "currentPriceEurCents": 245,
+          "referencePriceCents": 245,
+          "referencePriceEurCents": 245
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Alkáli gombelem LR 54, 1,5 V, 3 db",
+          "url": "https://www.dm.hu/p/d/3134543/paradies-alkali-gombelem-lr-54-1-5-v",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:45.278Z",
+          "lastSeenAt": "2026-12-12T05:49:46.649Z",
+          "currentPriceCents": 49900,
+          "currentPriceEurCents": 137,
+          "referencePriceCents": 49900,
+          "referencePriceEurCents": 137
         }
       ]
     },
@@ -1431,43 +1468,6 @@
           "currentPriceEurCents": 295,
           "referencePriceCents": 295,
           "referencePriceEurCents": 295
-        }
-      ]
-    },
-    {
-      "productId": 9525,
-      "brand": "Balea MEN",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 60.61,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Četkica za brijanje Professional, 1 kom.",
-          "url": "https://www.dm.hr/p/d/1426289/balea-men-cetkica-za-brijanje-professional",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:56.123Z",
-          "lastSeenAt": "2026-11-24T19:29:10.287Z",
-          "currentPriceCents": 495,
-          "currentPriceEurCents": 495,
-          "referencePriceCents": 495,
-          "referencePriceEurCents": 495
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Rasierpinsel Professional, 1 St",
-          "url": "https://www.dm.de/p/d/1426289/balea-men-rasierpinsel-professional",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:19.091Z",
-          "lastSeenAt": "2026-11-24T19:29:20.274Z",
-          "currentPriceCents": 795,
-          "currentPriceEurCents": 795,
-          "referencePriceCents": 795,
-          "referencePriceEurCents": 795
         }
       ]
     }

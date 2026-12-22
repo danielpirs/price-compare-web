@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-21T12:45:54.232Z",
+  "generatedAt": "2026-12-22T12:28:58.293Z",
   "fx": {
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-21",
     "rates": {
-      "USD": 1.0704,
-      "JPY": 172.87,
-      "CZK": 24.5,
-      "DKK": 7.4756,
-      "GBP": 0.83648,
-      "HUF": 365.7,
-      "PLN": 4.4383,
-      "RON": 5.3497,
-      "SEK": 11.283,
-      "CHF": 0.9293,
-      "ISK": 136.4,
-      "NOK": 10.7,
-      "TRY": 55.0372,
-      "AUD": 1.6548,
-      "BRL": 6.0752,
-      "CAD": 1.5453,
-      "CNY": 7.1757,
-      "HKD": 8.3868,
-      "IDR": 19717.36,
-      "ILS": 3.5508,
-      "INR": 98.813,
-      "KRW": 1439.74,
-      "MXN": 21.3959,
-      "MYR": 4.4807,
-      "NZD": 1.9989,
-      "PHP": 68.66,
-      "SGD": 1.3933,
-      "THB": 36.608,
-      "ZAR": 18.9676
+      "USD": 1.0707,
+      "JPY": 173.05,
+      "CZK": 24.491,
+      "DKK": 7.4757,
+      "GBP": 0.83743,
+      "HUF": 365.4,
+      "PLN": 4.4253,
+      "RON": 5.3488,
+      "SEK": 11.2465,
+      "CHF": 0.9277,
+      "ISK": 136.3,
+      "NOK": 10.6535,
+      "TRY": 55.0748,
+      "AUD": 1.6517,
+      "BRL": 6.0768,
+      "CAD": 1.5431,
+      "CNY": 7.1782,
+      "HKD": 8.384,
+      "IDR": 19679.73,
+      "ILS": 3.5601,
+      "INR": 98.906,
+      "KRW": 1427.52,
+      "MXN": 21.3899,
+      "MYR": 4.483,
+      "NZD": 1.9953,
+      "PHP": 68.824,
+      "SGD": 1.3934,
+      "THB": 36.586,
+      "ZAR": 18.9817
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -43,7 +43,7 @@
       "productId": 2140,
       "brand": "ebelin",
       "isCountryExtreme": true,
-      "overallPercentDiff": 233.89,
+      "overallPercentDiff": 234.44,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -112,9 +112,9 @@
           "observedAt": "2026-09-01T12:31:00.665Z",
           "lastSeenAt": "2026-12-15T05:00:33.625Z",
           "currentPriceCents": 219900,
-          "currentPriceEurCents": 601,
+          "currentPriceEurCents": 602,
           "referencePriceCents": 219900,
-          "referencePriceEurCents": 601
+          "referencePriceEurCents": 602
         }
       ]
     },
@@ -424,7 +424,7 @@
       "productId": 8497,
       "brand": "dmBio",
       "isCountryExtreme": true,
-      "overallPercentDiff": 214.04,
+      "overallPercentDiff": 214.47,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -465,9 +465,9 @@
           "observedAt": "2026-11-08T15:09:24.786Z",
           "lastSeenAt": "2026-12-08T23:30:34.393Z",
           "currentPriceCents": 269900,
-          "currentPriceEurCents": 738,
+          "currentPriceEurCents": 739,
           "referencePriceCents": 269900,
-          "referencePriceEurCents": 738
+          "referencePriceEurCents": 739
         }
       ]
     },
@@ -904,6 +904,85 @@
       ]
     },
     {
+      "productId": 11362,
+      "brand": "MAX FACTOR",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 187.46,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Olovka za oči – 020 Black, 5 g",
+          "url": "https://www.dm.hr/p/d/1021916/max-factor-olovka-za-oci-020-black",
+          "isPromo": false,
+          "observedAt": "2026-09-23T13:37:05.414Z",
+          "lastSeenAt": "2026-12-22T11:29:29.607Z",
+          "currentPriceCents": 790,
+          "currentPriceEurCents": 790,
+          "referencePriceCents": 790,
+          "referencePriceEurCents": 790
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Svinčnik za oči Kohl Pencil 020 Black, 4 g",
+          "url": "https://www.dm.si/p/d/1021916/max-factor-svincnik-za-oci-kohl-pencil-020-black",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:32.828Z",
+          "lastSeenAt": "2026-12-22T11:29:23.247Z",
+          "currentPriceCents": 785,
+          "currentPriceEurCents": 785,
+          "referencePriceCents": 785,
+          "referencePriceEurCents": 785
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Kohl Kajal 020 Black, 1 g",
+          "url": "https://www.dm.at/p/d/1021916/max-factor-kohl-kajal-020-black",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:37:57.626Z",
+          "lastSeenAt": "2026-12-22T11:29:32.848Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Szemcerura fekete 20, 0,2 g",
+          "url": "https://www.dm.hu/p/d/1021916/max-factor-szemcerura-fekete-20",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:26.625Z",
+          "lastSeenAt": "2026-12-22T11:29:47.069Z",
+          "currentPriceCents": 309900,
+          "currentPriceEurCents": 848,
+          "referencePriceCents": 309900,
+          "referencePriceEurCents": 848
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Kohl Kajal 020 Black, 4 g",
+          "url": "https://www.dm.de/p/d/1021916/max-factor-kohl-kajal-020-black",
+          "isPromo": false,
+          "observedAt": "2026-12-22T11:29:38.207Z",
+          "lastSeenAt": "2026-12-22T11:29:38.207Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        }
+      ]
+    },
+    {
       "productId": 2456,
       "brand": "Denkmit",
       "isCountryExtreme": true,
@@ -1223,7 +1302,7 @@
       "productId": 837,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 184,
+      "overallPercentDiff": 184.8,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1278,9 +1357,88 @@
           "observedAt": "2026-09-01T12:29:59.422Z",
           "lastSeenAt": "2026-12-07T21:49:31.390Z",
           "currentPriceCents": 129900,
-          "currentPriceEurCents": 355,
+          "currentPriceEurCents": 356,
           "referencePriceCents": 129900,
-          "referencePriceEurCents": 355
+          "referencePriceEurCents": 356
+        }
+      ]
+    },
+    {
+      "productId": 66287,
+      "brand": "Paradies",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 184.8,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Batterien Power Alkaline Mignon AA, 8 St",
+          "url": "https://www.dm.de/p/d/3161547/paradies-batterien-power-alkaline-mignon-aa",
+          "isPromo": false,
+          "observedAt": "2026-10-22T13:45:59.982Z",
+          "lastSeenAt": "2026-12-21T17:52:46.617Z",
+          "currentPriceCents": 125,
+          "currentPriceEurCents": 125,
+          "referencePriceCents": 125,
+          "referencePriceEurCents": 125
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Alkalne baterije AA Mignon Power Alkaline, 8 kos",
+          "url": "https://www.dm.si/p/d/3161547/paradies-alkalne-baterije-aa-mignon-power-alkaline",
+          "isPromo": false,
+          "observedAt": "2026-12-21T17:52:32.711Z",
+          "lastSeenAt": "2026-12-21T17:52:32.711Z",
+          "currentPriceCents": 185,
+          "currentPriceEurCents": 185,
+          "referencePriceCents": 185,
+          "referencePriceEurCents": 185
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "AA baterije Power Alkaline, 8 kom.",
+          "url": "https://www.dm.hr/p/d/3161547/paradies-aa-baterije-power-alkaline",
+          "isPromo": false,
+          "observedAt": "2026-12-21T17:52:37.142Z",
+          "lastSeenAt": "2026-12-21T17:52:37.142Z",
+          "currentPriceCents": 165,
+          "currentPriceEurCents": 165,
+          "referencePriceCents": 165,
+          "referencePriceEurCents": 165
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Batterien AA Power Alkaline, 8 St",
+          "url": "https://www.dm.at/p/d/3161547/paradies-batterien-aa-power-alkaline",
+          "isPromo": false,
+          "observedAt": "2026-12-21T17:52:41.694Z",
+          "lastSeenAt": "2026-12-21T17:52:41.694Z",
+          "currentPriceCents": 195,
+          "currentPriceEurCents": 195,
+          "referencePriceCents": 195,
+          "referencePriceEurCents": 195
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Alkáli ceruzaelem AA LR 6 1,5 V mignon elem, 8 db",
+          "url": "https://www.dm.hu/p/d/3161547/paradies-alkali-ceruzaelem-aa-lr-6-1-5-v-mignon-elem",
+          "isPromo": false,
+          "observedAt": "2026-12-21T17:52:54.765Z",
+          "lastSeenAt": "2026-12-21T17:52:54.765Z",
+          "currentPriceCents": 129900,
+          "currentPriceEurCents": 356,
+          "referencePriceCents": 129900,
+          "referencePriceEurCents": 356
         }
       ]
     },
@@ -1511,7 +1669,7 @@
       "productId": 130,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 160.32,
+      "overallPercentDiff": 160.63,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1580,9 +1738,9 @@
           "observedAt": "2026-09-01T12:32:51.781Z",
           "lastSeenAt": "2026-12-12T05:49:45.345Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 820,
+          "currentPriceEurCents": 821,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 820
+          "referencePriceEurCents": 821
         }
       ]
     },
@@ -1590,7 +1748,7 @@
       "productId": 9553,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 160.32,
+      "overallPercentDiff": 160.63,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1601,7 +1759,7 @@
           "url": "https://www.dm.hr/p/d/2482381/paradies-aaa-baterije-power-alkaline-micro",
           "isPromo": false,
           "observedAt": "2026-08-30T22:32:56.123Z",
-          "lastSeenAt": "2026-11-22T16:14:05.093Z",
+          "lastSeenAt": "2026-12-22T11:29:28.027Z",
           "currentPriceCents": 395,
           "currentPriceEurCents": 395,
           "referencePriceCents": 395,
@@ -1615,7 +1773,7 @@
           "url": "https://www.dm.si/p/d/2482381/paradies-alkalne-baterije-aaa-micro-lr-03-1-5-v-vecje-pakiranje",
           "isPromo": false,
           "observedAt": "2026-08-30T22:33:57.723Z",
-          "lastSeenAt": "2026-11-22T16:13:57.908Z",
+          "lastSeenAt": "2026-12-22T11:29:23.247Z",
           "currentPriceCents": 345,
           "currentPriceEurCents": 345,
           "referencePriceCents": 345,
@@ -1625,11 +1783,11 @@
           "countryCode": "AT",
           "shopId": "dm-at",
           "currency": "EUR",
-          "name": "Batterien AAA Power Alkaline, 1 St",
+          "name": "Batterien AAA Power Alkaline, 20 St",
           "url": "https://www.dm.at/p/d/2482381/paradies-batterien-aaa-power-alkaline",
           "isPromo": false,
           "observedAt": "2026-08-30T22:36:14.610Z",
-          "lastSeenAt": "2026-11-22T16:14:01.441Z",
+          "lastSeenAt": "2026-12-22T11:29:32.848Z",
           "currentPriceCents": 395,
           "currentPriceEurCents": 395,
           "referencePriceCents": 395,
@@ -1643,7 +1801,7 @@
           "url": "https://www.dm.de/p/d/2482381/paradies-batterien-power-alkaline-micro-aaa",
           "isPromo": false,
           "observedAt": "2026-08-31T20:41:57.904Z",
-          "lastSeenAt": "2026-11-22T16:14:17.478Z",
+          "lastSeenAt": "2026-12-22T11:29:43.661Z",
           "currentPriceCents": 315,
           "currentPriceEurCents": 315,
           "referencePriceCents": 315,
@@ -1657,11 +1815,11 @@
           "url": "https://www.dm.hu/p/d/2482381/paradies-alkali-ceruzaelem-aaa-lr-03-micro-1-5-v",
           "isPromo": false,
           "observedAt": "2026-09-01T12:31:17.754Z",
-          "lastSeenAt": "2026-11-22T16:14:10.528Z",
+          "lastSeenAt": "2026-12-22T11:29:47.069Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 820,
+          "currentPriceEurCents": 821,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 820
+          "referencePriceEurCents": 821
         }
       ]
     },
@@ -1971,7 +2129,7 @@
       "productId": 119,
       "brand": "Balea",
       "isCountryExtreme": true,
-      "overallPercentDiff": 156.47,
+      "overallPercentDiff": 157.65,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -2040,9 +2198,9 @@
           "observedAt": "2026-09-01T12:32:16.800Z",
           "lastSeenAt": "2026-12-10T19:36:38.348Z",
           "currentPriceCents": 79900,
-          "currentPriceEurCents": 218,
+          "currentPriceEurCents": 219,
           "referencePriceCents": 79900,
-          "referencePriceEurCents": 218
+          "referencePriceEurCents": 219
         }
       ]
     },
@@ -2122,136 +2280,6 @@
           "currentPriceEurCents": 191,
           "referencePriceCents": 69900,
           "referencePriceEurCents": 191
-        }
-      ]
-    },
-    {
-      "productId": 9523,
-      "brand": "Denkmit",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 154.67,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Gel za čišćenje WC školjke – limun, 750 ml",
-          "url": "https://www.dm.hr/p/d/1201528/denkmit-gel-za-ciscenje-wc-skoljke-limun",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:56.123Z",
-          "lastSeenAt": "2026-11-29T13:18:38.339Z",
-          "currentPriceCents": 125,
-          "currentPriceEurCents": 125,
-          "referencePriceCents": 125,
-          "referencePriceEurCents": 125
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "WC-Reinigungsgel Zitronenfrische, 750 ml",
-          "url": "https://www.dm.at/p/d/1201528/denkmit-wc-reinigungsgel-zitronenfrische",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:37:27.993Z",
-          "lastSeenAt": "2026-11-29T13:18:44.095Z",
-          "currentPriceCents": 95,
-          "currentPriceEurCents": 95,
-          "referencePriceCents": 95,
-          "referencePriceEurCents": 95
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "WC Reiniger Zitrone, 750 ml",
-          "url": "https://www.dm.de/p/d/1201528/denkmit-wc-reiniger-zitrone",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:44:21.444Z",
-          "lastSeenAt": "2026-11-29T13:18:50.197Z",
-          "currentPriceCents": 75,
-          "currentPriceEurCents": 75,
-          "referencePriceCents": 75,
-          "referencePriceEurCents": 75
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "WC-tisztító gél Zitronenfrische, citrom illattal, 750 ml",
-          "url": "https://www.dm.hu/p/d/1201528/denkmit-wc-tisztito-gel-zitronenfrische-citrom-illattal",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:22.557Z",
-          "lastSeenAt": "2026-11-29T13:18:55.086Z",
-          "currentPriceCents": 69900,
-          "currentPriceEurCents": 191,
-          "referencePriceCents": 69900,
-          "referencePriceEurCents": 191
-        }
-      ]
-    },
-    {
-      "productId": 17719,
-      "brand": "Dr.Beckmann",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 152.31,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Sprej za odstranjevanje madežev, 250 ml",
-          "url": "https://www.dm.si/p/d/1107144/dr-beckmann-sprej-za-odstranjevanje-madezev",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:15.799Z",
-          "lastSeenAt": "2026-12-13T00:01:35.423Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Gallseife Fleckenspray, 250 ml",
-          "url": "https://www.dm.at/p/d/1107144/dr-beckmann-gallseife-fleckenspray",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:40.418Z",
-          "lastSeenAt": "2026-12-13T00:01:44.795Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Fleckenspray Gallseife, 250 ml",
-          "url": "https://www.dm.de/p/d/1107144/dr-beckmann-fleckenspray-gallseife",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:12.892Z",
-          "lastSeenAt": "2026-12-13T00:01:48.111Z",
-          "currentPriceCents": 195,
-          "currentPriceEurCents": 195,
-          "referencePriceCents": 195,
-          "referencePriceEurCents": 195
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Folteltávolító spray marhaepe kivonattal, 0,25 l",
-          "url": "https://www.dm.hu/p/d/1107144/dr-beckmann-folteltavolito-spray-marhaepe-kivonattal",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:29:46.464Z",
-          "lastSeenAt": "2026-12-13T00:01:54.325Z",
-          "currentPriceCents": 179900,
-          "currentPriceEurCents": 492,
-          "referencePriceCents": 179900,
-          "referencePriceEurCents": 492
         }
       ]
     }

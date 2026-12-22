@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-21T12:45:54.232Z",
+  "generatedAt": "2026-12-22T12:28:58.293Z",
   "fx": {
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-21",
     "rates": {
-      "USD": 1.0704,
-      "JPY": 172.87,
-      "CZK": 24.5,
-      "DKK": 7.4756,
-      "GBP": 0.83648,
-      "HUF": 365.7,
-      "PLN": 4.4383,
-      "RON": 5.3497,
-      "SEK": 11.283,
-      "CHF": 0.9293,
-      "ISK": 136.4,
-      "NOK": 10.7,
-      "TRY": 55.0372,
-      "AUD": 1.6548,
-      "BRL": 6.0752,
-      "CAD": 1.5453,
-      "CNY": 7.1757,
-      "HKD": 8.3868,
-      "IDR": 19717.36,
-      "ILS": 3.5508,
-      "INR": 98.813,
-      "KRW": 1439.74,
-      "MXN": 21.3959,
-      "MYR": 4.4807,
-      "NZD": 1.9989,
-      "PHP": 68.66,
-      "SGD": 1.3933,
-      "THB": 36.608,
-      "ZAR": 18.9676
+      "USD": 1.0707,
+      "JPY": 173.05,
+      "CZK": 24.491,
+      "DKK": 7.4757,
+      "GBP": 0.83743,
+      "HUF": 365.4,
+      "PLN": 4.4253,
+      "RON": 5.3488,
+      "SEK": 11.2465,
+      "CHF": 0.9277,
+      "ISK": 136.3,
+      "NOK": 10.6535,
+      "TRY": 55.0748,
+      "AUD": 1.6517,
+      "BRL": 6.0768,
+      "CAD": 1.5431,
+      "CNY": 7.1782,
+      "HKD": 8.384,
+      "IDR": 19679.73,
+      "ILS": 3.5601,
+      "INR": 98.906,
+      "KRW": 1427.52,
+      "MXN": 21.3899,
+      "MYR": 4.483,
+      "NZD": 1.9953,
+      "PHP": 68.824,
+      "SGD": 1.3934,
+      "THB": 36.586,
+      "ZAR": 18.9817
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -112,9 +112,9 @@
           "observedAt": "2026-10-18T12:36:09.737Z",
           "lastSeenAt": "2026-12-17T15:02:58.585Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 820,
+          "currentPriceEurCents": 821,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 820
+          "referencePriceEurCents": 821
         }
       ]
     },
@@ -280,7 +280,7 @@
       "productId": 11017,
       "brand": "Aquafresh",
       "isCountryExtreme": true,
-      "overallPercentDiff": 157.35,
+      "overallPercentDiff": 155.47,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -307,9 +307,9 @@
           "observedAt": "2026-09-01T12:32:49.604Z",
           "lastSeenAt": "2026-12-17T15:02:57.034Z",
           "currentPriceCents": 49900,
-          "currentPriceEurCents": 136,
+          "currentPriceEurCents": 137,
           "referencePriceCents": 49900,
-          "referencePriceEurCents": 136
+          "referencePriceEurCents": 137
         }
       ]
     },
@@ -1121,6 +1121,85 @@
       ]
     },
     {
+      "productId": 448,
+      "brand": "Dontodent PRO+",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 118.25,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Četkica za osjetljive zube i zubno meso – meka,..., 2 kom.",
+          "url": "https://www.dm.hr/p/d/3042913/dontodent-pro-cetkica-za-osjetljive-zube-i-zubno-meso-meka-vise-vrsta",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:44:40.309Z",
+          "lastSeenAt": "2026-12-22T11:29:28.027Z",
+          "currentPriceCents": 275,
+          "currentPriceEurCents": 275,
+          "referencePriceCents": 275,
+          "referencePriceEurCents": 275
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Zobna ščetka za občutljive zobe PRO+, soft, več..., 2 kos",
+          "url": "https://www.dm.si/p/d/3042913/dontodent-pro-zobna-scetka-za-obcutljive-zobe-pro-soft-vec-razlicic",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:48:45.895Z",
+          "lastSeenAt": "2026-12-22T11:29:23.247Z",
+          "currentPriceCents": 230,
+          "currentPriceEurCents": 230,
+          "referencePriceCents": 230,
+          "referencePriceEurCents": 230
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Zahnbürste Pro+ Sensitive Complete Care, 2 St",
+          "url": "https://www.dm.at/p/d/3042913/dontodent-pro-zahnbuerste-pro-sensitive-complete-care",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:40:18.912Z",
+          "lastSeenAt": "2026-12-22T11:29:32.848Z",
+          "currentPriceCents": 245,
+          "currentPriceEurCents": 245,
+          "referencePriceCents": 245,
+          "referencePriceEurCents": 245
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Zahnbürste Sensitive Complete Care, soft, 2 St",
+          "url": "https://www.dm.de/p/d/3042913/dontodent-pro-zahnbuerste-sensitive-complete-care-soft",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:33.872Z",
+          "lastSeenAt": "2026-12-22T11:29:41.926Z",
+          "currentPriceCents": 245,
+          "currentPriceEurCents": 245,
+          "referencePriceCents": 245,
+          "referencePriceEurCents": 245
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Fogkefe érzékeny fogakra PRO+, puha, többféle, 2 db",
+          "url": "https://www.dm.hu/p/d/3042913/dontodent-pro-fogkefe-erzekeny-fogakra-pro-puha-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-11-22T16:14:10.528Z",
+          "lastSeenAt": "2026-12-22T11:29:47.069Z",
+          "currentPriceCents": 45900,
+          "currentPriceEurCents": 126,
+          "referencePriceCents": 45900,
+          "referencePriceEurCents": 126
+        }
+      ]
+    },
+    {
       "productId": 5345,
       "brand": "dmBio",
       "isCountryExtreme": true,
@@ -1200,80 +1279,6 @@
       ]
     },
     {
-      "productId": 1159,
-      "brand": "Jordan",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 111.86,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Dječja četkica za zube Step By Step, 6 – 9 god.,..., 2 kom.",
-          "url": "https://www.dm.hr/p/d/2946187/jordan-djecja-cetkica-za-zube-step-by-step-6-9-god-vise-vrsta",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:50:17.739Z",
-          "lastSeenAt": "2026-12-07T21:49:21.971Z",
-          "currentPriceCents": 375,
-          "currentPriceEurCents": 375,
-          "referencePriceCents": 375,
-          "referencePriceEurCents": 375
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Fogkefe gyerek 6-9 éves korig (többféle), 2 db",
-          "url": "https://www.dm.hu/p/d/2946187/jordan-fogkefe-gyerek-6-9-eves-korig-tobbfele",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:33:05.046Z",
-          "lastSeenAt": "2026-12-07T21:49:31.390Z",
-          "currentPriceCents": 64900,
-          "currentPriceEurCents": 177,
-          "referencePriceCents": 64900,
-          "referencePriceEurCents": 177
-        }
-      ]
-    },
-    {
-      "productId": 1188,
-      "brand": "Jordan",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 111.86,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Dječja četkica za zube Step By Step, 3 – 5 god.,..., 2 kom.",
-          "url": "https://www.dm.hr/p/d/2946186/jordan-djecja-cetkica-za-zube-step-by-step-3-5-god-vise-vrsta",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:50:30.531Z",
-          "lastSeenAt": "2026-12-06T13:23:40.738Z",
-          "currentPriceCents": 375,
-          "currentPriceEurCents": 375,
-          "referencePriceCents": 375,
-          "referencePriceEurCents": 375
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Fogkefe gyerek 3-5 éves korig (többféle), 2 db",
-          "url": "https://www.dm.hu/p/d/2946186/jordan-fogkefe-gyerek-3-5-eves-korig-tobbfele",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:32.566Z",
-          "lastSeenAt": "2026-12-06T13:23:55.798Z",
-          "currentPriceCents": 64900,
-          "currentPriceEurCents": 177,
-          "referencePriceCents": 64900,
-          "referencePriceEurCents": 177
-        }
-      ]
-    },
-    {
       "productId": 11663,
       "brand": "Braun",
       "isCountryExtreme": true,
@@ -1321,6 +1326,80 @@
           "currentPriceEurCents": 1745,
           "referencePriceCents": 1745,
           "referencePriceEurCents": 1745
+        }
+      ]
+    },
+    {
+      "productId": 1159,
+      "brand": "Jordan",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 110.67,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Dječja četkica za zube Step By Step, 6 – 9 god.,..., 2 kom.",
+          "url": "https://www.dm.hr/p/d/2946187/jordan-djecja-cetkica-za-zube-step-by-step-6-9-god-vise-vrsta",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:50:17.739Z",
+          "lastSeenAt": "2026-12-07T21:49:21.971Z",
+          "currentPriceCents": 375,
+          "currentPriceEurCents": 375,
+          "referencePriceCents": 375,
+          "referencePriceEurCents": 375
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Fogkefe gyerek 6-9 éves korig (többféle), 2 db",
+          "url": "https://www.dm.hu/p/d/2946187/jordan-fogkefe-gyerek-6-9-eves-korig-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:33:05.046Z",
+          "lastSeenAt": "2026-12-07T21:49:31.390Z",
+          "currentPriceCents": 64900,
+          "currentPriceEurCents": 178,
+          "referencePriceCents": 64900,
+          "referencePriceEurCents": 178
+        }
+      ]
+    },
+    {
+      "productId": 1188,
+      "brand": "Jordan",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 110.67,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Dječja četkica za zube Step By Step, 3 – 5 god.,..., 2 kom.",
+          "url": "https://www.dm.hr/p/d/2946186/jordan-djecja-cetkica-za-zube-step-by-step-3-5-god-vise-vrsta",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:50:30.531Z",
+          "lastSeenAt": "2026-12-06T13:23:40.738Z",
+          "currentPriceCents": 375,
+          "currentPriceEurCents": 375,
+          "referencePriceCents": 375,
+          "referencePriceEurCents": 375
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Fogkefe gyerek 3-5 éves korig (többféle), 2 db",
+          "url": "https://www.dm.hu/p/d/2946186/jordan-fogkefe-gyerek-3-5-eves-korig-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:32.566Z",
+          "lastSeenAt": "2026-12-06T13:23:55.798Z",
+          "currentPriceCents": 64900,
+          "currentPriceEurCents": 178,
+          "referencePriceCents": 64900,
+          "referencePriceEurCents": 178
         }
       ]
     },
@@ -1609,57 +1688,6 @@
           "isPromo": false,
           "observedAt": "2026-08-30T22:36:22.891Z",
           "lastSeenAt": "2026-12-02T13:50:36.341Z",
-          "currentPriceCents": 785,
-          "currentPriceEurCents": 785,
-          "referencePriceCents": 785,
-          "referencePriceEurCents": 785
-        }
-      ]
-    },
-    {
-      "productId": 7214,
-      "brand": "Weißer Riese",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 103.18,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Floral Sensation tekući deterdžent za rublje..., 2,25 l",
-          "url": "https://www.dm.hr/p/d/1895536/wei-er-riese-floral-sensation-tekuci-deterdzent-za-rublje-lotus-50-pranja",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:41.759Z",
-          "lastSeenAt": "2026-11-29T13:18:38.339Z",
-          "currentPriceCents": 1595,
-          "currentPriceEurCents": 1595,
-          "referencePriceCents": 1595,
-          "referencePriceEurCents": 1595
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Tekoči detergent za pranje perila Universal..., 50 pranj",
-          "url": "https://www.dm.si/p/d/1895536/wei-er-riese-tekoci-detergent-za-pranje-perila-universal-floral-sensation-lotus",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:27.343Z",
-          "lastSeenAt": "2026-11-29T13:18:36.695Z",
-          "currentPriceCents": 1295,
-          "currentPriceEurCents": 1295,
-          "referencePriceCents": 1295,
-          "referencePriceEurCents": 1295
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Universalwaschmittel Gel Aromatherapie Floral..., 50 Wl",
-          "url": "https://www.dm.at/p/d/1895536/weisser-riese-universalwaschmittel-gel-aromatherapie-floral-sensation",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:37:48.407Z",
-          "lastSeenAt": "2026-11-29T13:18:44.095Z",
           "currentPriceCents": 785,
           "currentPriceEurCents": 785,
           "referencePriceCents": 785,
