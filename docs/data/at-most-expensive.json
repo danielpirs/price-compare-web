@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:59:21.608Z",
+  "generatedAt": "2026-12-26T11:30:34.032Z",
   "fx": {
     "asOf": "2026-12-24",
     "rates": {
@@ -184,7 +184,7 @@
           "url": "https://www.dm.at/p/d/1881911/varta-batterie-knopfzelle-cr-2032-lithium",
           "isPromo": false,
           "observedAt": "2026-08-30T22:38:15.463Z",
-          "lastSeenAt": "2026-11-25T14:15:54.904Z",
+          "lastSeenAt": "2026-12-25T15:41:07.520Z",
           "currentPriceCents": 695,
           "currentPriceEurCents": 695,
           "referencePriceCents": 695,
@@ -198,7 +198,7 @@
           "url": "https://www.dm.hu/p/d/1881911/varta-gombelem-cr-2032-litium",
           "isPromo": false,
           "observedAt": "2026-09-01T12:31:00.665Z",
-          "lastSeenAt": "2026-11-25T14:15:57.962Z",
+          "lastSeenAt": "2026-12-25T15:41:15.823Z",
           "currentPriceCents": 79900,
           "currentPriceEurCents": 219,
           "referencePriceCents": 79900,
@@ -1195,6 +1195,43 @@
       ]
     },
     {
+      "productId": 68977,
+      "brand": "Mivolis",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 156.52,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Meerwasser Nasenspray Sensitiv, 20 ml",
+          "url": "https://www.dm.de/p/d/3153674/mivolis-meerwasser-nasenspray-sensitiv",
+          "isPromo": false,
+          "observedAt": "2026-11-25T14:16:02.898Z",
+          "lastSeenAt": "2026-12-25T15:41:10.024Z",
+          "currentPriceCents": 115,
+          "currentPriceEurCents": 115,
+          "referencePriceCents": 115,
+          "referencePriceEurCents": 115
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Nasenspray Meerwasser Sensitiv, 20 ml",
+          "url": "https://www.dm.at/p/d/3153674/mivolis-nasenspray-meerwasser-sensitiv",
+          "isPromo": false,
+          "observedAt": "2026-12-25T15:41:05.825Z",
+          "lastSeenAt": "2026-12-25T15:41:05.825Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        }
+      ]
+    },
+    {
       "productId": 27382,
       "brand": "Garnier Skin Active",
       "isCountryExtreme": true,
@@ -1371,7 +1408,7 @@
           "url": "https://www.dm.at/p/d/1002503/4711-eau-de-cologne-echt-koelnisch-wasser",
           "isPromo": false,
           "observedAt": "2026-08-30T22:36:47.183Z",
-          "lastSeenAt": "2026-11-25T14:15:54.904Z",
+          "lastSeenAt": "2026-12-25T15:41:07.520Z",
           "currentPriceCents": 2990,
           "currentPriceEurCents": 2990,
           "referencePriceCents": 2990,
@@ -1385,7 +1422,7 @@
           "url": "https://www.dm.de/p/d/1002503/4711-echt-koelnisch-wasser-eau-de-cologne",
           "isPromo": false,
           "observedAt": "2026-08-31T20:44:36.189Z",
-          "lastSeenAt": "2026-11-25T14:16:02.898Z",
+          "lastSeenAt": "2026-12-25T15:41:10.024Z",
           "currentPriceCents": 1195,
           "currentPriceEurCents": 1195,
           "referencePriceCents": 1195,
@@ -1613,57 +1650,6 @@
           "currentPriceEurCents": 27,
           "referencePriceCents": 24900,
           "referencePriceEurCents": 68
-        }
-      ]
-    },
-    {
-      "productId": 5602,
-      "brand": "s.Oliver",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 141.84,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Eau de Parfum Selection Women, 30 ml",
-          "url": "https://www.dm.at/p/d/1202681/s-oliver-eau-de-parfum-selection-women",
-          "isPromo": false,
-          "observedAt": "2026-08-30T21:47:47.082Z",
-          "lastSeenAt": "2026-12-24T15:40:17.537Z",
-          "currentPriceCents": 2890,
-          "currentPriceEurCents": 2890,
-          "referencePriceCents": 2890,
-          "referencePriceEurCents": 2890
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Selection women edp, 30 ml",
-          "url": "https://www.dm.hr/p/d/1202681/s-oliver-selection-women-edp",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:50.495Z",
-          "lastSeenAt": "2026-12-24T15:40:11.669Z",
-          "currentPriceCents": 1890,
-          "currentPriceEurCents": 1890,
-          "referencePriceCents": 1890,
-          "referencePriceEurCents": 1890
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Selection Eau de Parfum, 30 ml",
-          "url": "https://www.dm.de/p/d/1202681/s-oliver-selection-eau-de-parfum",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:20.964Z",
-          "lastSeenAt": "2026-12-24T15:40:24.057Z",
-          "currentPriceCents": 1195,
-          "currentPriceEurCents": 1195,
-          "referencePriceCents": 1195,
-          "referencePriceEurCents": 1195
         }
       ]
     }
