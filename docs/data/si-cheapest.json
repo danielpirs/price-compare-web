@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:38:59.392Z",
+  "generatedAt": "2026-12-28T13:59:00.687Z",
   "fx": {
     "asOf": "2026-12-24",
     "rates": {
@@ -662,7 +662,7 @@
           "url": "https://www.dm.hr/p/d/1767523/meridol-vodica-za-ispiranje-usta",
           "isPromo": false,
           "observedAt": "2026-08-30T22:33:13.032Z",
-          "lastSeenAt": "2026-11-27T21:11:35.342Z",
+          "lastSeenAt": "2026-12-27T15:17:15.693Z",
           "currentPriceCents": 595,
           "currentPriceEurCents": 595,
           "referencePriceCents": 595,
@@ -676,7 +676,7 @@
           "url": "https://www.dm.si/p/d/1767523/meridol-ustna-voda-brez-alkohola-gum-protection",
           "isPromo": false,
           "observedAt": "2026-09-28T16:44:03.713Z",
-          "lastSeenAt": "2026-11-27T21:11:33.827Z",
+          "lastSeenAt": "2026-12-27T15:17:21.226Z",
           "currentPriceCents": 315,
           "currentPriceEurCents": 315,
           "referencePriceCents": 315,
@@ -690,7 +690,7 @@
           "url": "https://www.dm.at/p/d/1767523/meridol-mundspuelung-zahnfleischschutz",
           "isPromo": false,
           "observedAt": "2026-08-30T22:36:18.966Z",
-          "lastSeenAt": "2026-11-27T21:11:39.875Z",
+          "lastSeenAt": "2026-12-27T15:17:23.676Z",
           "currentPriceCents": 645,
           "currentPriceEurCents": 645,
           "referencePriceCents": 645,
@@ -704,7 +704,7 @@
           "url": "https://www.dm.hu/p/d/1767523/meridol-szajoblogeto",
           "isPromo": false,
           "observedAt": "2026-09-01T12:32:32.640Z",
-          "lastSeenAt": "2026-11-27T21:11:52.608Z",
+          "lastSeenAt": "2026-12-27T15:17:32.298Z",
           "currentPriceCents": 269900,
           "currentPriceEurCents": 738,
           "referencePriceCents": 269900,
@@ -1888,6 +1888,85 @@
       ]
     },
     {
+      "productId": 16407,
+      "brand": "dmBio",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 102.86,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Bio krhko pecivo z vaniljo, 100 g",
+          "url": "https://www.dm.si/p/d/1582720/dmbio-bio-krhko-pecivo-z-vaniljo",
+          "isPromo": false,
+          "observedAt": "2026-12-27T15:17:21.226Z",
+          "lastSeenAt": "2026-12-27T15:17:21.226Z",
+          "currentPriceCents": 175,
+          "currentPriceEurCents": 175,
+          "referencePriceCents": 175,
+          "referencePriceEurCents": 175
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Vanille Kipferl, 100 g",
+          "url": "https://www.dm.de/p/d/1582720/dmbio-vanille-kipferl",
+          "isPromo": false,
+          "observedAt": "2026-09-28T16:44:18.547Z",
+          "lastSeenAt": "2026-12-27T15:17:27.111Z",
+          "currentPriceCents": 225,
+          "currentPriceEurCents": 225,
+          "referencePriceCents": 225,
+          "referencePriceEurCents": 225
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Vanilin kiflice od pira, 100 g",
+          "url": "https://www.dm.hr/p/d/1582720/dmbio-vanilin-kiflice-od-pira",
+          "isPromo": true,
+          "observedAt": "2026-12-27T15:17:15.693Z",
+          "lastSeenAt": "2026-12-27T15:17:15.693Z",
+          "currentPriceCents": 145,
+          "currentPriceEurCents": 145,
+          "referencePriceCents": 275,
+          "referencePriceEurCents": 275
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Vanillekipferl fein, 100 g",
+          "url": "https://www.dm.at/p/d/1582720/dmbio-vanillekipferl-fein",
+          "isPromo": true,
+          "observedAt": "2026-12-27T15:17:22.468Z",
+          "lastSeenAt": "2026-12-27T15:17:22.468Z",
+          "currentPriceCents": 185,
+          "currentPriceEurCents": 185,
+          "referencePriceCents": 245,
+          "referencePriceEurCents": 245
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Bio vaníliás kifli, 100 g",
+          "url": "https://www.dm.hu/p/d/1582720/dmbio-bio-vanilias-kifli",
+          "isPromo": false,
+          "observedAt": "2026-10-28T15:05:18.088Z",
+          "lastSeenAt": "2026-12-27T15:17:31.049Z",
+          "currentPriceCents": 129900,
+          "currentPriceEurCents": 355,
+          "referencePriceCents": 129900,
+          "referencePriceEurCents": 355
+        }
+      ]
+    },
+    {
       "productId": 5542,
       "brand": "DEIN BESTES",
       "isCountryExtreme": true,
@@ -1935,71 +2014,6 @@
           "currentPriceEurCents": 595,
           "referencePriceCents": 595,
           "referencePriceEurCents": 595
-        }
-      ]
-    },
-    {
-      "productId": 12633,
-      "brand": "Denkmit",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 101.05,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Vlažne maramice za čišćenje namještaja, 24 kom.",
-          "url": "https://www.dm.hr/p/d/1401126/denkmit-vlazne-maramice-za-ciscenje-namjestaja",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:15.395Z",
-          "lastSeenAt": "2026-12-14T06:23:51.854Z",
-          "currentPriceCents": 165,
-          "currentPriceEurCents": 165,
-          "referencePriceCents": 165,
-          "referencePriceEurCents": 165
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Vlažne krpice za čiščenje pohištva z negovalnim..., 24 kos",
-          "url": "https://www.dm.si/p/d/1401126/denkmit-vlazne-krpice-za-ciscenje-pohistva-z-negovalnim-oljem",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:44.749Z",
-          "lastSeenAt": "2026-12-14T06:23:55.131Z",
-          "currentPriceCents": 95,
-          "currentPriceEurCents": 95,
-          "referencePriceCents": 95,
-          "referencePriceEurCents": 95
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Feuchte Reinigungstücher für Möbel, 24 St",
-          "url": "https://www.dm.de/p/d/1401126/denkmit-feuchte-reinigungstuecher-fuer-moebel",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:29.711Z",
-          "lastSeenAt": "2026-12-14T06:24:00.792Z",
-          "currentPriceCents": 165,
-          "currentPriceEurCents": 165,
-          "referencePriceCents": 165,
-          "referencePriceEurCents": 165
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Nedves bútortisztító kendő, 24 db",
-          "url": "https://www.dm.hu/p/d/1401126/denkmit-nedves-butortisztito-kendo",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:55.494Z",
-          "lastSeenAt": "2026-12-14T06:24:06.675Z",
-          "currentPriceCents": 69900,
-          "currentPriceEurCents": 191,
-          "referencePriceCents": 69900,
-          "referencePriceEurCents": 191
         }
       ]
     }

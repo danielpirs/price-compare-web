@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:38:59.392Z",
+  "generatedAt": "2026-12-28T13:59:00.687Z",
   "fx": {
     "asOf": "2026-12-24",
     "rates": {
@@ -1636,7 +1636,7 @@
           "url": "https://www.dm.hr/p/d/2077746/aquafresh-little-teeth-djecja-cetkica-za-zube-3-5-god",
           "isPromo": false,
           "observedAt": "2026-08-28T15:57:17.884Z",
-          "lastSeenAt": "2026-11-27T21:11:37.055Z",
+          "lastSeenAt": "2026-12-27T15:17:17.815Z",
           "currentPriceCents": 355,
           "currentPriceEurCents": 355,
           "referencePriceCents": 355,
@@ -1650,7 +1650,7 @@
           "url": "https://www.dm.hu/p/d/2077746/aquafresh-fogkefe-3-5-eves-korig",
           "isPromo": false,
           "observedAt": "2026-09-01T12:29:59.422Z",
-          "lastSeenAt": "2026-11-27T21:11:50.939Z",
+          "lastSeenAt": "2026-12-27T15:17:31.049Z",
           "currentPriceCents": 63500,
           "currentPriceEurCents": 174,
           "referencePriceCents": 63500,
@@ -1659,39 +1659,39 @@
       ]
     },
     {
-      "productId": 7199,
-      "brand": "Weißer Riese",
+      "productId": 66805,
+      "brand": "Profissimo",
       "isCountryExtreme": true,
-      "overallPercentDiff": 103.18,
+      "overallPercentDiff": 103.45,
       "gapToExtremePercent": 0,
       "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Trichterset 4tlg, 1 St",
+          "url": "https://www.dm.de/p/d/3118990/profissimo-trichterset-4tlg",
+          "isPromo": false,
+          "observedAt": "2026-12-27T15:17:25.626Z",
+          "lastSeenAt": "2026-12-27T15:17:25.626Z",
+          "currentPriceCents": 145,
+          "currentPriceEurCents": 145,
+          "referencePriceCents": 145,
+          "referencePriceEurCents": 145
+        },
         {
           "countryCode": "HR",
           "shopId": "dm-hr",
           "currency": "EUR",
-          "name": "Tekući deterdžent za pranje rublja Universal, 50..., 2,25 l",
-          "url": "https://www.dm.hr/p/d/1895217/wei-er-riese-tekuci-deterdzent-za-pranje-rublja-universal-50-pranja",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:41.759Z",
-          "lastSeenAt": "2026-12-02T13:50:28.026Z",
-          "currentPriceCents": 1595,
-          "currentPriceEurCents": 1595,
-          "referencePriceCents": 1595,
-          "referencePriceEurCents": 1595
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Universalwaschmittel Gel, 50 Wl",
-          "url": "https://www.dm.at/p/d/1895217/weisser-riese-universalwaschmittel-gel",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:22.891Z",
-          "lastSeenAt": "2026-12-02T13:50:36.341Z",
-          "currentPriceCents": 785,
-          "currentPriceEurCents": 785,
-          "referencePriceCents": 785,
-          "referencePriceEurCents": 785
+          "name": "Lijevak Wohlfühlzeit, 3 kom.",
+          "url": "https://www.dm.hr/p/d/3118990/profissimo-lijevak-wohlfuhlzeit",
+          "isPromo": true,
+          "observedAt": "2026-12-27T15:17:15.693Z",
+          "lastSeenAt": "2026-12-27T15:17:15.693Z",
+          "currentPriceCents": 195,
+          "currentPriceEurCents": 195,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
         }
       ]
     }
