@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-28T13:59:00.687Z",
+  "generatedAt": "2026-12-29T13:22:41.043Z",
   "fx": {
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-28",
     "rates": {
-      "USD": 1.0695,
-      "JPY": 173.21,
-      "CZK": 24.493,
-      "DKK": 7.4748,
-      "GBP": 0.83718,
-      "HUF": 365.58,
-      "PLN": 4.4243,
-      "RON": 5.3489,
-      "SEK": 11.238,
-      "CHF": 0.9249,
-      "ISK": 135.8,
-      "NOK": 10.664,
-      "TRY": 55.1905,
-      "AUD": 1.6412,
-      "BRL": 6.0418,
-      "CAD": 1.5362,
-      "CNY": 7.1433,
-      "HKD": 8.3825,
-      "IDR": 19709.66,
-      "ILS": 3.5323,
-      "INR": 99.3505,
-      "KRW": 1427.52,
-      "MXN": 21.322,
-      "MYR": 4.4481,
-      "NZD": 1.9855,
-      "PHP": 68.56,
-      "SGD": 1.3894,
-      "THB": 36.267,
-      "ZAR": 18.9841
+      "USD": 1.0677,
+      "JPY": 173.58,
+      "CZK": 24.518,
+      "DKK": 7.4747,
+      "GBP": 0.83538,
+      "HUF": 365.85,
+      "PLN": 4.443,
+      "RON": 5.3487,
+      "SEK": 11.2335,
+      "CHF": 0.9237,
+      "ISK": 135.6,
+      "NOK": 10.6288,
+      "TRY": 55.1446,
+      "AUD": 1.6424,
+      "BRL": 6.0621,
+      "CAD": 1.5321,
+      "CNY": 7.1355,
+      "HKD": 8.3699,
+      "IDR": 19696.93,
+      "ILS": 3.55,
+      "INR": 99.8255,
+      "KRW": 1430.08,
+      "MXN": 21.3089,
+      "MYR": 4.4496,
+      "NZD": 1.9853,
+      "PHP": 68.815,
+      "SGD": 1.3892,
+      "THB": 36.345,
+      "ZAR": 19.0743
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -604,9 +604,9 @@
           "observedAt": "2026-09-01T12:30:28.210Z",
           "lastSeenAt": "2026-12-02T13:50:46.812Z",
           "currentPriceCents": 30900,
-          "currentPriceEurCents": 85,
+          "currentPriceEurCents": 84,
           "referencePriceCents": 30900,
-          "referencePriceEurCents": 85
+          "referencePriceEurCents": 84
         }
       ]
     },
@@ -851,7 +851,7 @@
       "productId": 7757,
       "brand": "7th Heaven",
       "isCountryExtreme": true,
-      "overallPercentDiff": 141.02,
+      "overallPercentDiff": 140.68,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -878,9 +878,9 @@
           "observedAt": "2026-09-01T12:32:49.604Z",
           "lastSeenAt": "2026-12-03T18:08:00.775Z",
           "currentPriceCents": 259900,
-          "currentPriceEurCents": 711,
+          "currentPriceEurCents": 710,
           "referencePriceCents": 259900,
-          "referencePriceEurCents": 711
+          "referencePriceEurCents": 710
         }
       ]
     },
@@ -943,9 +943,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-12-07T21:49:32.850Z",
           "currentPriceCents": 64900,
-          "currentPriceEurCents": 178,
+          "currentPriceEurCents": 177,
           "referencePriceCents": 64900,
-          "referencePriceEurCents": 178
+          "referencePriceEurCents": 177
         }
       ]
     },
@@ -1175,9 +1175,9 @@
           "observedAt": "2026-09-01T12:32:51.781Z",
           "lastSeenAt": "2026-12-03T18:08:00.775Z",
           "currentPriceCents": 79900,
-          "currentPriceEurCents": 219,
+          "currentPriceEurCents": 218,
           "referencePriceCents": 79900,
-          "referencePriceEurCents": 219
+          "referencePriceEurCents": 218
         }
       ]
     },
@@ -1215,6 +1215,43 @@
           "currentPriceEurCents": 165,
           "referencePriceCents": 165,
           "referencePriceEurCents": 165
+        }
+      ]
+    },
+    {
+      "productId": 9294,
+      "brand": "L'ANGELICA",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 124.24,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Deo roll-on Hydra, 50 ml",
+          "url": "https://www.dm.hr/p/d/3101727/l-angelica-deo-roll-on-hydra",
+          "isPromo": false,
+          "observedAt": "2026-12-29T12:26:24.925Z",
+          "lastSeenAt": "2026-12-29T12:26:24.925Z",
+          "currentPriceCents": 165,
+          "currentPriceEurCents": 165,
+          "referencePriceCents": 165,
+          "referencePriceEurCents": 165
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Roll-on deodorant Hydra, 50 ml",
+          "url": "https://www.dm.si/p/d/3101727/l-angelica-roll-on-deodorant-hydra",
+          "isPromo": false,
+          "observedAt": "2026-12-29T12:26:18.064Z",
+          "lastSeenAt": "2026-12-29T12:26:18.064Z",
+          "currentPriceCents": 370,
+          "currentPriceEurCents": 370,
+          "referencePriceCents": 370,
+          "referencePriceEurCents": 370
         }
       ]
     },
@@ -1375,7 +1412,7 @@
       "productId": 802,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 113.85,
+      "overallPercentDiff": 113.74,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1402,9 +1439,9 @@
           "observedAt": "2026-09-01T12:33:11.663Z",
           "lastSeenAt": "2026-12-17T15:02:57.034Z",
           "currentPriceCents": 699900,
-          "currentPriceEurCents": 1914,
+          "currentPriceEurCents": 1913,
           "referencePriceCents": 699900,
-          "referencePriceEurCents": 1914
+          "referencePriceEurCents": 1913
         }
       ]
     },
@@ -1412,7 +1449,7 @@
       "productId": 7039,
       "brand": "Paradies",
       "isCountryExtreme": true,
-      "overallPercentDiff": 113.85,
+      "overallPercentDiff": 113.74,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1439,9 +1476,9 @@
           "observedAt": "2026-09-01T12:33:09.616Z",
           "lastSeenAt": "2026-12-16T15:20:55.566Z",
           "currentPriceCents": 699900,
-          "currentPriceEurCents": 1914,
+          "currentPriceEurCents": 1913,
           "referencePriceCents": 699900,
-          "referencePriceEurCents": 1914
+          "referencePriceEurCents": 1913
         }
       ]
     },
@@ -1723,7 +1760,7 @@
       "productId": 6022,
       "brand": "THE PINK STUFF",
       "isCountryExtreme": true,
-      "overallPercentDiff": 106.42,
+      "overallPercentDiff": 106.04,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1734,7 +1771,7 @@
           "url": "https://www.dm.hr/p/d/2629268/the-pink-stuff-pjena-za-ciscenje-kupaonice-the-miracle",
           "isPromo": false,
           "observedAt": "2026-10-30T15:01:33.514Z",
-          "lastSeenAt": "2026-11-29T13:18:39.833Z",
+          "lastSeenAt": "2026-12-29T12:26:24.925Z",
           "currentPriceCents": 265,
           "currentPriceEurCents": 265,
           "referencePriceCents": 265,
@@ -1748,90 +1785,11 @@
           "url": "https://www.dm.hu/p/d/2629268/the-pink-stuff-furdoszobai-tisztitohab-spray",
           "isPromo": false,
           "observedAt": "2026-10-30T15:01:51.674Z",
-          "lastSeenAt": "2026-11-29T13:18:53.534Z",
+          "lastSeenAt": "2026-12-29T12:26:40.553Z",
           "currentPriceCents": 199900,
-          "currentPriceEurCents": 547,
+          "currentPriceEurCents": 546,
           "referencePriceCents": 199900,
-          "referencePriceEurCents": 547
-        }
-      ]
-    },
-    {
-      "productId": 695,
-      "brand": "ebelin",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 104.07,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Mini spiralna četka za kosu, više vrsta, 1 kom.",
-          "url": "https://www.dm.hr/p/d/2975761/ebelin-mini-spiralna-cetka-za-kosu-vise-vrsta",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:46:56.090Z",
-          "lastSeenAt": "2026-12-14T06:23:51.854Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Mini spiralna krtača za lase, več različic, 1 kos",
-          "url": "https://www.dm.si/p/d/2975761/ebelin-mini-spiralna-krtaca-za-lase-vec-razlicic",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:06:10.560Z",
-          "lastSeenAt": "2026-12-14T06:23:53.786Z",
-          "currentPriceCents": 315,
-          "currentPriceEurCents": 315,
-          "referencePriceCents": 315,
-          "referencePriceEurCents": 315
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Spiralentwirrbürste mini sortiert, 1 St",
-          "url": "https://www.dm.at/p/d/2975761/ebelin-spiralentwirrbuerste-mini-sortiert",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:33.242Z",
-          "lastSeenAt": "2026-12-14T06:23:57.328Z",
-          "currentPriceCents": 345,
-          "currentPriceEurCents": 345,
-          "referencePriceCents": 345,
-          "referencePriceEurCents": 345
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Spiralentwirrbürste mini, 1 St",
-          "url": "https://www.dm.de/p/d/2975761/ebelin-spiralentwirrbuerste-mini",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:53.255Z",
-          "lastSeenAt": "2026-12-14T06:24:04.293Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Mini spirálalakú hajbontó kefe, többféle, 1 db",
-          "url": "https://www.dm.hu/p/d/2975761/ebelin-mini-spiralalaku-hajbonto-kefe-tobbfele",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:01.877Z",
-          "lastSeenAt": "2026-12-14T06:24:06.675Z",
-          "currentPriceCents": 219900,
-          "currentPriceEurCents": 602,
-          "referencePriceCents": 219900,
-          "referencePriceEurCents": 602
+          "referencePriceEurCents": 546
         }
       ]
     }

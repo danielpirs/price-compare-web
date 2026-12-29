@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-28T13:59:00.687Z",
+  "generatedAt": "2026-12-29T13:22:41.043Z",
   "fx": {
-    "asOf": "2026-12-24",
+    "asOf": "2026-12-28",
     "rates": {
-      "USD": 1.0695,
-      "JPY": 173.21,
-      "CZK": 24.493,
-      "DKK": 7.4748,
-      "GBP": 0.83718,
-      "HUF": 365.58,
-      "PLN": 4.4243,
-      "RON": 5.3489,
-      "SEK": 11.238,
-      "CHF": 0.9249,
-      "ISK": 135.8,
-      "NOK": 10.664,
-      "TRY": 55.1905,
-      "AUD": 1.6412,
-      "BRL": 6.0418,
-      "CAD": 1.5362,
-      "CNY": 7.1433,
-      "HKD": 8.3825,
-      "IDR": 19709.66,
-      "ILS": 3.5323,
-      "INR": 99.3505,
-      "KRW": 1427.52,
-      "MXN": 21.322,
-      "MYR": 4.4481,
-      "NZD": 1.9855,
-      "PHP": 68.56,
-      "SGD": 1.3894,
-      "THB": 36.267,
-      "ZAR": 18.9841
+      "USD": 1.0677,
+      "JPY": 173.58,
+      "CZK": 24.518,
+      "DKK": 7.4747,
+      "GBP": 0.83538,
+      "HUF": 365.85,
+      "PLN": 4.443,
+      "RON": 5.3487,
+      "SEK": 11.2335,
+      "CHF": 0.9237,
+      "ISK": 135.6,
+      "NOK": 10.6288,
+      "TRY": 55.1446,
+      "AUD": 1.6424,
+      "BRL": 6.0621,
+      "CAD": 1.5321,
+      "CNY": 7.1355,
+      "HKD": 8.3699,
+      "IDR": 19696.93,
+      "ILS": 3.55,
+      "INR": 99.8255,
+      "KRW": 1430.08,
+      "MXN": 21.3089,
+      "MYR": 4.4496,
+      "NZD": 1.9853,
+      "PHP": 68.815,
+      "SGD": 1.3892,
+      "THB": 36.345,
+      "ZAR": 19.0743
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -400,6 +400,68 @@
       ]
     },
     {
+      "productId": 6865,
+      "name": "ultra sensitive sprej za sunčanje, SPF 50+, 150 ml",
+      "brand": "babylove",
+      "percentDiff": 287.8,
+      "cheapest": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 74900,
+        "currency": "HUF",
+        "priceEurCents": 205,
+        "isPromo": true,
+        "observedAt": "2026-12-29T12:26:42.620Z"
+      },
+      "mostExpensive": {
+        "countryCode": "DE",
+        "shopId": "dm-de",
+        "priceCents": 795,
+        "currency": "EUR",
+        "priceEurCents": 795,
+        "isPromo": false,
+        "observedAt": "2026-08-31T20:41:41.117Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 525,
+          "currency": "EUR",
+          "priceEurCents": 525,
+          "isPromo": true,
+          "observedAt": "2026-10-30T15:01:33.514Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 495,
+          "currency": "EUR",
+          "priceEurCents": 495,
+          "isPromo": true,
+          "observedAt": "2026-09-30T14:54:08.858Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 795,
+          "currency": "EUR",
+          "priceEurCents": 795,
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:41.117Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 74900,
+          "currency": "HUF",
+          "priceEurCents": 205,
+          "isPromo": true,
+          "observedAt": "2026-12-29T12:26:42.620Z"
+        }
+      ]
+    },
+    {
       "productId": 11075,
       "name": "Lubricated prezervativi, 12 kom.",
       "brand": "you&me",
@@ -588,7 +650,7 @@
       "productId": 2140,
       "name": "Spiralna četka za raščešljavanje kose – mačka,..., 1 kom.",
       "brand": "ebelin",
-      "percentDiff": 234.44,
+      "percentDiff": 233.89,
       "cheapest": {
         "countryCode": "SI",
         "shopId": "dm-si",
@@ -603,7 +665,7 @@
         "shopId": "dm-hu",
         "priceCents": 219900,
         "currency": "HUF",
-        "priceEurCents": 602,
+        "priceEurCents": 601,
         "isPromo": false,
         "observedAt": "2026-09-01T12:31:00.665Z"
       },
@@ -649,7 +711,7 @@
           "shopId": "dm-hu",
           "priceCents": 219900,
           "currency": "HUF",
-          "priceEurCents": 602,
+          "priceEurCents": 601,
           "isPromo": false,
           "observedAt": "2026-09-01T12:31:00.665Z"
         }
@@ -789,50 +851,6 @@
       ]
     },
     {
-      "productId": 8258,
-      "name": "Highlihter u stiku Summer on the go – 10, 5 g",
-      "brand": "alverde NATURKOSMETIK",
-      "percentDiff": 222.56,
-      "cheapest": {
-        "countryCode": "HR",
-        "shopId": "dm-hr",
-        "priceCents": 195,
-        "currency": "EUR",
-        "priceEurCents": 195,
-        "isPromo": true,
-        "observedAt": "2026-11-08T15:09:06.393Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 229900,
-        "currency": "HUF",
-        "priceEurCents": 629,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:31:00.665Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 195,
-          "currency": "EUR",
-          "priceEurCents": 195,
-          "isPromo": true,
-          "observedAt": "2026-11-08T15:09:06.393Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 229900,
-          "currency": "HUF",
-          "priceEurCents": 629,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:00.665Z"
-        }
-      ]
-    },
-    {
       "productId": 4300,
       "name": "Gesichtsmaske Panthenol (2x5 ml), 10 ml",
       "brand": "Schaebens",
@@ -873,6 +891,50 @@
           "priceEurCents": 45,
           "isPromo": true,
           "observedAt": "2026-12-04T10:15:06.015Z"
+        }
+      ]
+    },
+    {
+      "productId": 8258,
+      "name": "Highlihter u stiku Summer on the go – 10, 5 g",
+      "brand": "alverde NATURKOSMETIK",
+      "percentDiff": 222.05,
+      "cheapest": {
+        "countryCode": "HR",
+        "shopId": "dm-hr",
+        "priceCents": 195,
+        "currency": "EUR",
+        "priceEurCents": 195,
+        "isPromo": true,
+        "observedAt": "2026-11-08T15:09:06.393Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 229900,
+        "currency": "HUF",
+        "priceEurCents": 628,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:31:00.665Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 195,
+          "currency": "EUR",
+          "priceEurCents": 195,
+          "isPromo": true,
+          "observedAt": "2026-11-08T15:09:06.393Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 229900,
+          "currency": "HUF",
+          "priceEurCents": 628,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:00.665Z"
         }
       ]
     },
@@ -1022,13 +1084,13 @@
       "productId": 39854,
       "name": "Batterie Knopfzelle CR 2032 Lithium, 2 St",
       "brand": "Varta",
-      "percentDiff": 217.35,
+      "percentDiff": 218.81,
       "cheapest": {
         "countryCode": "HU",
         "shopId": "dm-hu",
         "priceCents": 79900,
         "currency": "HUF",
-        "priceEurCents": 219,
+        "priceEurCents": 218,
         "isPromo": false,
         "observedAt": "2026-09-01T12:31:00.665Z"
       },
@@ -1056,7 +1118,7 @@
           "shopId": "dm-hu",
           "priceCents": 79900,
           "currency": "HUF",
-          "priceEurCents": 219,
+          "priceEurCents": 218,
           "isPromo": false,
           "observedAt": "2026-09-01T12:31:00.665Z"
         }
@@ -1693,7 +1755,7 @@
       "productId": 27011,
       "name": "Hygienereiniger Waschmaschine Citrus, 250 g",
       "brand": "Frosch",
-      "percentDiff": 196.61,
+      "percentDiff": 196.27,
       "cheapest": {
         "countryCode": "AT",
         "shopId": "dm-at",
@@ -1708,7 +1770,7 @@
         "shopId": "dm-hu",
         "priceCents": 319900,
         "currency": "HUF",
-        "priceEurCents": 875,
+        "priceEurCents": 874,
         "isPromo": false,
         "observedAt": "2026-09-01T12:31:43.995Z"
       },
@@ -1736,7 +1798,7 @@
           "shopId": "dm-hu",
           "priceCents": 319900,
           "currency": "HUF",
-          "priceEurCents": 875,
+          "priceEurCents": 874,
           "isPromo": false,
           "observedAt": "2026-09-01T12:31:43.995Z"
         }
@@ -2035,11 +2097,11 @@
         {
           "countryCode": "SI",
           "shopId": "dm-si",
-          "priceCents": 110,
+          "priceCents": 95,
           "currency": "EUR",
-          "priceEurCents": 110,
+          "priceEurCents": 95,
           "isPromo": false,
-          "observedAt": "2026-10-29T15:12:12.737Z"
+          "observedAt": "2026-12-28T18:57:47.383Z"
         },
         {
           "countryCode": "AT",
@@ -2425,77 +2487,6 @@
       ]
     },
     {
-      "productId": 11362,
-      "name": "Olovka za oči – 020 Black, 5 g",
-      "brand": "MAX FACTOR",
-      "percentDiff": 187.46,
-      "cheapest": {
-        "countryCode": "DE",
-        "shopId": "dm-de",
-        "priceCents": 295,
-        "currency": "EUR",
-        "priceEurCents": 295,
-        "isPromo": false,
-        "observedAt": "2026-12-22T11:29:38.207Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 309900,
-        "currency": "HUF",
-        "priceEurCents": 848,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:31:26.625Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 790,
-          "currency": "EUR",
-          "priceEurCents": 790,
-          "isPromo": false,
-          "observedAt": "2026-09-23T13:37:05.414Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 785,
-          "currency": "EUR",
-          "priceEurCents": 785,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:32.828Z"
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 395,
-          "currency": "EUR",
-          "priceEurCents": 395,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:37:57.626Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 309900,
-          "currency": "HUF",
-          "priceEurCents": 848,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:26.625Z"
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 295,
-          "currency": "EUR",
-          "priceEurCents": 295,
-          "isPromo": false,
-          "observedAt": "2026-12-22T11:29:38.207Z"
-        }
-      ]
-    },
-    {
       "productId": 2456,
       "name": "Osvježivač za WC školjku – Flower Splash, 2 x 48 g, 96 g",
       "brand": "Denkmit",
@@ -2847,6 +2838,77 @@
           "priceEurCents": 273,
           "isPromo": false,
           "observedAt": "2026-11-25T14:15:57.962Z"
+        }
+      ]
+    },
+    {
+      "productId": 11362,
+      "name": "Olovka za oči – 020 Black, 5 g",
+      "brand": "MAX FACTOR",
+      "percentDiff": 187.12,
+      "cheapest": {
+        "countryCode": "DE",
+        "shopId": "dm-de",
+        "priceCents": 295,
+        "currency": "EUR",
+        "priceEurCents": 295,
+        "isPromo": false,
+        "observedAt": "2026-12-22T11:29:38.207Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 309900,
+        "currency": "HUF",
+        "priceEurCents": 847,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:31:26.625Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 790,
+          "currency": "EUR",
+          "priceEurCents": 790,
+          "isPromo": false,
+          "observedAt": "2026-09-23T13:37:05.414Z"
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 785,
+          "currency": "EUR",
+          "priceEurCents": 785,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:32.828Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 395,
+          "currency": "EUR",
+          "priceEurCents": 395,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:37:57.626Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 309900,
+          "currency": "HUF",
+          "priceEurCents": 847,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:26.625Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 295,
+          "currency": "EUR",
+          "priceEurCents": 295,
+          "isPromo": false,
+          "observedAt": "2026-12-22T11:29:38.207Z"
         }
       ]
     },
@@ -3235,7 +3297,7 @@
       "productId": 65887,
       "name": "Bio vaflji z začimbami spekulatius, 100 g",
       "brand": "dmBio",
-      "percentDiff": 180.51,
+      "percentDiff": 180,
       "cheapest": {
         "countryCode": "HR",
         "shopId": "dm-hr",
@@ -3250,7 +3312,7 @@
         "shopId": "dm-hu",
         "priceCents": 199900,
         "currency": "HUF",
-        "priceEurCents": 547,
+        "priceEurCents": 546,
         "isPromo": false,
         "observedAt": "2026-10-18T12:36:08.084Z"
       },
@@ -3287,7 +3349,7 @@
           "shopId": "dm-hu",
           "priceCents": 199900,
           "currency": "HUF",
-          "priceEurCents": 547,
+          "priceEurCents": 546,
           "isPromo": false,
           "observedAt": "2026-10-18T12:36:08.084Z"
         },
@@ -3306,7 +3368,7 @@
       "productId": 9912,
       "name": "Lip Liner Couture by Color Riche olovka za usne –..., 1,2 g",
       "brand": "L'ORÉAL PARiS",
-      "percentDiff": 176.96,
+      "percentDiff": 176.71,
       "cheapest": {
         "countryCode": "DE",
         "shopId": "dm-de",
@@ -3321,7 +3383,7 @@
         "shopId": "dm-hu",
         "priceCents": 399900,
         "currency": "HUF",
-        "priceEurCents": 1094,
+        "priceEurCents": 1093,
         "isPromo": false,
         "observedAt": "2026-09-01T12:31:30.809Z"
       },
@@ -3367,7 +3429,7 @@
           "shopId": "dm-hu",
           "priceCents": 399900,
           "currency": "HUF",
-          "priceEurCents": 1094,
+          "priceEurCents": 1093,
           "isPromo": false,
           "observedAt": "2026-09-01T12:31:30.809Z"
         }
@@ -3377,7 +3439,7 @@
       "productId": 12868,
       "name": "Infaillible Grip Micro-Fine tuš za oči – 01..., 4 ml",
       "brand": "L'ORÉAL PARiS",
-      "percentDiff": 176.16,
+      "percentDiff": 175.96,
       "cheapest": {
         "countryCode": "HR",
         "shopId": "dm-hr",
@@ -3392,7 +3454,7 @@
         "shopId": "dm-hu",
         "priceCents": 499900,
         "currency": "HUF",
-        "priceEurCents": 1367,
+        "priceEurCents": 1366,
         "isPromo": false,
         "observedAt": "2026-09-01T12:33:02.666Z"
       },
@@ -3429,7 +3491,7 @@
           "shopId": "dm-hu",
           "priceCents": 499900,
           "currency": "HUF",
-          "priceEurCents": 1367,
+          "priceEurCents": 1366,
           "isPromo": false,
           "observedAt": "2026-09-01T12:33:02.666Z"
         }
@@ -3473,7 +3535,7 @@
           "shopId": "dm-hu",
           "priceCents": 999900,
           "currency": "HUF",
-          "priceEurCents": 2735,
+          "priceEurCents": 2733,
           "isPromo": false,
           "observedAt": "2026-09-01T12:31:22.301Z"
         },
@@ -3492,7 +3554,7 @@
       "productId": 802,
       "name": "Alkalne baterije AAA – Micro, 50 kom.",
       "brand": "Paradies",
-      "percentDiff": 175.4,
+      "percentDiff": 175.25,
       "cheapest": {
         "countryCode": "HR",
         "shopId": "dm-hr",
@@ -3507,7 +3569,7 @@
         "shopId": "dm-hu",
         "priceCents": 699900,
         "currency": "HUF",
-        "priceEurCents": 1914,
+        "priceEurCents": 1913,
         "isPromo": false,
         "observedAt": "2026-09-01T12:33:11.663Z"
       },
@@ -3526,7 +3588,7 @@
           "shopId": "dm-hu",
           "priceCents": 699900,
           "currency": "HUF",
-          "priceEurCents": 1914,
+          "priceEurCents": 1913,
           "isPromo": false,
           "observedAt": "2026-09-01T12:33:11.663Z"
         }
@@ -3536,7 +3598,7 @@
       "productId": 14436,
       "name": "Strong Mind edt, 30 ml",
       "brand": "TOM TAILOR",
-      "percentDiff": 175.4,
+      "percentDiff": 175.25,
       "cheapest": {
         "countryCode": "HR",
         "shopId": "dm-hr",
@@ -3551,7 +3613,7 @@
         "shopId": "dm-hu",
         "priceCents": 699900,
         "currency": "HUF",
-        "priceEurCents": 1914,
+        "priceEurCents": 1913,
         "isPromo": false,
         "observedAt": "2026-10-19T15:34:37.210Z"
       },
@@ -3579,7 +3641,7 @@
           "shopId": "dm-hu",
           "priceCents": 699900,
           "currency": "HUF",
-          "priceEurCents": 1914,
+          "priceEurCents": 1913,
           "isPromo": false,
           "observedAt": "2026-10-19T15:34:37.210Z"
         }
@@ -3589,7 +3651,7 @@
       "productId": 8130,
       "name": "Primer u stiku Pore Filler, 3 g",
       "brand": "NYX PROFESSIONAL MAKEUP",
-      "percentDiff": 174.19,
+      "percentDiff": 173.93,
       "cheapest": {
         "countryCode": "SI",
         "shopId": "dm-si",
@@ -3604,7 +3666,7 @@
         "shopId": "dm-hu",
         "priceCents": 399900,
         "currency": "HUF",
-        "priceEurCents": 1094,
+        "priceEurCents": 1093,
         "isPromo": false,
         "observedAt": "2026-09-01T12:29:46.464Z"
       },
@@ -3641,7 +3703,7 @@
           "shopId": "dm-hu",
           "priceCents": 399900,
           "currency": "HUF",
-          "priceEurCents": 1094,
+          "priceEurCents": 1093,
           "isPromo": false,
           "observedAt": "2026-09-01T12:29:46.464Z"
         }
@@ -4014,7 +4076,7 @@
       "productId": 1798,
       "name": "Pena za čiščenje WC z aktivnim ogljem, 300 g",
       "brand": "Dr.Beckmann",
-      "percentDiff": 168.81,
+      "percentDiff": 168.47,
       "cheapest": {
         "countryCode": "DE",
         "shopId": "dm-de",
@@ -4029,7 +4091,7 @@
         "shopId": "dm-hu",
         "priceCents": 289900,
         "currency": "HUF",
-        "priceEurCents": 793,
+        "priceEurCents": 792,
         "isPromo": false,
         "observedAt": "2026-09-01T12:32:54.339Z"
       },
@@ -4057,7 +4119,7 @@
           "shopId": "dm-hu",
           "priceCents": 289900,
           "currency": "HUF",
-          "priceEurCents": 793,
+          "priceEurCents": 792,
           "isPromo": false,
           "observedAt": "2026-09-01T12:32:54.339Z"
         },
@@ -4462,77 +4524,6 @@
       ]
     },
     {
-      "productId": 2693,
-      "name": "Olovka za usne Duck Plump – 01 Ducking Clear, 0,33 g",
-      "brand": "NYX PROFESSIONAL MAKEUP",
-      "percentDiff": 160.4,
-      "cheapest": {
-        "countryCode": "SI",
-        "shopId": "dm-si",
-        "priceCents": 399,
-        "currency": "EUR",
-        "priceEurCents": 399,
-        "isPromo": true,
-        "observedAt": "2026-12-23T11:25:51.841Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 379900,
-        "currency": "HUF",
-        "priceEurCents": 1039,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:29:55.346Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 450,
-          "currency": "EUR",
-          "priceEurCents": 450,
-          "isPromo": true,
-          "observedAt": "2026-12-23T11:25:56.950Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 399,
-          "currency": "EUR",
-          "priceEurCents": 399,
-          "isPromo": true,
-          "observedAt": "2026-12-23T11:25:51.841Z"
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 895,
-          "currency": "EUR",
-          "priceEurCents": 895,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:50.459Z"
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 895,
-          "currency": "EUR",
-          "priceEurCents": 895,
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:48.279Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 379900,
-          "currency": "HUF",
-          "priceEurCents": 1039,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:29:55.346Z"
-        }
-      ]
-    },
-    {
       "productId": 130,
       "name": "Power Alkaline Mignon AA LR 6 baterije, 20 kom.",
       "brand": "Paradies",
@@ -4675,6 +4666,77 @@
       ]
     },
     {
+      "productId": 2693,
+      "name": "Olovka za usne Duck Plump – 01 Ducking Clear, 0,33 g",
+      "brand": "NYX PROFESSIONAL MAKEUP",
+      "percentDiff": 160.15,
+      "cheapest": {
+        "countryCode": "SI",
+        "shopId": "dm-si",
+        "priceCents": 399,
+        "currency": "EUR",
+        "priceEurCents": 399,
+        "isPromo": true,
+        "observedAt": "2026-12-23T11:25:51.841Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 379900,
+        "currency": "HUF",
+        "priceEurCents": 1038,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:29:55.346Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 450,
+          "currency": "EUR",
+          "priceEurCents": 450,
+          "isPromo": true,
+          "observedAt": "2026-12-23T11:25:56.950Z"
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 399,
+          "currency": "EUR",
+          "priceEurCents": 399,
+          "isPromo": true,
+          "observedAt": "2026-12-23T11:25:51.841Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 895,
+          "currency": "EUR",
+          "priceEurCents": 895,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:50.459Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 895,
+          "currency": "EUR",
+          "priceEurCents": 895,
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:48.279Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 379900,
+          "currency": "HUF",
+          "priceEurCents": 1038,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:29:55.346Z"
+        }
+      ]
+    },
+    {
       "productId": 215,
       "name": "Elastični češalj, 1 kom.",
       "brand": "ebelin",
@@ -4801,7 +4863,7 @@
           "shopId": "dm-hu",
           "priceCents": 30900,
           "currency": "HUF",
-          "priceEurCents": 85,
+          "priceEurCents": 84,
           "isPromo": false,
           "observedAt": "2026-09-01T12:30:28.210Z"
         }
@@ -5200,7 +5262,7 @@
           "shopId": "dm-hu",
           "priceCents": 64900,
           "currency": "HUF",
-          "priceEurCents": 178,
+          "priceEurCents": 177,
           "isPromo": false,
           "observedAt": "2026-12-13T00:01:52.775Z"
         }
@@ -5210,7 +5272,7 @@
       "productId": 4742,
       "name": "Geruchs-Entferner, 500 ml",
       "brand": "Dr. Beckmann",
-      "percentDiff": 158.55,
+      "percentDiff": 158.18,
       "cheapest": {
         "countryCode": "DE",
         "shopId": "dm-de",
@@ -5225,7 +5287,7 @@
         "shopId": "dm-hu",
         "priceCents": 259900,
         "currency": "HUF",
-        "priceEurCents": 711,
+        "priceEurCents": 710,
         "isPromo": false,
         "observedAt": "2026-09-01T12:31:10.517Z"
       },
@@ -5262,7 +5324,7 @@
           "shopId": "dm-hu",
           "priceCents": 259900,
           "currency": "HUF",
-          "priceEurCents": 711,
+          "priceEurCents": 710,
           "isPromo": false,
           "observedAt": "2026-09-01T12:31:10.517Z"
         }
@@ -5398,77 +5460,6 @@
           "priceEurCents": 205,
           "isPromo": false,
           "observedAt": "2026-09-01T12:32:09.419Z"
-        }
-      ]
-    },
-    {
-      "productId": 119,
-      "name": "Mlijeko za čišćenje lica, 200 ml",
-      "brand": "Balea",
-      "percentDiff": 157.65,
-      "cheapest": {
-        "countryCode": "DE",
-        "shopId": "dm-de",
-        "priceCents": 85,
-        "currency": "EUR",
-        "priceEurCents": 85,
-        "isPromo": false,
-        "observedAt": "2026-08-31T20:43:25.833Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 79900,
-        "currency": "HUF",
-        "priceEurCents": 219,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:32:16.800Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 115,
-          "currency": "EUR",
-          "priceEurCents": 115,
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:41:00.760Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 140,
-          "currency": "EUR",
-          "priceEurCents": 140,
-          "isPromo": false,
-          "observedAt": "2026-08-30T21:47:44.606Z"
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 125,
-          "currency": "EUR",
-          "priceEurCents": 125,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:38:04.233Z"
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 85,
-          "currency": "EUR",
-          "priceEurCents": 85,
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:43:25.833Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 79900,
-          "currency": "HUF",
-          "priceEurCents": 219,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:16.800Z"
         }
       ]
     },
@@ -5623,10 +5614,81 @@
       ]
     },
     {
+      "productId": 119,
+      "name": "Mlijeko za čišćenje lica, 200 ml",
+      "brand": "Balea",
+      "percentDiff": 156.47,
+      "cheapest": {
+        "countryCode": "DE",
+        "shopId": "dm-de",
+        "priceCents": 85,
+        "currency": "EUR",
+        "priceEurCents": 85,
+        "isPromo": false,
+        "observedAt": "2026-08-31T20:43:25.833Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 79900,
+        "currency": "HUF",
+        "priceEurCents": 218,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:32:16.800Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 115,
+          "currency": "EUR",
+          "priceEurCents": 115,
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:41:00.760Z"
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 140,
+          "currency": "EUR",
+          "priceEurCents": 140,
+          "isPromo": false,
+          "observedAt": "2026-08-30T21:47:44.606Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 125,
+          "currency": "EUR",
+          "priceEurCents": 125,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:38:04.233Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 85,
+          "currency": "EUR",
+          "priceEurCents": 85,
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:43:25.833Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 79900,
+          "currency": "HUF",
+          "priceEurCents": 218,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:16.800Z"
+        }
+      ]
+    },
+    {
       "productId": 11965,
       "name": "Marine Blue edp, 50 ml",
       "brand": "HACKETT LONDON",
-      "percentDiff": 156.12,
+      "percentDiff": 155.92,
       "cheapest": {
         "countryCode": "HR",
         "shopId": "dm-hr",
@@ -5641,7 +5703,7 @@
         "shopId": "dm-hu",
         "priceCents": 1399900,
         "currency": "HUF",
-        "priceEurCents": 3829,
+        "priceEurCents": 3826,
         "isPromo": false,
         "observedAt": "2026-10-19T15:34:35.501Z"
       },
@@ -5660,7 +5722,7 @@
           "shopId": "dm-hu",
           "priceCents": 1399900,
           "currency": "HUF",
-          "priceEurCents": 3829,
+          "priceEurCents": 3826,
           "isPromo": false,
           "observedAt": "2026-10-19T15:34:35.501Z"
         }
@@ -5670,7 +5732,7 @@
       "productId": 12732,
       "name": "Essential edp, 50 ml",
       "brand": "HACKETT LONDON",
-      "percentDiff": 156.12,
+      "percentDiff": 155.92,
       "cheapest": {
         "countryCode": "HR",
         "shopId": "dm-hr",
@@ -5685,7 +5747,7 @@
         "shopId": "dm-hu",
         "priceCents": 1399900,
         "currency": "HUF",
-        "priceEurCents": 3829,
+        "priceEurCents": 3826,
         "isPromo": false,
         "observedAt": "2026-10-21T13:44:49.512Z"
       },
@@ -5704,71 +5766,9 @@
           "shopId": "dm-hu",
           "priceCents": 1399900,
           "currency": "HUF",
-          "priceEurCents": 3829,
+          "priceEurCents": 3826,
           "isPromo": false,
           "observedAt": "2026-10-21T13:44:49.512Z"
-        }
-      ]
-    },
-    {
-      "productId": 2119,
-      "name": "Bio praženi indijski oreščki, obliti s čokolado z..., 90 g",
-      "brand": "dmBio",
-      "percentDiff": 155.33,
-      "cheapest": {
-        "countryCode": "HR",
-        "shopId": "dm-hr",
-        "priceCents": 150,
-        "currency": "EUR",
-        "priceEurCents": 150,
-        "isPromo": true,
-        "observedAt": "2026-12-26T14:52:55.389Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 139900,
-        "currency": "HUF",
-        "priceEurCents": 383,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:32:19.940Z"
-      },
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 215,
-          "currency": "EUR",
-          "priceEurCents": 215,
-          "isPromo": false,
-          "observedAt": "2026-12-26T14:52:53.813Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 139900,
-          "currency": "HUF",
-          "priceEurCents": 383,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:19.940Z"
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 150,
-          "currency": "EUR",
-          "priceEurCents": 150,
-          "isPromo": true,
-          "observedAt": "2026-12-26T14:52:55.389Z"
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 295,
-          "currency": "EUR",
-          "priceEurCents": 295,
-          "isPromo": false,
-          "observedAt": "2026-10-27T14:27:23.016Z"
         }
       ]
     },
@@ -5932,6 +5932,68 @@
       ]
     },
     {
+      "productId": 2119,
+      "name": "Bio praženi indijski oreščki, obliti s čokolado z..., 90 g",
+      "brand": "dmBio",
+      "percentDiff": 154.67,
+      "cheapest": {
+        "countryCode": "HR",
+        "shopId": "dm-hr",
+        "priceCents": 150,
+        "currency": "EUR",
+        "priceEurCents": 150,
+        "isPromo": true,
+        "observedAt": "2026-12-26T14:52:55.389Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 139900,
+        "currency": "HUF",
+        "priceEurCents": 382,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:32:19.940Z"
+      },
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 215,
+          "currency": "EUR",
+          "priceEurCents": 215,
+          "isPromo": false,
+          "observedAt": "2026-12-26T14:52:53.813Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 139900,
+          "currency": "HUF",
+          "priceEurCents": 382,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:19.940Z"
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 150,
+          "currency": "EUR",
+          "priceEurCents": 150,
+          "isPromo": true,
+          "observedAt": "2026-12-26T14:52:55.389Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 295,
+          "currency": "EUR",
+          "priceEurCents": 295,
+          "isPromo": false,
+          "observedAt": "2026-10-27T14:27:23.016Z"
+        }
+      ]
+    },
+    {
       "productId": 9523,
       "name": "Gel za čišćenje WC školjke – limun, 750 ml",
       "brand": "Denkmit",
@@ -5997,13 +6059,13 @@
       "productId": 7970,
       "name": "Jednokratni brijač Smooth Miami, 6 kom.",
       "brand": "Gillette Venus",
-      "percentDiff": 154.17,
+      "percentDiff": 154.65,
       "cheapest": {
         "countryCode": "HU",
         "shopId": "dm-hu",
         "priceCents": 196900,
         "currency": "HUF",
-        "priceEurCents": 539,
+        "priceEurCents": 538,
         "isPromo": false,
         "observedAt": "2026-09-01T12:30:13.724Z"
       },
@@ -6040,7 +6102,7 @@
           "shopId": "dm-hu",
           "priceCents": 196900,
           "currency": "HUF",
-          "priceEurCents": 539,
+          "priceEurCents": 538,
           "isPromo": false,
           "observedAt": "2026-09-01T12:30:13.724Z"
         }
@@ -6146,7 +6208,7 @@
           "shopId": "dm-hu",
           "priceCents": 449900,
           "currency": "HUF",
-          "priceEurCents": 1231,
+          "priceEurCents": 1230,
           "isPromo": false,
           "observedAt": "2026-09-01T12:31:02.831Z"
         }
@@ -6356,6 +6418,68 @@
       ]
     },
     {
+      "productId": 7293,
+      "name": "Miss Soleil jednokratne britvice colour collection, 4 kom.",
+      "brand": "BIC",
+      "percentDiff": 151.21,
+      "cheapest": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 75900,
+        "currency": "HUF",
+        "priceEurCents": 207,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:32:59.257Z"
+      },
+      "mostExpensive": {
+        "countryCode": "SI",
+        "shopId": "dm-si",
+        "priceCents": 520,
+        "currency": "EUR",
+        "priceEurCents": 520,
+        "isPromo": false,
+        "observedAt": "2026-11-29T13:18:36.695Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 450,
+          "currency": "EUR",
+          "priceEurCents": 450,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:42.747Z"
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 520,
+          "currency": "EUR",
+          "priceEurCents": 520,
+          "isPromo": false,
+          "observedAt": "2026-11-29T13:18:36.695Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 345,
+          "currency": "EUR",
+          "priceEurCents": 345,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:41.260Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 75900,
+          "currency": "HUF",
+          "priceEurCents": 207,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:59.257Z"
+        }
+      ]
+    },
+    {
       "productId": 14243,
       "name": "Iconiq Blue edt, 100 ml",
       "brand": "bugatti",
@@ -6497,64 +6621,55 @@
       ]
     },
     {
-      "productId": 7293,
-      "name": "Miss Soleil jednokratne britvice colour collection, 4 kom.",
-      "brand": "BIC",
-      "percentDiff": 150,
+      "productId": 5265,
+      "name": "Potpuna hrana za pse – perad, 3 kg",
+      "brand": "DEIN BESTES",
+      "percentDiff": 150.17,
       "cheapest": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 75900,
-        "currency": "HUF",
-        "priceEurCents": 208,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:32:59.257Z"
-      },
-      "mostExpensive": {
         "countryCode": "SI",
         "shopId": "dm-si",
-        "priceCents": 520,
+        "priceCents": 295,
         "currency": "EUR",
-        "priceEurCents": 520,
+        "priceEurCents": 295,
+        "isPromo": true,
+        "observedAt": "2026-12-29T12:26:18.064Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 269900,
+        "currency": "HUF",
+        "priceEurCents": 738,
         "isPromo": false,
-        "observedAt": "2026-11-29T13:18:36.695Z"
+        "observedAt": "2026-09-01T12:30:17.495Z"
       },
       "countries": [
         {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 450,
-          "currency": "EUR",
-          "priceEurCents": 450,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:42.747Z"
-        },
-        {
           "countryCode": "SI",
           "shopId": "dm-si",
-          "priceCents": 520,
+          "priceCents": 295,
           "currency": "EUR",
-          "priceEurCents": 520,
-          "isPromo": false,
-          "observedAt": "2026-11-29T13:18:36.695Z"
+          "priceEurCents": 295,
+          "isPromo": true,
+          "observedAt": "2026-12-29T12:26:18.064Z"
         },
         {
           "countryCode": "AT",
           "shopId": "dm-at",
-          "priceCents": 345,
+          "priceCents": 395,
           "currency": "EUR",
-          "priceEurCents": 345,
+          "priceEurCents": 395,
           "isPromo": false,
-          "observedAt": "2026-08-30T22:36:41.260Z"
+          "observedAt": "2026-08-30T22:36:39.471Z"
         },
         {
           "countryCode": "HU",
           "shopId": "dm-hu",
-          "priceCents": 75900,
+          "priceCents": 269900,
           "currency": "HUF",
-          "priceEurCents": 208,
+          "priceEurCents": 738,
           "isPromo": false,
-          "observedAt": "2026-09-01T12:32:59.257Z"
+          "observedAt": "2026-09-01T12:30:17.495Z"
         }
       ]
     },
@@ -6816,50 +6931,6 @@
       ]
     },
     {
-      "productId": 7651,
-      "name": "Blu edp, 60 ml",
-      "brand": "bugatti",
-      "percentDiff": 147.44,
-      "cheapest": {
-        "countryCode": "HR",
-        "shopId": "dm-hr",
-        "priceCents": 995,
-        "currency": "EUR",
-        "priceEurCents": 995,
-        "isPromo": true,
-        "observedAt": "2026-11-14T11:25:45.850Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 899900,
-        "currency": "HUF",
-        "priceEurCents": 2462,
-        "isPromo": false,
-        "observedAt": "2026-10-15T13:23:25.815Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 995,
-          "currency": "EUR",
-          "priceEurCents": 995,
-          "isPromo": true,
-          "observedAt": "2026-11-14T11:25:45.850Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 899900,
-          "currency": "HUF",
-          "priceEurCents": 2462,
-          "isPromo": false,
-          "observedAt": "2026-10-15T13:23:25.815Z"
-        }
-      ]
-    },
-    {
       "productId": 2502,
       "name": "Vreće za smeće s ručkama – 50 l, 20 kom.",
       "brand": "Profissimo",
@@ -6993,6 +7064,50 @@
       ]
     },
     {
+      "productId": 7651,
+      "name": "Blu edp, 60 ml",
+      "brand": "bugatti",
+      "percentDiff": 147.24,
+      "cheapest": {
+        "countryCode": "HR",
+        "shopId": "dm-hr",
+        "priceCents": 995,
+        "currency": "EUR",
+        "priceEurCents": 995,
+        "isPromo": true,
+        "observedAt": "2026-11-14T11:25:45.850Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 899900,
+        "currency": "HUF",
+        "priceEurCents": 2460,
+        "isPromo": false,
+        "observedAt": "2026-10-15T13:23:25.815Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 995,
+          "currency": "EUR",
+          "priceEurCents": 995,
+          "isPromo": true,
+          "observedAt": "2026-11-14T11:25:45.850Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 899900,
+          "currency": "HUF",
+          "priceEurCents": 2460,
+          "isPromo": false,
+          "observedAt": "2026-10-15T13:23:25.815Z"
+        }
+      ]
+    },
+    {
       "productId": 54877,
       "name": "Eisen + C Brausetabletten 20 St, 82 g",
       "brand": "Mivolis",
@@ -7042,59 +7157,6 @@
           "priceEurCents": 65,
           "isPromo": false,
           "observedAt": "2026-11-27T21:11:39.875Z"
-        }
-      ]
-    },
-    {
-      "productId": 36567,
-      "name": "Ohrstöpsel Aqua, 6 St",
-      "brand": "Ohropax",
-      "percentDiff": 145.84,
-      "cheapest": {
-        "countryCode": "DE",
-        "shopId": "dm-de",
-        "priceCents": 445,
-        "currency": "EUR",
-        "priceEurCents": 445,
-        "isPromo": false,
-        "observedAt": "2026-08-31T20:40:35.778Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 399900,
-        "currency": "HUF",
-        "priceEurCents": 1094,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:31:12.182Z"
-      },
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 535,
-          "currency": "EUR",
-          "priceEurCents": 535,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:37:44.231Z"
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 445,
-          "currency": "EUR",
-          "priceEurCents": 445,
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:35.778Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 399900,
-          "currency": "HUF",
-          "priceEurCents": 1094,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:12.182Z"
         }
       ]
     },
@@ -7201,6 +7263,59 @@
           "priceEurCents": 120,
           "isPromo": false,
           "observedAt": "2026-09-01T12:30:32.566Z"
+        }
+      ]
+    },
+    {
+      "productId": 36567,
+      "name": "Ohrstöpsel Aqua, 6 St",
+      "brand": "Ohropax",
+      "percentDiff": 145.62,
+      "cheapest": {
+        "countryCode": "DE",
+        "shopId": "dm-de",
+        "priceCents": 445,
+        "currency": "EUR",
+        "priceEurCents": 445,
+        "isPromo": false,
+        "observedAt": "2026-08-31T20:40:35.778Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 399900,
+        "currency": "HUF",
+        "priceEurCents": 1093,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:31:12.182Z"
+      },
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 535,
+          "currency": "EUR",
+          "priceEurCents": 535,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:37:44.231Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 445,
+          "currency": "EUR",
+          "priceEurCents": 445,
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:35.778Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 399900,
+          "currency": "HUF",
+          "priceEurCents": 1093,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:12.182Z"
         }
       ]
     },
@@ -7347,121 +7462,6 @@
       ]
     },
     {
-      "productId": 6933,
-      "name": "Moonlights Petals mirisna vodica, 250 ml",
-      "brand": "women'secret",
-      "percentDiff": 143.53,
-      "cheapest": {
-        "countryCode": "HR",
-        "shopId": "dm-hr",
-        "priceCents": 595,
-        "currency": "EUR",
-        "priceEurCents": 595,
-        "isPromo": true,
-        "observedAt": "2026-12-02T13:50:28.026Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 529900,
-        "currency": "HUF",
-        "priceEurCents": 1449,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:31:12.182Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 595,
-          "currency": "EUR",
-          "priceEurCents": 595,
-          "isPromo": true,
-          "observedAt": "2026-12-02T13:50:28.026Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 1100,
-          "currency": "EUR",
-          "priceEurCents": 1100,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:55.159Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 529900,
-          "currency": "HUF",
-          "priceEurCents": 1449,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:12.182Z"
-        }
-      ]
-    },
-    {
-      "productId": 6934,
-      "name": "Over Rose mirisna vodica, 250 ml",
-      "brand": "women'secret",
-      "percentDiff": 143.53,
-      "cheapest": {
-        "countryCode": "HR",
-        "shopId": "dm-hr",
-        "priceCents": 595,
-        "currency": "EUR",
-        "priceEurCents": 595,
-        "isPromo": true,
-        "observedAt": "2026-12-07T21:49:21.971Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 529900,
-        "currency": "HUF",
-        "priceEurCents": 1449,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:31:40.170Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 595,
-          "currency": "EUR",
-          "priceEurCents": 595,
-          "isPromo": true,
-          "observedAt": "2026-12-07T21:49:21.971Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 1100,
-          "currency": "EUR",
-          "priceEurCents": 1100,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:08.864Z"
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 1295,
-          "currency": "EUR",
-          "priceEurCents": 1295,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:37:34.729Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 529900,
-          "currency": "HUF",
-          "priceEurCents": 1449,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:40.170Z"
-        }
-      ]
-    },
-    {
       "productId": 7521,
       "name": "Žileti Classic, 10 kom.",
       "brand": "Balea MEN",
@@ -7529,6 +7529,121 @@
           "priceEurCents": 76,
           "isPromo": false,
           "observedAt": "2026-09-01T12:32:02.558Z"
+        }
+      ]
+    },
+    {
+      "productId": 6933,
+      "name": "Moonlights Petals mirisna vodica, 250 ml",
+      "brand": "women'secret",
+      "percentDiff": 143.36,
+      "cheapest": {
+        "countryCode": "HR",
+        "shopId": "dm-hr",
+        "priceCents": 595,
+        "currency": "EUR",
+        "priceEurCents": 595,
+        "isPromo": true,
+        "observedAt": "2026-12-02T13:50:28.026Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 529900,
+        "currency": "HUF",
+        "priceEurCents": 1448,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:31:12.182Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 595,
+          "currency": "EUR",
+          "priceEurCents": 595,
+          "isPromo": true,
+          "observedAt": "2026-12-02T13:50:28.026Z"
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 1100,
+          "currency": "EUR",
+          "priceEurCents": 1100,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:55.159Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 529900,
+          "currency": "HUF",
+          "priceEurCents": 1448,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:12.182Z"
+        }
+      ]
+    },
+    {
+      "productId": 6934,
+      "name": "Over Rose mirisna vodica, 250 ml",
+      "brand": "women'secret",
+      "percentDiff": 143.36,
+      "cheapest": {
+        "countryCode": "HR",
+        "shopId": "dm-hr",
+        "priceCents": 595,
+        "currency": "EUR",
+        "priceEurCents": 595,
+        "isPromo": true,
+        "observedAt": "2026-12-07T21:49:21.971Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 529900,
+        "currency": "HUF",
+        "priceEurCents": 1448,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:31:40.170Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 595,
+          "currency": "EUR",
+          "priceEurCents": 595,
+          "isPromo": true,
+          "observedAt": "2026-12-07T21:49:21.971Z"
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 1100,
+          "currency": "EUR",
+          "priceEurCents": 1100,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:08.864Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 1295,
+          "currency": "EUR",
+          "priceEurCents": 1295,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:37:34.729Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 529900,
+          "currency": "HUF",
+          "priceEurCents": 1448,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:40.170Z"
         }
       ]
     },
@@ -7607,7 +7722,7 @@
       "productId": 10277,
       "name": "Sredstvo za popravak bijele boje, 75 ml",
       "brand": "Erdal",
-      "percentDiff": 143.11,
+      "percentDiff": 142.67,
       "cheapest": {
         "countryCode": "SI",
         "shopId": "dm-si",
@@ -7622,7 +7737,7 @@
         "shopId": "dm-hu",
         "priceCents": 199900,
         "currency": "HUF",
-        "priceEurCents": 547,
+        "priceEurCents": 546,
         "isPromo": false,
         "observedAt": "2026-09-01T12:32:51.781Z"
       },
@@ -7668,7 +7783,7 @@
           "shopId": "dm-hu",
           "priceCents": 199900,
           "currency": "HUF",
-          "priceEurCents": 547,
+          "priceEurCents": 546,
           "isPromo": false,
           "observedAt": "2026-09-01T12:32:51.781Z"
         }
@@ -7724,130 +7839,6 @@
           "priceEurCents": 163,
           "isPromo": false,
           "observedAt": "2026-09-01T12:30:45.278Z"
-        }
-      ]
-    },
-    {
-      "productId": 10045,
-      "name": "Korektor u stiku Pro Fix – 0.1 Green, 1,6 g",
-      "brand": "NYX PROFESSIONAL MAKEUP",
-      "percentDiff": 142.28,
-      "cheapest": {
-        "countryCode": "HR",
-        "shopId": "dm-hr",
-        "priceCents": 395,
-        "currency": "EUR",
-        "priceEurCents": 395,
-        "isPromo": true,
-        "observedAt": "2026-12-12T05:49:33.554Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 349900,
-        "currency": "HUF",
-        "priceEurCents": 957,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:29:46.464Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 395,
-          "currency": "EUR",
-          "priceEurCents": 395,
-          "isPromo": true,
-          "observedAt": "2026-12-12T05:49:33.554Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 845,
-          "currency": "EUR",
-          "priceEurCents": 845,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:11.027Z"
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 795,
-          "currency": "EUR",
-          "priceEurCents": 795,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:37:53.002Z"
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 795,
-          "currency": "EUR",
-          "priceEurCents": 795,
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:33.730Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 349900,
-          "currency": "HUF",
-          "priceEurCents": 957,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:29:46.464Z"
-        }
-      ]
-    },
-    {
-      "productId": 26374,
-      "name": "Socken mit Bio-Baumwolle schwarz, Gr. 35-38 (2..., 4 St",
-      "brand": "Fascino",
-      "percentDiff": 142.28,
-      "cheapest": {
-        "countryCode": "DE",
-        "shopId": "dm-de",
-        "priceCents": 395,
-        "currency": "EUR",
-        "priceEurCents": 395,
-        "isPromo": false,
-        "observedAt": "2026-08-31T20:40:16.904Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 349900,
-        "currency": "HUF",
-        "priceEurCents": 957,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:30:10.466Z"
-      },
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 595,
-          "currency": "EUR",
-          "priceEurCents": 595,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:49.054Z"
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 395,
-          "currency": "EUR",
-          "priceEurCents": 395,
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:16.904Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 349900,
-          "currency": "HUF",
-          "priceEurCents": 957,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:10.466Z"
         }
       ]
     },
@@ -8344,6 +8335,130 @@
           "priceEurCents": 157,
           "isPromo": false,
           "observedAt": "2026-09-01T12:29:55.346Z"
+        }
+      ]
+    },
+    {
+      "productId": 10045,
+      "name": "Korektor u stiku Pro Fix – 0.1 Green, 1,6 g",
+      "brand": "NYX PROFESSIONAL MAKEUP",
+      "percentDiff": 142.03,
+      "cheapest": {
+        "countryCode": "HR",
+        "shopId": "dm-hr",
+        "priceCents": 395,
+        "currency": "EUR",
+        "priceEurCents": 395,
+        "isPromo": true,
+        "observedAt": "2026-12-12T05:49:33.554Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 349900,
+        "currency": "HUF",
+        "priceEurCents": 956,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:29:46.464Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 395,
+          "currency": "EUR",
+          "priceEurCents": 395,
+          "isPromo": true,
+          "observedAt": "2026-12-12T05:49:33.554Z"
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 845,
+          "currency": "EUR",
+          "priceEurCents": 845,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:11.027Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 795,
+          "currency": "EUR",
+          "priceEurCents": 795,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:37:53.002Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 795,
+          "currency": "EUR",
+          "priceEurCents": 795,
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:33.730Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 349900,
+          "currency": "HUF",
+          "priceEurCents": 956,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:29:46.464Z"
+        }
+      ]
+    },
+    {
+      "productId": 26374,
+      "name": "Socken mit Bio-Baumwolle schwarz, Gr. 35-38 (2..., 4 St",
+      "brand": "Fascino",
+      "percentDiff": 142.03,
+      "cheapest": {
+        "countryCode": "DE",
+        "shopId": "dm-de",
+        "priceCents": 395,
+        "currency": "EUR",
+        "priceEurCents": 395,
+        "isPromo": false,
+        "observedAt": "2026-08-31T20:40:16.904Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 349900,
+        "currency": "HUF",
+        "priceEurCents": 956,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:30:10.466Z"
+      },
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 595,
+          "currency": "EUR",
+          "priceEurCents": 595,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:49.054Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 395,
+          "currency": "EUR",
+          "priceEurCents": 395,
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:16.904Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 349900,
+          "currency": "HUF",
+          "priceEurCents": 956,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:10.466Z"
         }
       ]
     },
@@ -8922,121 +9037,6 @@
       ]
     },
     {
-      "productId": 754,
-      "name": "Deterdžent za strojno pranje posuđa, 1,5 kg",
-      "brand": "Denkmit",
-      "percentDiff": 141.02,
-      "cheapest": {
-        "countryCode": "DE",
-        "shopId": "dm-de",
-        "priceCents": 295,
-        "currency": "EUR",
-        "priceEurCents": 295,
-        "isPromo": false,
-        "observedAt": "2026-08-31T20:41:36.786Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 259900,
-        "currency": "HUF",
-        "priceEurCents": 711,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:31:07.865Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 395,
-          "currency": "EUR",
-          "priceEurCents": 395,
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:47:18.472Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 495,
-          "currency": "EUR",
-          "priceEurCents": 495,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:00.003Z"
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 395,
-          "currency": "EUR",
-          "priceEurCents": 395,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:52.153Z"
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 295,
-          "currency": "EUR",
-          "priceEurCents": 295,
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:36.786Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 259900,
-          "currency": "HUF",
-          "priceEurCents": 711,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:07.865Z"
-        }
-      ]
-    },
-    {
-      "productId": 7757,
-      "name": "Maska za stopala Coconut, 2 kom.",
-      "brand": "7th Heaven",
-      "percentDiff": 141.02,
-      "cheapest": {
-        "countryCode": "HR",
-        "shopId": "dm-hr",
-        "priceCents": 295,
-        "currency": "EUR",
-        "priceEurCents": 295,
-        "isPromo": false,
-        "observedAt": "2026-08-30T22:32:45.205Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 259900,
-        "currency": "HUF",
-        "priceEurCents": 711,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:32:49.604Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 295,
-          "currency": "EUR",
-          "priceEurCents": 295,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:45.205Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 259900,
-          "currency": "HUF",
-          "priceEurCents": 711,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:49.604Z"
-        }
-      ]
-    },
-    {
       "productId": 6347,
       "name": "Trimer za oblikovanje obrva, više vrsta, 3 kom.",
       "brand": "ebelin",
@@ -9189,7 +9189,7 @@
           "shopId": "dm-hu",
           "priceCents": 599900,
           "currency": "HUF",
-          "priceEurCents": 1641,
+          "priceEurCents": 1640,
           "isPromo": false,
           "observedAt": "2026-10-19T15:34:35.501Z"
         },
@@ -9219,6 +9219,121 @@
           "priceEurCents": 1450,
           "isPromo": false,
           "observedAt": "2026-11-18T17:13:05.561Z"
+        }
+      ]
+    },
+    {
+      "productId": 754,
+      "name": "Deterdžent za strojno pranje posuđa, 1,5 kg",
+      "brand": "Denkmit",
+      "percentDiff": 140.68,
+      "cheapest": {
+        "countryCode": "DE",
+        "shopId": "dm-de",
+        "priceCents": 295,
+        "currency": "EUR",
+        "priceEurCents": 295,
+        "isPromo": false,
+        "observedAt": "2026-08-31T20:41:36.786Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 259900,
+        "currency": "HUF",
+        "priceEurCents": 710,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:31:07.865Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 395,
+          "currency": "EUR",
+          "priceEurCents": 395,
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:47:18.472Z"
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 495,
+          "currency": "EUR",
+          "priceEurCents": 495,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:00.003Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 395,
+          "currency": "EUR",
+          "priceEurCents": 395,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:52.153Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 295,
+          "currency": "EUR",
+          "priceEurCents": 295,
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:36.786Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 259900,
+          "currency": "HUF",
+          "priceEurCents": 710,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:07.865Z"
+        }
+      ]
+    },
+    {
+      "productId": 7757,
+      "name": "Maska za stopala Coconut, 2 kom.",
+      "brand": "7th Heaven",
+      "percentDiff": 140.68,
+      "cheapest": {
+        "countryCode": "HR",
+        "shopId": "dm-hr",
+        "priceCents": 295,
+        "currency": "EUR",
+        "priceEurCents": 295,
+        "isPromo": false,
+        "observedAt": "2026-08-30T22:32:45.205Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 259900,
+        "currency": "HUF",
+        "priceEurCents": 710,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:32:49.604Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 295,
+          "currency": "EUR",
+          "priceEurCents": 295,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:45.205Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 259900,
+          "currency": "HUF",
+          "priceEurCents": 710,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:49.604Z"
         }
       ]
     },
@@ -9297,7 +9412,7 @@
       "productId": 11681,
       "name": "Kvinoja, 500 g",
       "brand": "dmBio",
-      "percentDiff": 140,
+      "percentDiff": 139.65,
       "cheapest": {
         "countryCode": "DE",
         "shopId": "dm-de",
@@ -9312,7 +9427,7 @@
         "shopId": "dm-hu",
         "priceCents": 249900,
         "currency": "HUF",
-        "priceEurCents": 684,
+        "priceEurCents": 683,
         "isPromo": false,
         "observedAt": "2026-11-24T19:29:24.741Z"
       },
@@ -9358,7 +9473,7 @@
           "shopId": "dm-hu",
           "priceCents": 249900,
           "currency": "HUF",
-          "priceEurCents": 684,
+          "priceEurCents": 683,
           "isPromo": false,
           "observedAt": "2026-11-24T19:29:24.741Z"
         }
@@ -9430,7 +9545,7 @@
       "productId": 2670,
       "name": "Sjajilo za usne – 09 Strike a Rose, 7 ml",
       "brand": "NYX PROFESSIONAL MAKEUP",
-      "percentDiff": 138.99,
+      "percentDiff": 138.82,
       "cheapest": {
         "countryCode": "HR",
         "shopId": "dm-hr",
@@ -9445,7 +9560,7 @@
         "shopId": "dm-hu",
         "priceCents": 519900,
         "currency": "HUF",
-        "priceEurCents": 1422,
+        "priceEurCents": 1421,
         "isPromo": false,
         "observedAt": "2026-09-01T12:29:55.346Z"
       },
@@ -9473,7 +9588,7 @@
           "shopId": "dm-hu",
           "priceCents": 519900,
           "currency": "HUF",
-          "priceEurCents": 1422,
+          "priceEurCents": 1421,
           "isPromo": false,
           "observedAt": "2026-09-01T12:29:55.346Z"
         }
@@ -9607,7 +9722,7 @@
       "productId": 3235,
       "name": "Dnevna krema proti gubam Vital, ZF 15, 50 ml",
       "brand": "Balea",
-      "percentDiff": 138.46,
+      "percentDiff": 137.95,
       "cheapest": {
         "countryCode": "DE",
         "shopId": "dm-de",
@@ -9622,7 +9737,7 @@
         "shopId": "dm-hu",
         "priceCents": 169900,
         "currency": "HUF",
-        "priceEurCents": 465,
+        "priceEurCents": 464,
         "isPromo": false,
         "observedAt": "2026-09-01T12:31:30.809Z"
       },
@@ -9659,7 +9774,7 @@
           "shopId": "dm-hu",
           "priceCents": 169900,
           "currency": "HUF",
-          "priceEurCents": 465,
+          "priceEurCents": 464,
           "isPromo": false,
           "observedAt": "2026-09-01T12:31:30.809Z"
         },
@@ -9739,7 +9854,7 @@
           "shopId": "dm-hu",
           "priceCents": 109900,
           "currency": "HUF",
-          "priceEurCents": 301,
+          "priceEurCents": 300,
           "isPromo": false,
           "observedAt": "2026-11-24T19:29:23.149Z"
         }
@@ -9802,7 +9917,7 @@
       "productId": 14966,
       "name": "Telescopic Lift maskara – Extra Black, 9,9 ml",
       "brand": "L'ORÉAL PARiS",
-      "percentDiff": 137.83,
+      "percentDiff": 137.68,
       "cheapest": {
         "countryCode": "HR",
         "shopId": "dm-hr",
@@ -9817,7 +9932,7 @@
         "shopId": "dm-hu",
         "priceCents": 599900,
         "currency": "HUF",
-        "priceEurCents": 1641,
+        "priceEurCents": 1640,
         "isPromo": false,
         "observedAt": "2026-09-01T12:32:04.843Z"
       },
@@ -9863,9 +9978,80 @@
           "shopId": "dm-hu",
           "priceCents": 599900,
           "currency": "HUF",
-          "priceEurCents": 1641,
+          "priceEurCents": 1640,
           "isPromo": false,
           "observedAt": "2026-09-01T12:32:04.843Z"
+        }
+      ]
+    },
+    {
+      "productId": 8566,
+      "name": "Sprej za intenzivnu njegu osjetljive kože lica i..., 150 ml",
+      "brand": "SUNDANCE",
+      "percentDiff": 137.29,
+      "cheapest": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 64900,
+        "currency": "HUF",
+        "priceEurCents": 177,
+        "isPromo": true,
+        "observedAt": "2026-10-02T14:43:03.685Z"
+      },
+      "mostExpensive": {
+        "countryCode": "SI",
+        "shopId": "dm-si",
+        "priceCents": 420,
+        "currency": "EUR",
+        "priceEurCents": 420,
+        "isPromo": true,
+        "observedAt": "2026-10-03T19:13:34.932Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 335,
+          "currency": "EUR",
+          "priceEurCents": 335,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:50.495Z"
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 420,
+          "currency": "EUR",
+          "priceEurCents": 420,
+          "isPromo": true,
+          "observedAt": "2026-10-03T19:13:34.932Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 345,
+          "currency": "EUR",
+          "priceEurCents": 345,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:57.773Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 295,
+          "currency": "EUR",
+          "priceEurCents": 295,
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:41.117Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 64900,
+          "currency": "HUF",
+          "priceEurCents": 177,
+          "isPromo": true,
+          "observedAt": "2026-10-02T14:43:03.685Z"
         }
       ]
     },
@@ -10153,174 +10339,6 @@
       ]
     },
     {
-      "productId": 11653,
-      "name": "Blush edt, 20 ml",
-      "brand": "Betty Barclay",
-      "percentDiff": 136.12,
-      "cheapest": {
-        "countryCode": "HR",
-        "shopId": "dm-hr",
-        "priceCents": 695,
-        "currency": "EUR",
-        "priceEurCents": 695,
-        "isPromo": true,
-        "observedAt": "2026-12-14T06:23:49.863Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 599900,
-        "currency": "HUF",
-        "priceEurCents": 1641,
-        "isPromo": false,
-        "observedAt": "2026-10-14T13:41:20.909Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 695,
-          "currency": "EUR",
-          "priceEurCents": 695,
-          "isPromo": true,
-          "observedAt": "2026-12-14T06:23:49.863Z"
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 1595,
-          "currency": "EUR",
-          "priceEurCents": 1595,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:37.949Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 599900,
-          "currency": "HUF",
-          "priceEurCents": 1641,
-          "isPromo": false,
-          "observedAt": "2026-10-14T13:41:20.909Z"
-        }
-      ]
-    },
-    {
-      "productId": 48704,
-      "name": "Eau de Toilette, 20 ml",
-      "brand": "Gabriela Sabatini",
-      "percentDiff": 136.12,
-      "cheapest": {
-        "countryCode": "DE",
-        "shopId": "dm-de",
-        "priceCents": 695,
-        "currency": "EUR",
-        "priceEurCents": 695,
-        "isPromo": false,
-        "observedAt": "2026-11-14T11:25:53.463Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 599900,
-        "currency": "HUF",
-        "priceEurCents": 1641,
-        "isPromo": false,
-        "observedAt": "2026-10-15T13:23:25.815Z"
-      },
-      "countries": [
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 695,
-          "currency": "EUR",
-          "priceEurCents": 695,
-          "isPromo": false,
-          "observedAt": "2026-11-14T11:25:53.463Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 599900,
-          "currency": "HUF",
-          "priceEurCents": 1641,
-          "isPromo": false,
-          "observedAt": "2026-10-15T13:23:25.815Z"
-        }
-      ]
-    },
-    {
-      "productId": 6222,
-      "name": "Bademi, 200 g",
-      "brand": "dmBio",
-      "percentDiff": 136.08,
-      "cheapest": {
-        "countryCode": "DE",
-        "shopId": "dm-de",
-        "priceCents": 255,
-        "currency": "EUR",
-        "priceEurCents": 255,
-        "isPromo": false,
-        "observedAt": "2026-08-31T20:43:01.151Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 219900,
-        "currency": "HUF",
-        "priceEurCents": 602,
-        "isPromo": false,
-        "observedAt": "2026-11-13T12:09:07.830Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 295,
-          "currency": "EUR",
-          "priceEurCents": 295,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:35.997Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 325,
-          "currency": "EUR",
-          "priceEurCents": 325,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:27.343Z"
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 325,
-          "currency": "EUR",
-          "priceEurCents": 325,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:34.775Z"
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 255,
-          "currency": "EUR",
-          "priceEurCents": 255,
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:43:01.151Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 219900,
-          "currency": "HUF",
-          "priceEurCents": 602,
-          "isPromo": false,
-          "observedAt": "2026-11-13T12:09:07.830Z"
-        }
-      ]
-    },
-    {
       "productId": 2254,
       "name": "Vaba za muhe, v obliki nalepk, 4 kos",
       "brand": "Profissimo",
@@ -10438,7 +10456,7 @@
           "shopId": "dm-hu",
           "priceCents": 64900,
           "currency": "HUF",
-          "priceEurCents": 178,
+          "priceEurCents": 177,
           "isPromo": false,
           "observedAt": "2026-09-01T12:32:11.497Z"
         }
@@ -10560,73 +10578,99 @@
       ]
     },
     {
-      "productId": 8566,
-      "name": "Sprej za intenzivnu njegu osjetljive kože lica i..., 150 ml",
-      "brand": "SUNDANCE",
-      "percentDiff": 135.96,
+      "productId": 11653,
+      "name": "Blush edt, 20 ml",
+      "brand": "Betty Barclay",
+      "percentDiff": 135.97,
       "cheapest": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 64900,
-        "currency": "HUF",
-        "priceEurCents": 178,
+        "countryCode": "HR",
+        "shopId": "dm-hr",
+        "priceCents": 695,
+        "currency": "EUR",
+        "priceEurCents": 695,
         "isPromo": true,
-        "observedAt": "2026-10-02T14:43:03.685Z"
+        "observedAt": "2026-12-14T06:23:49.863Z"
       },
       "mostExpensive": {
-        "countryCode": "SI",
-        "shopId": "dm-si",
-        "priceCents": 420,
-        "currency": "EUR",
-        "priceEurCents": 420,
-        "isPromo": true,
-        "observedAt": "2026-10-03T19:13:34.932Z"
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 599900,
+        "currency": "HUF",
+        "priceEurCents": 1640,
+        "isPromo": false,
+        "observedAt": "2026-10-14T13:41:20.909Z"
       },
       "countries": [
         {
           "countryCode": "HR",
           "shopId": "dm-hr",
-          "priceCents": 335,
+          "priceCents": 695,
           "currency": "EUR",
-          "priceEurCents": 335,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:50.495Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 420,
-          "currency": "EUR",
-          "priceEurCents": 420,
+          "priceEurCents": 695,
           "isPromo": true,
-          "observedAt": "2026-10-03T19:13:34.932Z"
+          "observedAt": "2026-12-14T06:23:49.863Z"
         },
         {
           "countryCode": "AT",
           "shopId": "dm-at",
-          "priceCents": 345,
+          "priceCents": 1595,
           "currency": "EUR",
-          "priceEurCents": 345,
+          "priceEurCents": 1595,
           "isPromo": false,
-          "observedAt": "2026-08-30T22:35:57.773Z"
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 295,
-          "currency": "EUR",
-          "priceEurCents": 295,
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:41.117Z"
+          "observedAt": "2026-08-30T22:36:37.949Z"
         },
         {
           "countryCode": "HU",
           "shopId": "dm-hu",
-          "priceCents": 64900,
+          "priceCents": 599900,
           "currency": "HUF",
-          "priceEurCents": 178,
-          "isPromo": true,
-          "observedAt": "2026-10-02T14:43:03.685Z"
+          "priceEurCents": 1640,
+          "isPromo": false,
+          "observedAt": "2026-10-14T13:41:20.909Z"
+        }
+      ]
+    },
+    {
+      "productId": 48704,
+      "name": "Eau de Toilette, 20 ml",
+      "brand": "Gabriela Sabatini",
+      "percentDiff": 135.97,
+      "cheapest": {
+        "countryCode": "DE",
+        "shopId": "dm-de",
+        "priceCents": 695,
+        "currency": "EUR",
+        "priceEurCents": 695,
+        "isPromo": false,
+        "observedAt": "2026-11-14T11:25:53.463Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 599900,
+        "currency": "HUF",
+        "priceEurCents": 1640,
+        "isPromo": false,
+        "observedAt": "2026-10-15T13:23:25.815Z"
+      },
+      "countries": [
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 695,
+          "currency": "EUR",
+          "priceEurCents": 695,
+          "isPromo": false,
+          "observedAt": "2026-11-14T11:25:53.463Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 599900,
+          "currency": "HUF",
+          "priceEurCents": 1640,
+          "isPromo": false,
+          "observedAt": "2026-10-15T13:23:25.815Z"
         }
       ]
     },
@@ -10751,6 +10795,130 @@
           "priceEurCents": 224,
           "isPromo": false,
           "observedAt": "2026-09-01T12:31:55.494Z"
+        }
+      ]
+    },
+    {
+      "productId": 5365,
+      "name": "Rukavice od neoprena – velike, 1 kom.",
+      "brand": "Profissimo",
+      "percentDiff": 135.79,
+      "cheapest": {
+        "countryCode": "HR",
+        "shopId": "dm-hr",
+        "priceCents": 95,
+        "currency": "EUR",
+        "priceEurCents": 95,
+        "isPromo": true,
+        "observedAt": "2026-12-28T18:57:53.253Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 81900,
+        "currency": "HUF",
+        "priceEurCents": 224,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:31:30.809Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 95,
+          "currency": "EUR",
+          "priceEurCents": 95,
+          "isPromo": true,
+          "observedAt": "2026-12-28T18:57:53.253Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 145,
+          "currency": "EUR",
+          "priceEurCents": 145,
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:27.806Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 81900,
+          "currency": "HUF",
+          "priceEurCents": 224,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:30.809Z"
+        }
+      ]
+    },
+    {
+      "productId": 6222,
+      "name": "Bademi, 200 g",
+      "brand": "dmBio",
+      "percentDiff": 135.69,
+      "cheapest": {
+        "countryCode": "DE",
+        "shopId": "dm-de",
+        "priceCents": 255,
+        "currency": "EUR",
+        "priceEurCents": 255,
+        "isPromo": false,
+        "observedAt": "2026-08-31T20:43:01.151Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 219900,
+        "currency": "HUF",
+        "priceEurCents": 601,
+        "isPromo": false,
+        "observedAt": "2026-11-13T12:09:07.830Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 295,
+          "currency": "EUR",
+          "priceEurCents": 295,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:35.997Z"
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 325,
+          "currency": "EUR",
+          "priceEurCents": 325,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:27.343Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 325,
+          "currency": "EUR",
+          "priceEurCents": 325,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:34.775Z"
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "priceCents": 255,
+          "currency": "EUR",
+          "priceEurCents": 255,
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:43:01.151Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 219900,
+          "currency": "HUF",
+          "priceEurCents": 601,
+          "isPromo": false,
+          "observedAt": "2026-11-13T12:09:07.830Z"
         }
       ]
     },
@@ -10926,7 +11094,7 @@
       "productId": 5312,
       "name": "Seductive Desire women edt, 30 ml",
       "brand": "GUESS",
-      "percentDiff": 135.27,
+      "percentDiff": 135.13,
       "cheapest": {
         "countryCode": "DE",
         "shopId": "dm-de",
@@ -10941,7 +11109,7 @@
         "shopId": "dm-hu",
         "priceCents": 1199900,
         "currency": "HUF",
-        "priceEurCents": 3282,
+        "priceEurCents": 3280,
         "isPromo": false,
         "observedAt": "2026-09-01T12:30:01.877Z"
       },
@@ -10987,7 +11155,7 @@
           "shopId": "dm-hu",
           "priceCents": 1199900,
           "currency": "HUF",
-          "priceEurCents": 3282,
+          "priceEurCents": 3280,
           "isPromo": false,
           "observedAt": "2026-09-01T12:30:01.877Z"
         }
@@ -10997,7 +11165,7 @@
       "productId": 8252,
       "name": "Seductive Dream edt, 30 ml",
       "brand": "GUESS",
-      "percentDiff": 135.27,
+      "percentDiff": 135.13,
       "cheapest": {
         "countryCode": "DE",
         "shopId": "dm-de",
@@ -11012,7 +11180,7 @@
         "shopId": "dm-hu",
         "priceCents": 1199900,
         "currency": "HUF",
-        "priceEurCents": 3282,
+        "priceEurCents": 3280,
         "isPromo": false,
         "observedAt": "2026-09-01T12:31:40.170Z"
       },
@@ -11058,7 +11226,7 @@
           "shopId": "dm-hu",
           "priceCents": 1199900,
           "currency": "HUF",
-          "priceEurCents": 3282,
+          "priceEurCents": 3280,
           "isPromo": false,
           "observedAt": "2026-09-01T12:31:40.170Z"
         }
@@ -11068,7 +11236,7 @@
       "productId": 8376,
       "name": "Seductive women edt, 30 ml",
       "brand": "GUESS",
-      "percentDiff": 135.27,
+      "percentDiff": 135.13,
       "cheapest": {
         "countryCode": "DE",
         "shopId": "dm-de",
@@ -11083,7 +11251,7 @@
         "shopId": "dm-hu",
         "priceCents": 1199900,
         "currency": "HUF",
-        "priceEurCents": 3282,
+        "priceEurCents": 3280,
         "isPromo": false,
         "observedAt": "2026-09-01T12:31:22.301Z"
       },
@@ -11129,7 +11297,7 @@
           "shopId": "dm-hu",
           "priceCents": 1199900,
           "currency": "HUF",
-          "priceEurCents": 3282,
+          "priceEurCents": 3280,
           "isPromo": false,
           "observedAt": "2026-09-01T12:31:22.301Z"
         }
@@ -11735,165 +11903,6 @@
           "priceEurCents": 215,
           "isPromo": false,
           "observedAt": "2026-12-25T15:40:57.909Z"
-        }
-      ]
-    },
-    {
-      "productId": 14464,
-      "name": "Homme Wild edt, 125 ml",
-      "brand": "JOOP!",
-      "percentDiff": 133.78,
-      "cheapest": {
-        "countryCode": "HR",
-        "shopId": "dm-hr",
-        "priceCents": 2990,
-        "currency": "EUR",
-        "priceEurCents": 2990,
-        "isPromo": false,
-        "observedAt": "2026-08-30T22:33:27.056Z"
-      },
-      "mostExpensive": {
-        "countryCode": "AT",
-        "shopId": "dm-at",
-        "priceCents": 6990,
-        "currency": "EUR",
-        "priceEurCents": 6990,
-        "isPromo": false,
-        "observedAt": "2026-08-30T22:37:54.472Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 2990,
-          "currency": "EUR",
-          "priceEurCents": 2990,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:27.056Z"
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 6990,
-          "currency": "EUR",
-          "priceEurCents": 6990,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:37:54.472Z"
-        }
-      ]
-    },
-    {
-      "productId": 9890,
-      "name": "Color Sensational olovka za usne – 132 Sweet Pink, 0,35 g",
-      "brand": "MAYBELLINE NEW YORK",
-      "percentDiff": 133.33,
-      "cheapest": {
-        "countryCode": "HR",
-        "shopId": "dm-hr",
-        "priceCents": 255,
-        "currency": "EUR",
-        "priceEurCents": 255,
-        "isPromo": true,
-        "observedAt": "2026-12-12T05:49:33.554Z"
-      },
-      "mostExpensive": {
-        "countryCode": "SI",
-        "shopId": "dm-si",
-        "priceCents": 595,
-        "currency": "EUR",
-        "priceEurCents": 595,
-        "isPromo": false,
-        "observedAt": "2026-08-30T22:35:25.774Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 255,
-          "currency": "EUR",
-          "priceEurCents": 255,
-          "isPromo": true,
-          "observedAt": "2026-12-12T05:49:33.554Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 595,
-          "currency": "EUR",
-          "priceEurCents": 595,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:25.774Z"
-        }
-      ]
-    },
-    {
-      "productId": 10299,
-      "name": "Junior dječja četkica za zube – mekana, više vrsta, 2 kom.",
-      "brand": "Dontodent",
-      "percentDiff": 133.33,
-      "cheapest": {
-        "countryCode": "DE",
-        "shopId": "dm-de",
-        "priceCents": 75,
-        "currency": "EUR",
-        "priceEurCents": 75,
-        "isPromo": false,
-        "observedAt": "2026-08-31T20:41:13.515Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HR",
-        "shopId": "dm-hr",
-        "priceCents": 175,
-        "currency": "EUR",
-        "priceEurCents": 175,
-        "isPromo": false,
-        "observedAt": "2026-08-30T22:33:01.290Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 175,
-          "currency": "EUR",
-          "priceEurCents": 175,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:01.290Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 95,
-          "currency": "EUR",
-          "priceEurCents": 95,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:05.929Z"
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "priceCents": 115,
-          "currency": "EUR",
-          "priceEurCents": 115,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:25.759Z"
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "priceCents": 75,
-          "currency": "EUR",
-          "priceEurCents": 75,
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:41:13.515Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 37900,
-          "currency": "HUF",
-          "priceEurCents": 104,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:04.184Z"
         }
       ]
     }
