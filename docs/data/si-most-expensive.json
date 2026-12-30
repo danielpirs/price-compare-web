@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-29T13:22:41.043Z",
+  "generatedAt": "2026-12-30T12:38:20.475Z",
   "fx": {
-    "asOf": "2026-12-28",
+    "asOf": "2026-12-29",
     "rates": {
-      "USD": 1.0677,
-      "JPY": 173.58,
-      "CZK": 24.518,
-      "DKK": 7.4747,
-      "GBP": 0.83538,
-      "HUF": 365.85,
-      "PLN": 4.443,
-      "RON": 5.3487,
-      "SEK": 11.2335,
-      "CHF": 0.9237,
+      "USD": 1.0662,
+      "JPY": 173.57,
+      "CZK": 24.544,
+      "DKK": 7.4758,
+      "GBP": 0.83415,
+      "HUF": 365.35,
+      "PLN": 4.435,
+      "RON": 5.3496,
+      "SEK": 11.238,
+      "CHF": 0.9242,
       "ISK": 135.6,
-      "NOK": 10.6288,
-      "TRY": 55.1446,
-      "AUD": 1.6424,
-      "BRL": 6.0621,
-      "CAD": 1.5321,
-      "CNY": 7.1355,
-      "HKD": 8.3699,
-      "IDR": 19696.93,
-      "ILS": 3.55,
-      "INR": 99.8255,
-      "KRW": 1430.08,
-      "MXN": 21.3089,
-      "MYR": 4.4496,
-      "NZD": 1.9853,
-      "PHP": 68.815,
-      "SGD": 1.3892,
-      "THB": 36.345,
-      "ZAR": 19.0743
+      "NOK": 10.6435,
+      "TRY": 55.0983,
+      "AUD": 1.6385,
+      "BRL": 6.0564,
+      "CAD": 1.5336,
+      "CNY": 7.1143,
+      "HKD": 8.3566,
+      "IDR": 19694.42,
+      "ILS": 3.5393,
+      "INR": 99.767,
+      "KRW": 1419.4,
+      "MXN": 21.2143,
+      "MYR": 4.4349,
+      "NZD": 1.9868,
+      "PHP": 68.513,
+      "SGD": 1.3864,
+      "THB": 36.224,
+      "ZAR": 19.0686
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -70,9 +70,9 @@
           "observedAt": "2026-10-17T12:10:22.820Z",
           "lastSeenAt": "2026-12-16T15:20:55.566Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 820,
+          "currentPriceEurCents": 821,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 820
+          "referencePriceEurCents": 821
         },
         {
           "countryCode": "DE",
@@ -572,7 +572,7 @@
       "productId": 7970,
       "brand": "Gillette Venus",
       "isCountryExtreme": true,
-      "overallPercentDiff": 154.65,
+      "overallPercentDiff": 154.17,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -613,9 +613,46 @@
           "observedAt": "2026-09-01T12:30:13.724Z",
           "lastSeenAt": "2026-12-08T23:30:34.393Z",
           "currentPriceCents": 196900,
-          "currentPriceEurCents": 538,
+          "currentPriceEurCents": 539,
           "referencePriceCents": 196900,
-          "referencePriceEurCents": 538
+          "referencePriceEurCents": 539
+        }
+      ]
+    },
+    {
+      "productId": 16719,
+      "brand": "JOOP!",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 150.47,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Toaletna voda za moške Joop!, 30 ml",
+          "url": "https://www.dm.si/p/d/1531708/joop-toaletna-voda-za-moske-joop",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:00.643Z",
+          "lastSeenAt": "2026-12-14T06:23:53.786Z",
+          "currentPriceCents": 3995,
+          "currentPriceEurCents": 3995,
+          "referencePriceCents": 3995,
+          "referencePriceEurCents": 3995
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Eau de Toilette Homme, 30 ml",
+          "url": "https://www.dm.at/p/d/1531708/joop-eau-de-toilette-homme",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:18.966Z",
+          "lastSeenAt": "2026-12-14T06:23:56.087Z",
+          "currentPriceCents": 1595,
+          "currentPriceEurCents": 1595,
+          "referencePriceCents": 1595,
+          "referencePriceEurCents": 1595
         }
       ]
     },
@@ -623,7 +660,7 @@
       "productId": 7293,
       "brand": "BIC",
       "isCountryExtreme": true,
-      "overallPercentDiff": 151.21,
+      "overallPercentDiff": 150,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -678,46 +715,9 @@
           "observedAt": "2026-09-01T12:32:59.257Z",
           "lastSeenAt": "2026-12-29T12:26:42.620Z",
           "currentPriceCents": 75900,
-          "currentPriceEurCents": 207,
+          "currentPriceEurCents": 208,
           "referencePriceCents": 75900,
-          "referencePriceEurCents": 207
-        }
-      ]
-    },
-    {
-      "productId": 16719,
-      "brand": "JOOP!",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 150.47,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Toaletna voda za moške Joop!, 30 ml",
-          "url": "https://www.dm.si/p/d/1531708/joop-toaletna-voda-za-moske-joop",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:00.643Z",
-          "lastSeenAt": "2026-12-14T06:23:53.786Z",
-          "currentPriceCents": 3995,
-          "currentPriceEurCents": 3995,
-          "referencePriceCents": 3995,
-          "referencePriceEurCents": 3995
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Eau de Toilette Homme, 30 ml",
-          "url": "https://www.dm.at/p/d/1531708/joop-eau-de-toilette-homme",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:18.966Z",
-          "lastSeenAt": "2026-12-14T06:23:56.087Z",
-          "currentPriceCents": 1595,
-          "currentPriceEurCents": 1595,
-          "referencePriceCents": 1595,
-          "referencePriceEurCents": 1595
+          "referencePriceEurCents": 208
         }
       ]
     },
@@ -1012,9 +1012,9 @@
           "observedAt": "2026-10-19T15:34:35.501Z",
           "lastSeenAt": "2026-12-18T14:58:55.247Z",
           "currentPriceCents": 599900,
-          "currentPriceEurCents": 1640,
+          "currentPriceEurCents": 1642,
           "referencePriceCents": 599900,
-          "referencePriceEurCents": 1640
+          "referencePriceEurCents": 1642
         },
         {
           "countryCode": "SI",
@@ -1375,7 +1375,7 @@
       "productId": 17313,
       "brand": "Gillette Venus",
       "isCountryExtreme": true,
-      "overallPercentDiff": 132.47,
+      "overallPercentDiff": 131.87,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1402,9 +1402,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-12-05T17:09:54.356Z",
           "currentPriceCents": 140900,
-          "currentPriceEurCents": 385,
+          "currentPriceEurCents": 386,
           "referencePriceCents": 140900,
-          "referencePriceEurCents": 385
+          "referencePriceEurCents": 386
         }
       ]
     },
@@ -1467,9 +1467,9 @@
           "observedAt": "2026-09-01T12:33:07.322Z",
           "lastSeenAt": "2026-12-19T14:05:56.120Z",
           "currentPriceCents": 459900,
-          "currentPriceEurCents": 1257,
+          "currentPriceEurCents": 1259,
           "referencePriceCents": 459900,
-          "referencePriceEurCents": 1257
+          "referencePriceEurCents": 1259
         }
       ]
     },
@@ -1539,57 +1539,6 @@
       ]
     },
     {
-      "productId": 11353,
-      "brand": "BIC",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 129.58,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Soleil Escape jednokratne britvice, 2 kom.",
-          "url": "https://www.dm.hr/p/d/2478291/bic-soleil-escape-jednokratne-britvice",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:08.143Z",
-          "lastSeenAt": "2026-12-27T15:17:17.815Z",
-          "currentPriceCents": 550,
-          "currentPriceEurCents": 550,
-          "referencePriceCents": 550,
-          "referencePriceEurCents": 550
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Damski brivnik za enkratno uporabo Soleil escape, 2 kos",
-          "url": "https://www.dm.si/p/d/2478291/bic-damski-brivnik-za-enkratno-uporabo-soleil-escape",
-          "isPromo": false,
-          "observedAt": "2026-11-27T21:11:33.827Z",
-          "lastSeenAt": "2026-12-27T15:17:21.226Z",
-          "currentPriceCents": 815,
-          "currentPriceEurCents": 815,
-          "referencePriceCents": 815,
-          "referencePriceEurCents": 815
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Női eldobható borotva 5 pengés Soleil Escape, 2 db",
-          "url": "https://www.dm.hu/p/d/2478291/bic-noi-eldobhato-borotva-5-penges-soleil-escape",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:11.497Z",
-          "lastSeenAt": "2026-12-27T15:17:32.298Z",
-          "currentPriceCents": 129900,
-          "currentPriceEurCents": 355,
-          "referencePriceCents": 129900,
-          "referencePriceEurCents": 355
-        }
-      ]
-    },
-    {
       "productId": 1387,
       "brand": "Profissimo",
       "isCountryExtreme": true,
@@ -1651,6 +1600,57 @@
           "currentPriceEurCents": 164,
           "referencePriceCents": 59900,
           "referencePriceEurCents": 164
+        }
+      ]
+    },
+    {
+      "productId": 11353,
+      "brand": "BIC",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 128.93,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Soleil Escape jednokratne britvice, 2 kom.",
+          "url": "https://www.dm.hr/p/d/2478291/bic-soleil-escape-jednokratne-britvice",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:08.143Z",
+          "lastSeenAt": "2026-12-27T15:17:17.815Z",
+          "currentPriceCents": 550,
+          "currentPriceEurCents": 550,
+          "referencePriceCents": 550,
+          "referencePriceEurCents": 550
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Damski brivnik za enkratno uporabo Soleil escape, 2 kos",
+          "url": "https://www.dm.si/p/d/2478291/bic-damski-brivnik-za-enkratno-uporabo-soleil-escape",
+          "isPromo": false,
+          "observedAt": "2026-11-27T21:11:33.827Z",
+          "lastSeenAt": "2026-12-27T15:17:21.226Z",
+          "currentPriceCents": 815,
+          "currentPriceEurCents": 815,
+          "referencePriceCents": 815,
+          "referencePriceEurCents": 815
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Női eldobható borotva 5 pengés Soleil Escape, 2 db",
+          "url": "https://www.dm.hu/p/d/2478291/bic-noi-eldobhato-borotva-5-penges-soleil-escape",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:11.497Z",
+          "lastSeenAt": "2026-12-27T15:17:32.298Z",
+          "currentPriceCents": 129900,
+          "currentPriceEurCents": 356,
+          "referencePriceCents": 129900,
+          "referencePriceEurCents": 356
         }
       ]
     },
@@ -1750,9 +1750,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-12-20T14:28:56.004Z",
           "currentPriceCents": 339900,
-          "currentPriceEurCents": 929,
+          "currentPriceEurCents": 930,
           "referencePriceCents": 339900,
-          "referencePriceEurCents": 929
+          "referencePriceEurCents": 930
         }
       ]
     },

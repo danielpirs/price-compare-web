@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-29T13:22:41.043Z",
+  "generatedAt": "2026-12-30T12:38:20.475Z",
   "fx": {
-    "asOf": "2026-12-28",
+    "asOf": "2026-12-29",
     "rates": {
-      "USD": 1.0677,
-      "JPY": 173.58,
-      "CZK": 24.518,
-      "DKK": 7.4747,
-      "GBP": 0.83538,
-      "HUF": 365.85,
-      "PLN": 4.443,
-      "RON": 5.3487,
-      "SEK": 11.2335,
-      "CHF": 0.9237,
+      "USD": 1.0662,
+      "JPY": 173.57,
+      "CZK": 24.544,
+      "DKK": 7.4758,
+      "GBP": 0.83415,
+      "HUF": 365.35,
+      "PLN": 4.435,
+      "RON": 5.3496,
+      "SEK": 11.238,
+      "CHF": 0.9242,
       "ISK": 135.6,
-      "NOK": 10.6288,
-      "TRY": 55.1446,
-      "AUD": 1.6424,
-      "BRL": 6.0621,
-      "CAD": 1.5321,
-      "CNY": 7.1355,
-      "HKD": 8.3699,
-      "IDR": 19696.93,
-      "ILS": 3.55,
-      "INR": 99.8255,
-      "KRW": 1430.08,
-      "MXN": 21.3089,
-      "MYR": 4.4496,
-      "NZD": 1.9853,
-      "PHP": 68.815,
-      "SGD": 1.3892,
-      "THB": 36.345,
-      "ZAR": 19.0743
+      "NOK": 10.6435,
+      "TRY": 55.0983,
+      "AUD": 1.6385,
+      "BRL": 6.0564,
+      "CAD": 1.5336,
+      "CNY": 7.1143,
+      "HKD": 8.3566,
+      "IDR": 19694.42,
+      "ILS": 3.5393,
+      "INR": 99.767,
+      "KRW": 1419.4,
+      "MXN": 21.2143,
+      "MYR": 4.4349,
+      "NZD": 1.9868,
+      "PHP": 68.513,
+      "SGD": 1.3864,
+      "THB": 36.224,
+      "ZAR": 19.0686
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -43,7 +43,7 @@
       "productId": 39854,
       "brand": "Varta",
       "isCountryExtreme": true,
-      "overallPercentDiff": 218.81,
+      "overallPercentDiff": 217.35,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -70,9 +70,9 @@
           "observedAt": "2026-09-01T12:31:00.665Z",
           "lastSeenAt": "2026-12-25T15:41:15.823Z",
           "currentPriceCents": 79900,
-          "currentPriceEurCents": 218,
+          "currentPriceEurCents": 219,
           "referencePriceCents": 79900,
-          "referencePriceEurCents": 218
+          "referencePriceEurCents": 219
         }
       ]
     },
@@ -453,43 +453,6 @@
       ]
     },
     {
-      "productId": 11017,
-      "brand": "Aquafresh",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 157.35,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Pasta za zube White&Shine, 100 ml",
-          "url": "https://www.dm.hr/p/d/2278071/aquafresh-pasta-za-zube-white-shine",
-          "isPromo": false,
-          "observedAt": "2026-09-18T12:56:54.200Z",
-          "lastSeenAt": "2026-12-17T15:02:50.455Z",
-          "currentPriceCents": 350,
-          "currentPriceEurCents": 350,
-          "referencePriceCents": 350,
-          "referencePriceEurCents": 350
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Fogkrém white&shine, 100 ml",
-          "url": "https://www.dm.hu/p/d/2278071/aquafresh-fogkrem-white-shine",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:49.604Z",
-          "lastSeenAt": "2026-12-17T15:02:57.034Z",
-          "currentPriceCents": 49900,
-          "currentPriceEurCents": 136,
-          "referencePriceCents": 49900,
-          "referencePriceEurCents": 136
-        }
-      ]
-    },
-    {
       "productId": 3190,
       "brand": "Balea med",
       "isCountryExtreme": true,
@@ -555,10 +518,47 @@
       ]
     },
     {
+      "productId": 11017,
+      "brand": "Aquafresh",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 155.47,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Pasta za zube White&Shine, 100 ml",
+          "url": "https://www.dm.hr/p/d/2278071/aquafresh-pasta-za-zube-white-shine",
+          "isPromo": false,
+          "observedAt": "2026-09-18T12:56:54.200Z",
+          "lastSeenAt": "2026-12-17T15:02:50.455Z",
+          "currentPriceCents": 350,
+          "currentPriceEurCents": 350,
+          "referencePriceCents": 350,
+          "referencePriceEurCents": 350
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Fogkrém white&shine, 100 ml",
+          "url": "https://www.dm.hu/p/d/2278071/aquafresh-fogkrem-white-shine",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:49.604Z",
+          "lastSeenAt": "2026-12-17T15:02:57.034Z",
+          "currentPriceCents": 49900,
+          "currentPriceEurCents": 137,
+          "referencePriceCents": 49900,
+          "referencePriceEurCents": 137
+        }
+      ]
+    },
+    {
       "productId": 7970,
       "brand": "Gillette Venus",
       "isCountryExtreme": true,
-      "overallPercentDiff": 154.65,
+      "overallPercentDiff": 154.17,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -599,9 +599,9 @@
           "observedAt": "2026-09-01T12:30:13.724Z",
           "lastSeenAt": "2026-12-08T23:30:34.393Z",
           "currentPriceCents": 196900,
-          "currentPriceEurCents": 538,
+          "currentPriceEurCents": 539,
           "referencePriceCents": 196900,
-          "referencePriceEurCents": 538
+          "referencePriceEurCents": 539
         }
       ]
     },
@@ -660,7 +660,7 @@
       "productId": 7293,
       "brand": "BIC",
       "isCountryExtreme": true,
-      "overallPercentDiff": 151.21,
+      "overallPercentDiff": 150,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -715,9 +715,9 @@
           "observedAt": "2026-09-01T12:32:59.257Z",
           "lastSeenAt": "2026-12-29T12:26:42.620Z",
           "currentPriceCents": 75900,
-          "currentPriceEurCents": 207,
+          "currentPriceEurCents": 208,
           "referencePriceCents": 75900,
-          "referencePriceEurCents": 207
+          "referencePriceEurCents": 208
         }
       ]
     },
@@ -1370,7 +1370,7 @@
       "productId": 11598,
       "brand": "ebelin",
       "isCountryExtreme": true,
-      "overallPercentDiff": 136.84,
+      "overallPercentDiff": 134.38,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1439,46 +1439,9 @@
           "observedAt": "2026-09-01T12:32:22.557Z",
           "lastSeenAt": "2026-12-13T00:01:52.775Z",
           "currentPriceCents": 34900,
-          "currentPriceEurCents": 95,
+          "currentPriceEurCents": 96,
           "referencePriceCents": 34900,
-          "referencePriceEurCents": 95
-        }
-      ]
-    },
-    {
-      "productId": 17313,
-      "brand": "Gillette Venus",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 132.47,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Damski brivnik za enkratno uporabo Extra Comfort..., 3 kos",
-          "url": "https://www.dm.si/p/d/2105007/gillette-venus-damski-brivnik-za-enkratno-uporabo-extra-comfort-sensitive",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:11.741Z",
-          "lastSeenAt": "2026-12-05T17:09:33.850Z",
-          "currentPriceCents": 895,
-          "currentPriceEurCents": 895,
-          "referencePriceCents": 895,
-          "referencePriceEurCents": 895
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Sensitive női eldobható borotva, 3 db",
-          "url": "https://www.dm.hu/p/d/2105007/gillette-venus-sensitive-noi-eldobhato-borotva",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:11.497Z",
-          "lastSeenAt": "2026-12-05T17:09:54.356Z",
-          "currentPriceCents": 140900,
-          "currentPriceEurCents": 385,
-          "referencePriceCents": 140900,
-          "referencePriceEurCents": 385
+          "referencePriceEurCents": 96
         }
       ]
     },
@@ -1558,6 +1521,43 @@
           "currentPriceEurCents": 142,
           "referencePriceCents": 51900,
           "referencePriceEurCents": 142
+        }
+      ]
+    },
+    {
+      "productId": 17313,
+      "brand": "Gillette Venus",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 131.87,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Damski brivnik za enkratno uporabo Extra Comfort..., 3 kos",
+          "url": "https://www.dm.si/p/d/2105007/gillette-venus-damski-brivnik-za-enkratno-uporabo-extra-comfort-sensitive",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:11.741Z",
+          "lastSeenAt": "2026-12-05T17:09:33.850Z",
+          "currentPriceCents": 895,
+          "currentPriceEurCents": 895,
+          "referencePriceCents": 895,
+          "referencePriceEurCents": 895
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Sensitive női eldobható borotva, 3 db",
+          "url": "https://www.dm.hu/p/d/2105007/gillette-venus-sensitive-noi-eldobhato-borotva",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:11.497Z",
+          "lastSeenAt": "2026-12-05T17:09:54.356Z",
+          "currentPriceCents": 140900,
+          "currentPriceEurCents": 386,
+          "referencePriceCents": 140900,
+          "referencePriceEurCents": 386
         }
       ]
     },
@@ -1644,7 +1644,7 @@
       "productId": 11353,
       "brand": "BIC",
       "isCountryExtreme": true,
-      "overallPercentDiff": 129.58,
+      "overallPercentDiff": 128.93,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1685,9 +1685,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-12-27T15:17:32.298Z",
           "currentPriceCents": 129900,
-          "currentPriceEurCents": 355,
+          "currentPriceEurCents": 356,
           "referencePriceCents": 129900,
-          "referencePriceEurCents": 355
+          "referencePriceEurCents": 356
         }
       ]
     },
@@ -1732,7 +1732,7 @@
       "productId": 30550,
       "brand": "Wild",
       "isCountryExtreme": true,
-      "overallPercentDiff": 126.24,
+      "overallPercentDiff": 125.92,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1759,9 +1759,9 @@
           "observedAt": "2026-09-01T12:30:07.326Z",
           "lastSeenAt": "2026-12-16T15:20:54.152Z",
           "currentPriceCents": 257900,
-          "currentPriceEurCents": 705,
+          "currentPriceEurCents": 706,
           "referencePriceCents": 257900,
-          "referencePriceEurCents": 705
+          "referencePriceEurCents": 706
         }
       ]
     }

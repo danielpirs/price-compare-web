@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-29T13:22:41.043Z",
+  "generatedAt": "2026-12-30T12:38:20.475Z",
   "fx": {
-    "asOf": "2026-12-28",
+    "asOf": "2026-12-29",
     "rates": {
-      "USD": 1.0677,
-      "JPY": 173.58,
-      "CZK": 24.518,
-      "DKK": 7.4747,
-      "GBP": 0.83538,
-      "HUF": 365.85,
-      "PLN": 4.443,
-      "RON": 5.3487,
-      "SEK": 11.2335,
-      "CHF": 0.9237,
+      "USD": 1.0662,
+      "JPY": 173.57,
+      "CZK": 24.544,
+      "DKK": 7.4758,
+      "GBP": 0.83415,
+      "HUF": 365.35,
+      "PLN": 4.435,
+      "RON": 5.3496,
+      "SEK": 11.238,
+      "CHF": 0.9242,
       "ISK": 135.6,
-      "NOK": 10.6288,
-      "TRY": 55.1446,
-      "AUD": 1.6424,
-      "BRL": 6.0621,
-      "CAD": 1.5321,
-      "CNY": 7.1355,
-      "HKD": 8.3699,
-      "IDR": 19696.93,
-      "ILS": 3.55,
-      "INR": 99.8255,
-      "KRW": 1430.08,
-      "MXN": 21.3089,
-      "MYR": 4.4496,
-      "NZD": 1.9853,
-      "PHP": 68.815,
-      "SGD": 1.3892,
-      "THB": 36.345,
-      "ZAR": 19.0743
+      "NOK": 10.6435,
+      "TRY": 55.0983,
+      "AUD": 1.6385,
+      "BRL": 6.0564,
+      "CAD": 1.5336,
+      "CNY": 7.1143,
+      "HKD": 8.3566,
+      "IDR": 19694.42,
+      "ILS": 3.5393,
+      "INR": 99.767,
+      "KRW": 1419.4,
+      "MXN": 21.2143,
+      "MYR": 4.4349,
+      "NZD": 1.9868,
+      "PHP": 68.513,
+      "SGD": 1.3864,
+      "THB": 36.224,
+      "ZAR": 19.0686
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -112,9 +112,9 @@
           "observedAt": "2026-10-18T12:36:09.737Z",
           "lastSeenAt": "2026-12-17T15:02:58.585Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 820,
+          "currentPriceEurCents": 821,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 820
+          "referencePriceEurCents": 821
         }
       ]
     },
@@ -280,7 +280,7 @@
       "productId": 11017,
       "brand": "Aquafresh",
       "isCountryExtreme": true,
-      "overallPercentDiff": 157.35,
+      "overallPercentDiff": 155.47,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -307,9 +307,9 @@
           "observedAt": "2026-09-01T12:32:49.604Z",
           "lastSeenAt": "2026-12-17T15:02:57.034Z",
           "currentPriceCents": 49900,
-          "currentPriceEurCents": 136,
+          "currentPriceEurCents": 137,
           "referencePriceCents": 49900,
-          "referencePriceEurCents": 136
+          "referencePriceEurCents": 137
         }
       ]
     },
@@ -1121,10 +1121,47 @@
       ]
     },
     {
+      "productId": 12425,
+      "brand": "Oral-B",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 118.31,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Pasta za zube Professional Sensitivity & Gum Calm, 75 ml",
+          "url": "https://www.dm.hr/p/d/3131848/oral-b-pasta-za-zube-professional-sensitivity-gum-calm",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:14.196Z",
+          "lastSeenAt": "2026-12-15T05:00:17.638Z",
+          "currentPriceCents": 465,
+          "currentPriceEurCents": 465,
+          "referencePriceCents": 465,
+          "referencePriceEurCents": 465
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Fogkrém Pro-expert Refreshing Clean, 75 ml",
+          "url": "https://www.dm.hu/p/d/3131848/oral-b-fogkrem-pro-expert-refreshing-clean",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:13.914Z",
+          "lastSeenAt": "2026-12-15T05:00:36.681Z",
+          "currentPriceCents": 77900,
+          "currentPriceEurCents": 213,
+          "referencePriceCents": 77900,
+          "referencePriceEurCents": 213
+        }
+      ]
+    },
+    {
       "productId": 448,
       "brand": "Dontodent PRO+",
       "isCountryExtreme": true,
-      "overallPercentDiff": 120,
+      "overallPercentDiff": 118.25,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1193,46 +1230,9 @@
           "observedAt": "2026-11-22T16:14:10.528Z",
           "lastSeenAt": "2026-12-22T11:29:47.069Z",
           "currentPriceCents": 45900,
-          "currentPriceEurCents": 125,
+          "currentPriceEurCents": 126,
           "referencePriceCents": 45900,
-          "referencePriceEurCents": 125
-        }
-      ]
-    },
-    {
-      "productId": 12425,
-      "brand": "Oral-B",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 118.31,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Pasta za zube Professional Sensitivity & Gum Calm, 75 ml",
-          "url": "https://www.dm.hr/p/d/3131848/oral-b-pasta-za-zube-professional-sensitivity-gum-calm",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:14.196Z",
-          "lastSeenAt": "2026-12-15T05:00:17.638Z",
-          "currentPriceCents": 465,
-          "currentPriceEurCents": 465,
-          "referencePriceCents": 465,
-          "referencePriceEurCents": 465
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Fogkrém Pro-expert Refreshing Clean, 75 ml",
-          "url": "https://www.dm.hu/p/d/3131848/oral-b-fogkrem-pro-expert-refreshing-clean",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:13.914Z",
-          "lastSeenAt": "2026-12-15T05:00:36.681Z",
-          "currentPriceCents": 77900,
-          "currentPriceEurCents": 213,
-          "referencePriceCents": 77900,
-          "referencePriceEurCents": 213
+          "referencePriceEurCents": 126
         }
       ]
     },
@@ -1309,83 +1309,9 @@
           "observedAt": "2026-11-23T20:09:25.333Z",
           "lastSeenAt": "2026-12-23T11:26:12.770Z",
           "currentPriceCents": 109900,
-          "currentPriceEurCents": 300,
+          "currentPriceEurCents": 301,
           "referencePriceCents": 109900,
-          "referencePriceEurCents": 300
-        }
-      ]
-    },
-    {
-      "productId": 1159,
-      "brand": "Jordan",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 111.86,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Dječja četkica za zube Step By Step, 6 – 9 god.,..., 2 kom.",
-          "url": "https://www.dm.hr/p/d/2946187/jordan-djecja-cetkica-za-zube-step-by-step-6-9-god-vise-vrsta",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:50:17.739Z",
-          "lastSeenAt": "2026-12-07T21:49:21.971Z",
-          "currentPriceCents": 375,
-          "currentPriceEurCents": 375,
-          "referencePriceCents": 375,
-          "referencePriceEurCents": 375
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Fogkefe gyerek 6-9 éves korig (többféle), 2 db",
-          "url": "https://www.dm.hu/p/d/2946187/jordan-fogkefe-gyerek-6-9-eves-korig-tobbfele",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:33:05.046Z",
-          "lastSeenAt": "2026-12-07T21:49:31.390Z",
-          "currentPriceCents": 64900,
-          "currentPriceEurCents": 177,
-          "referencePriceCents": 64900,
-          "referencePriceEurCents": 177
-        }
-      ]
-    },
-    {
-      "productId": 1188,
-      "brand": "Jordan",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 111.86,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Dječja četkica za zube Step By Step, 3 – 5 god.,..., 2 kom.",
-          "url": "https://www.dm.hr/p/d/2946186/jordan-djecja-cetkica-za-zube-step-by-step-3-5-god-vise-vrsta",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:50:30.531Z",
-          "lastSeenAt": "2026-12-06T13:23:40.738Z",
-          "currentPriceCents": 375,
-          "currentPriceEurCents": 375,
-          "referencePriceCents": 375,
-          "referencePriceEurCents": 375
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Fogkefe gyerek 3-5 éves korig (többféle), 2 db",
-          "url": "https://www.dm.hu/p/d/2946186/jordan-fogkefe-gyerek-3-5-eves-korig-tobbfele",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:32.566Z",
-          "lastSeenAt": "2026-12-06T13:23:55.798Z",
-          "currentPriceCents": 64900,
-          "currentPriceEurCents": 177,
-          "referencePriceCents": 64900,
-          "referencePriceEurCents": 177
+          "referencePriceEurCents": 301
         }
       ]
     },
@@ -1441,39 +1367,76 @@
       ]
     },
     {
-      "productId": 2237,
-      "brand": "Aquafresh",
+      "productId": 1159,
+      "brand": "Jordan",
       "isCountryExtreme": true,
-      "overallPercentDiff": 107.83,
+      "overallPercentDiff": 110.67,
       "gapToExtremePercent": 0,
       "countries": [
         {
           "countryCode": "HR",
           "shopId": "dm-hr",
           "currency": "EUR",
-          "name": "Clean & Flex četkica za zube, 2 kom.",
-          "url": "https://www.dm.hr/p/d/2366978/aquafresh-clean-flex-cetkica-za-zube",
+          "name": "Dječja četkica za zube Step By Step, 6 – 9 god.,..., 2 kom.",
+          "url": "https://www.dm.hr/p/d/2946187/jordan-djecja-cetkica-za-zube-step-by-step-6-9-god-vise-vrsta",
           "isPromo": false,
-          "observedAt": "2026-08-28T15:57:32.685Z",
-          "lastSeenAt": "2026-12-23T11:25:53.270Z",
-          "currentPriceCents": 345,
-          "currentPriceEurCents": 345,
-          "referencePriceCents": 345,
-          "referencePriceEurCents": 345
+          "observedAt": "2026-08-28T15:50:17.739Z",
+          "lastSeenAt": "2026-12-07T21:49:21.971Z",
+          "currentPriceCents": 375,
+          "currentPriceEurCents": 375,
+          "referencePriceCents": 375,
+          "referencePriceEurCents": 375
         },
         {
           "countryCode": "HU",
           "shopId": "dm-hu",
           "currency": "HUF",
-          "name": "Fogkefe clean&flex duopack (többféle), 2 db",
-          "url": "https://www.dm.hu/p/d/2366978/aquafresh-fogkefe-clean-flex-duopack-tobbfele",
+          "name": "Fogkefe gyerek 6-9 éves korig (többféle), 2 db",
+          "url": "https://www.dm.hu/p/d/2946187/jordan-fogkefe-gyerek-6-9-eves-korig-tobbfele",
           "isPromo": false,
-          "observedAt": "2026-09-01T12:31:42.358Z",
-          "lastSeenAt": "2026-12-23T11:26:10.819Z",
-          "currentPriceCents": 60900,
-          "currentPriceEurCents": 166,
-          "referencePriceCents": 60900,
-          "referencePriceEurCents": 166
+          "observedAt": "2026-09-01T12:33:05.046Z",
+          "lastSeenAt": "2026-12-07T21:49:31.390Z",
+          "currentPriceCents": 64900,
+          "currentPriceEurCents": 178,
+          "referencePriceCents": 64900,
+          "referencePriceEurCents": 178
+        }
+      ]
+    },
+    {
+      "productId": 1188,
+      "brand": "Jordan",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 110.67,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Dječja četkica za zube Step By Step, 3 – 5 god.,..., 2 kom.",
+          "url": "https://www.dm.hr/p/d/2946186/jordan-djecja-cetkica-za-zube-step-by-step-3-5-god-vise-vrsta",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:50:30.531Z",
+          "lastSeenAt": "2026-12-06T13:23:40.738Z",
+          "currentPriceCents": 375,
+          "currentPriceEurCents": 375,
+          "referencePriceCents": 375,
+          "referencePriceEurCents": 375
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Fogkefe gyerek 3-5 éves korig (többféle), 2 db",
+          "url": "https://www.dm.hu/p/d/2946186/jordan-fogkefe-gyerek-3-5-eves-korig-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:32.566Z",
+          "lastSeenAt": "2026-12-06T13:23:55.798Z",
+          "currentPriceCents": 64900,
+          "currentPriceEurCents": 178,
+          "referencePriceCents": 64900,
+          "referencePriceEurCents": 178
         }
       ]
     },
@@ -1655,6 +1618,43 @@
           "currentPriceEurCents": 115,
           "referencePriceCents": 115,
           "referencePriceEurCents": 115
+        }
+      ]
+    },
+    {
+      "productId": 2237,
+      "brand": "Aquafresh",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 106.59,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Clean & Flex četkica za zube, 2 kom.",
+          "url": "https://www.dm.hr/p/d/2366978/aquafresh-clean-flex-cetkica-za-zube",
+          "isPromo": false,
+          "observedAt": "2026-08-28T15:57:32.685Z",
+          "lastSeenAt": "2026-12-23T11:25:53.270Z",
+          "currentPriceCents": 345,
+          "currentPriceEurCents": 345,
+          "referencePriceCents": 345,
+          "referencePriceEurCents": 345
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Fogkefe clean&flex duopack (többféle), 2 db",
+          "url": "https://www.dm.hu/p/d/2366978/aquafresh-fogkefe-clean-flex-duopack-tobbfele",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:42.358Z",
+          "lastSeenAt": "2026-12-23T11:26:10.819Z",
+          "currentPriceCents": 60900,
+          "currentPriceEurCents": 167,
+          "referencePriceCents": 60900,
+          "referencePriceEurCents": 167
         }
       ]
     },
