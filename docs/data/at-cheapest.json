@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-30T12:38:20.475Z",
+  "generatedAt": "2026-12-31T12:55:18.773Z",
   "fx": {
-    "asOf": "2026-12-29",
+    "asOf": "2026-12-30",
     "rates": {
-      "USD": 1.0662,
-      "JPY": 173.57,
-      "CZK": 24.544,
+      "USD": 1.0597,
+      "JPY": 172.23,
+      "CZK": 24.489,
       "DKK": 7.4758,
-      "GBP": 0.83415,
-      "HUF": 365.35,
-      "PLN": 4.435,
-      "RON": 5.3496,
-      "SEK": 11.238,
-      "CHF": 0.9242,
-      "ISK": 135.6,
-      "NOK": 10.6435,
-      "TRY": 55.0983,
-      "AUD": 1.6385,
-      "BRL": 6.0564,
-      "CAD": 1.5336,
-      "CNY": 7.1143,
-      "HKD": 8.3566,
-      "IDR": 19694.42,
-      "ILS": 3.5393,
-      "INR": 99.767,
-      "KRW": 1419.4,
-      "MXN": 21.2143,
-      "MYR": 4.4349,
-      "NZD": 1.9868,
-      "PHP": 68.513,
-      "SGD": 1.3864,
-      "THB": 36.224,
-      "ZAR": 19.0686
+      "GBP": 0.83448,
+      "HUF": 363.48,
+      "PLN": 4.4395,
+      "RON": 5.3497,
+      "SEK": 11.2325,
+      "CHF": 0.921,
+      "ISK": 135.2,
+      "NOK": 10.6225,
+      "TRY": 54.7889,
+      "AUD": 1.637,
+      "BRL": 6.0104,
+      "CAD": 1.5303,
+      "CNY": 7.0598,
+      "HKD": 8.3097,
+      "IDR": 19604.82,
+      "ILS": 3.5211,
+      "INR": 99.2725,
+      "KRW": 1413,
+      "MXN": 21.1184,
+      "MYR": 4.4163,
+      "NZD": 1.9809,
+      "PHP": 68.175,
+      "SGD": 1.38,
+      "THB": 36.035,
+      "ZAR": 19.0109
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -43,7 +43,7 @@
       "productId": 27011,
       "brand": "Frosch",
       "isCountryExtreme": true,
-      "overallPercentDiff": 196.95,
+      "overallPercentDiff": 198.31,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -84,9 +84,9 @@
           "observedAt": "2026-09-01T12:31:43.995Z",
           "lastSeenAt": "2026-12-04T10:15:12.899Z",
           "currentPriceCents": 319900,
-          "currentPriceEurCents": 876,
+          "currentPriceEurCents": 880,
           "referencePriceCents": 319900,
-          "referencePriceEurCents": 876
+          "referencePriceEurCents": 880
         }
       ]
     },
@@ -128,47 +128,10 @@
       ]
     },
     {
-      "productId": 16719,
-      "brand": "JOOP!",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 150.47,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Toaletna voda za moške Joop!, 30 ml",
-          "url": "https://www.dm.si/p/d/1531708/joop-toaletna-voda-za-moske-joop",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:00.643Z",
-          "lastSeenAt": "2026-12-14T06:23:53.786Z",
-          "currentPriceCents": 3995,
-          "currentPriceEurCents": 3995,
-          "referencePriceCents": 3995,
-          "referencePriceEurCents": 3995
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Eau de Toilette Homme, 30 ml",
-          "url": "https://www.dm.at/p/d/1531708/joop-eau-de-toilette-homme",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:18.966Z",
-          "lastSeenAt": "2026-12-14T06:23:56.087Z",
-          "currentPriceCents": 1595,
-          "currentPriceEurCents": 1595,
-          "referencePriceCents": 1595,
-          "referencePriceEurCents": 1595
-        }
-      ]
-    },
-    {
       "productId": 3432,
       "brand": "NIVEA",
       "isCountryExtreme": true,
-      "overallPercentDiff": 150.29,
+      "overallPercentDiff": 151.43,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -223,9 +186,46 @@
           "observedAt": "2026-09-01T12:32:49.604Z",
           "lastSeenAt": "2026-12-14T06:24:06.675Z",
           "currentPriceCents": 159900,
-          "currentPriceEurCents": 438,
+          "currentPriceEurCents": 440,
           "referencePriceCents": 159900,
-          "referencePriceEurCents": 438
+          "referencePriceEurCents": 440
+        }
+      ]
+    },
+    {
+      "productId": 16719,
+      "brand": "JOOP!",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 150.47,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Toaletna voda za moške Joop!, 30 ml",
+          "url": "https://www.dm.si/p/d/1531708/joop-toaletna-voda-za-moske-joop",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:00.643Z",
+          "lastSeenAt": "2026-12-14T06:23:53.786Z",
+          "currentPriceCents": 3995,
+          "currentPriceEurCents": 3995,
+          "referencePriceCents": 3995,
+          "referencePriceEurCents": 3995
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Eau de Toilette Homme, 30 ml",
+          "url": "https://www.dm.at/p/d/1531708/joop-eau-de-toilette-homme",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:18.966Z",
+          "lastSeenAt": "2026-12-14T06:23:56.087Z",
+          "currentPriceCents": 1595,
+          "currentPriceEurCents": 1595,
+          "referencePriceCents": 1595,
+          "referencePriceEurCents": 1595
         }
       ]
     },
@@ -233,7 +233,7 @@
       "productId": 433,
       "brand": "Balea",
       "isCountryExtreme": true,
-      "overallPercentDiff": 130.77,
+      "overallPercentDiff": 132.31,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -302,9 +302,9 @@
           "observedAt": "2026-09-01T12:30:01.877Z",
           "lastSeenAt": "2026-12-20T14:28:57.562Z",
           "currentPriceCents": 54900,
-          "currentPriceEurCents": 150,
+          "currentPriceEurCents": 151,
           "referencePriceCents": 54900,
-          "referencePriceEurCents": 150
+          "referencePriceEurCents": 151
         }
       ]
     },
@@ -312,7 +312,7 @@
       "productId": 3055,
       "brand": "Jessa",
       "isCountryExtreme": true,
-      "overallPercentDiff": 124.71,
+      "overallPercentDiff": 125.88,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -381,9 +381,9 @@
           "observedAt": "2026-09-01T12:32:09.419Z",
           "lastSeenAt": "2026-12-03T18:07:59.223Z",
           "currentPriceCents": 69900,
-          "currentPriceEurCents": 191,
+          "currentPriceEurCents": 192,
           "referencePriceCents": 69900,
-          "referencePriceEurCents": 191
+          "referencePriceEurCents": 192
         }
       ]
     },
@@ -391,7 +391,7 @@
       "productId": 540,
       "brand": "dmBio",
       "isCountryExtreme": true,
-      "overallPercentDiff": 124.62,
+      "overallPercentDiff": 125.64,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -460,9 +460,9 @@
           "observedAt": "2026-11-06T12:04:33.350Z",
           "lastSeenAt": "2026-12-06T13:23:53.983Z",
           "currentPriceCents": 159900,
-          "currentPriceEurCents": 438,
+          "currentPriceEurCents": 440,
           "referencePriceCents": 159900,
-          "referencePriceEurCents": 438
+          "referencePriceEurCents": 440
         }
       ]
     },
@@ -470,7 +470,7 @@
       "productId": 31378,
       "brand": "Frosch",
       "isCountryExtreme": true,
-      "overallPercentDiff": 123.27,
+      "overallPercentDiff": 124.49,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -511,9 +511,9 @@
           "observedAt": "2026-09-01T12:31:22.301Z",
           "lastSeenAt": "2026-12-17T15:02:57.034Z",
           "currentPriceCents": 199900,
-          "currentPriceEurCents": 547,
+          "currentPriceEurCents": 550,
           "referencePriceCents": 199900,
-          "referencePriceEurCents": 547
+          "referencePriceEurCents": 550
         }
       ]
     },
@@ -521,7 +521,7 @@
       "productId": 16252,
       "brand": "Jessa",
       "isCountryExtreme": true,
-      "overallPercentDiff": 122.35,
+      "overallPercentDiff": 123.53,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -576,9 +576,9 @@
           "observedAt": "2026-09-01T12:31:10.517Z",
           "lastSeenAt": "2026-12-25T15:41:15.823Z",
           "currentPriceCents": 68900,
-          "currentPriceEurCents": 189,
+          "currentPriceEurCents": 190,
           "referencePriceCents": 68900,
-          "referencePriceEurCents": 189
+          "referencePriceEurCents": 190
         }
       ]
     },
@@ -586,7 +586,7 @@
       "productId": 8539,
       "brand": "Pampers Splashers",
       "isCountryExtreme": true,
-      "overallPercentDiff": 121.35,
+      "overallPercentDiff": 122.47,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -641,9 +641,9 @@
           "observedAt": "2026-09-01T12:32:02.558Z",
           "lastSeenAt": "2026-12-26T14:53:13.285Z",
           "currentPriceCents": 359900,
-          "currentPriceEurCents": 985,
+          "currentPriceEurCents": 990,
           "referencePriceCents": 359900,
-          "referencePriceEurCents": 985
+          "referencePriceEurCents": 990
         }
       ]
     },
@@ -651,7 +651,7 @@
       "productId": 10708,
       "brand": "dmBio",
       "isCountryExtreme": true,
-      "overallPercentDiff": 120.56,
+      "overallPercentDiff": 121.67,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -692,9 +692,9 @@
           "observedAt": "2026-11-08T15:09:21.927Z",
           "lastSeenAt": "2026-12-08T23:30:32.977Z",
           "currentPriceCents": 144900,
-          "currentPriceEurCents": 397,
+          "currentPriceEurCents": 399,
           "referencePriceCents": 144900,
-          "referencePriceEurCents": 397
+          "referencePriceEurCents": 399
         }
       ]
     },
@@ -757,9 +757,9 @@
           "observedAt": "2026-09-01T12:32:09.419Z",
           "lastSeenAt": "2026-12-02T13:50:46.812Z",
           "currentPriceCents": 1999900,
-          "currentPriceEurCents": 5474,
+          "currentPriceEurCents": 5502,
           "referencePriceCents": 1999900,
-          "referencePriceEurCents": 5474
+          "referencePriceEurCents": 5502
         }
       ]
     },
@@ -767,7 +767,7 @@
       "productId": 29754,
       "brand": "Profissimo",
       "isCountryExtreme": true,
-      "overallPercentDiff": 113.91,
+      "overallPercentDiff": 114.78,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -808,74 +808,9 @@
           "observedAt": "2026-11-12T16:47:01.536Z",
           "lastSeenAt": "2026-12-13T00:01:52.775Z",
           "currentPriceCents": 89900,
-          "currentPriceEurCents": 246,
+          "currentPriceEurCents": 247,
           "referencePriceCents": 89900,
-          "referencePriceEurCents": 246
-        }
-      ]
-    },
-    {
-      "productId": 9739,
-      "brand": "VERSACE",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 112.78,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Blue Jeans man edt, 75 ml",
-          "url": "https://www.dm.hr/p/d/2139156/versace-blue-jeans-man-edt",
-          "isPromo": false,
-          "observedAt": "2026-09-26T13:02:59.112Z",
-          "lastSeenAt": "2026-12-25T15:41:03.260Z",
-          "currentPriceCents": 3290,
-          "currentPriceEurCents": 3290,
-          "referencePriceCents": 3290,
-          "referencePriceEurCents": 3290
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Toaletna voda za moške Blue Jeans, 75 ml",
-          "url": "https://www.dm.si/p/d/2139156/versace-toaletna-voda-za-moske-blue-jeans",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:18.489Z",
-          "lastSeenAt": "2026-12-25T15:40:57.909Z",
-          "currentPriceCents": 4245,
-          "currentPriceEurCents": 4245,
-          "referencePriceCents": 4245,
-          "referencePriceEurCents": 4245
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Eau de Toilette Blue Jeans, 75 ml",
-          "url": "https://www.dm.at/p/d/2139156/versace-eau-de-toilette-blue-jeans",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:37:51.405Z",
-          "lastSeenAt": "2026-12-25T15:41:07.520Z",
-          "currentPriceCents": 1995,
-          "currentPriceEurCents": 1995,
-          "referencePriceCents": 1995,
-          "referencePriceEurCents": 1995
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Férfi EdT Versus Blue Jeans, 75 ml",
-          "url": "https://www.dm.hu/p/d/2139156/versace-ferfi-edt-versus-blue-jeans",
-          "isPromo": false,
-          "observedAt": "2026-10-26T15:09:43.287Z",
-          "lastSeenAt": "2026-12-25T15:41:15.823Z",
-          "currentPriceCents": 1299900,
-          "currentPriceEurCents": 3558,
-          "referencePriceCents": 1299900,
-          "referencePriceEurCents": 3558
+          "referencePriceEurCents": 247
         }
       ]
     },
@@ -883,7 +818,7 @@
       "productId": 3686,
       "brand": "dmBio",
       "isCountryExtreme": true,
-      "overallPercentDiff": 112,
+      "overallPercentDiff": 113.6,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -952,9 +887,74 @@
           "observedAt": "2026-11-11T16:08:03.442Z",
           "lastSeenAt": "2026-12-12T05:49:45.345Z",
           "currentPriceCents": 96900,
-          "currentPriceEurCents": 265,
+          "currentPriceEurCents": 267,
           "referencePriceCents": 96900,
-          "referencePriceEurCents": 265
+          "referencePriceEurCents": 267
+        }
+      ]
+    },
+    {
+      "productId": 9739,
+      "brand": "VERSACE",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 112.78,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Blue Jeans man edt, 75 ml",
+          "url": "https://www.dm.hr/p/d/2139156/versace-blue-jeans-man-edt",
+          "isPromo": false,
+          "observedAt": "2026-09-26T13:02:59.112Z",
+          "lastSeenAt": "2026-12-25T15:41:03.260Z",
+          "currentPriceCents": 3290,
+          "currentPriceEurCents": 3290,
+          "referencePriceCents": 3290,
+          "referencePriceEurCents": 3290
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Toaletna voda za moške Blue Jeans, 75 ml",
+          "url": "https://www.dm.si/p/d/2139156/versace-toaletna-voda-za-moske-blue-jeans",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:18.489Z",
+          "lastSeenAt": "2026-12-25T15:40:57.909Z",
+          "currentPriceCents": 4245,
+          "currentPriceEurCents": 4245,
+          "referencePriceCents": 4245,
+          "referencePriceEurCents": 4245
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Eau de Toilette Blue Jeans, 75 ml",
+          "url": "https://www.dm.at/p/d/2139156/versace-eau-de-toilette-blue-jeans",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:37:51.405Z",
+          "lastSeenAt": "2026-12-25T15:41:07.520Z",
+          "currentPriceCents": 1995,
+          "currentPriceEurCents": 1995,
+          "referencePriceCents": 1995,
+          "referencePriceEurCents": 1995
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Férfi EdT Versus Blue Jeans, 75 ml",
+          "url": "https://www.dm.hu/p/d/2139156/versace-ferfi-edt-versus-blue-jeans",
+          "isPromo": false,
+          "observedAt": "2026-10-26T15:09:43.287Z",
+          "lastSeenAt": "2026-12-25T15:41:15.823Z",
+          "currentPriceCents": 1299900,
+          "currentPriceEurCents": 3576,
+          "referencePriceCents": 1299900,
+          "referencePriceEurCents": 3576
         }
       ]
     },
@@ -1013,7 +1013,7 @@
       "productId": 29014,
       "brand": "Frosch",
       "isCountryExtreme": true,
-      "overallPercentDiff": 107.85,
+      "overallPercentDiff": 108.86,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1054,9 +1054,9 @@
           "observedAt": "2026-09-22T13:25:13.904Z",
           "lastSeenAt": "2026-12-21T17:52:56.503Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 821,
+          "currentPriceEurCents": 825,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 821
+          "referencePriceEurCents": 825
         }
       ]
     },
@@ -1064,7 +1064,7 @@
       "productId": 68228,
       "brand": "Kneipp",
       "isCountryExtreme": true,
-      "overallPercentDiff": 107.85,
+      "overallPercentDiff": 108.86,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1091,74 +1091,9 @@
           "observedAt": "2026-12-14T06:24:05.416Z",
           "lastSeenAt": "2026-12-14T06:24:05.416Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 821,
+          "currentPriceEurCents": 825,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 821
-        }
-      ]
-    },
-    {
-      "productId": 5562,
-      "brand": "Sportness",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 107.14,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Hrustljavi vaflji Protein Wafer Bites, 30 g",
-          "url": "https://www.dm.si/p/d/1713565/sportness-hrustljavi-vaflji-protein-wafer-bites",
-          "isPromo": false,
-          "observedAt": "2026-08-30T21:47:45.469Z",
-          "lastSeenAt": "2026-11-30T21:21:43.394Z",
-          "currentPriceCents": 95,
-          "currentPriceEurCents": 95,
-          "referencePriceCents": 95,
-          "referencePriceEurCents": 95
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Proteinski vafl od riže i slanutka  –..., 30 g",
-          "url": "https://www.dm.hr/p/d/1713565/sportness-proteinski-vafl-od-rize-i-slanutka-ljesnjak-kakao",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:23.186Z",
-          "lastSeenAt": "2026-11-30T21:21:47.504Z",
-          "currentPriceCents": 145,
-          "currentPriceEurCents": 145,
-          "referencePriceCents": 145,
-          "referencePriceEurCents": 145
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Protein Wafer Bites Haselnuss-Kakao, 30 g",
-          "url": "https://www.dm.at/p/d/1713565/sportness-protein-wafer-bites-haselnuss-kakao",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:34.775Z",
-          "lastSeenAt": "2026-11-30T21:21:48.499Z",
-          "currentPriceCents": 70,
-          "currentPriceEurCents": 70,
-          "referencePriceCents": 70,
-          "referencePriceEurCents": 70
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Protein Wafer Bites, Haselnuss-Kakao Geschmack, 30 g",
-          "url": "https://www.dm.de/p/d/1713565/sportness-protein-wafer-bites-haselnuss-kakao-geschmack",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:51.188Z",
-          "lastSeenAt": "2026-11-30T21:21:57.065Z",
-          "currentPriceCents": 115,
-          "currentPriceEurCents": 115,
-          "referencePriceCents": 115,
-          "referencePriceEurCents": 115
+          "referencePriceEurCents": 825
         }
       ]
     },
@@ -1166,7 +1101,7 @@
       "productId": 28728,
       "brand": "Calvin Klein",
       "isCountryExtreme": true,
-      "overallPercentDiff": 105.89,
+      "overallPercentDiff": 106.96,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1207,9 +1142,9 @@
           "observedAt": "2026-09-01T12:31:22.301Z",
           "lastSeenAt": "2026-12-26T14:53:11.620Z",
           "currentPriceCents": 1199900,
-          "currentPriceEurCents": 3284,
+          "currentPriceEurCents": 3301,
           "referencePriceCents": 1199900,
-          "referencePriceEurCents": 3284
+          "referencePriceEurCents": 3301
         }
       ]
     },
@@ -1217,7 +1152,7 @@
       "productId": 10767,
       "brand": "JIL SANDER",
       "isCountryExtreme": true,
-      "overallPercentDiff": 105.53,
+      "overallPercentDiff": 106.55,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1286,9 +1221,9 @@
           "observedAt": "2026-09-01T12:32:13.914Z",
           "lastSeenAt": "2026-12-07T21:49:32.850Z",
           "currentPriceCents": 1099900,
-          "currentPriceEurCents": 3011,
+          "currentPriceEurCents": 3026,
           "referencePriceCents": 1099900,
-          "referencePriceEurCents": 3011
+          "referencePriceEurCents": 3026
         }
       ]
     },
@@ -1381,61 +1316,10 @@
       ]
     },
     {
-      "productId": 16954,
-      "brand": "sundance",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 101.69,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Sonnencreme Alpin sensitiv mit Kälteschutz, LSF 50, 50 ml",
-          "url": "https://www.dm.at/p/d/3106472/sundance-sonnencreme-alpin-sensitiv-mit-kaelteschutz-lsf-50",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:08.243Z",
-          "lastSeenAt": "2026-12-05T17:09:43.093Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Sonnencreme Alpin sensitiv mit Kälteschutz, LSF 50, 50 ml",
-          "url": "https://www.dm.de/p/d/3106472/sundance-sonnencreme-alpin-sensitiv-mit-kaelteschutz-lsf-50",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:48.945Z",
-          "lastSeenAt": "2026-12-05T17:09:43.961Z",
-          "currentPriceCents": 595,
-          "currentPriceEurCents": 595,
-          "referencePriceCents": 595,
-          "referencePriceEurCents": 595
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Szenzitív alpesi napozókrém, FF50 magas..., 50 ml",
-          "url": "https://www.dm.hu/p/d/3106472/sundance-szenzitiv-alpesi-napozokrem-ff50-magas-fenyvedelem",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:32.921Z",
-          "lastSeenAt": "2026-12-05T17:09:54.356Z",
-          "currentPriceCents": 109900,
-          "currentPriceEurCents": 301,
-          "referencePriceCents": 109900,
-          "referencePriceEurCents": 301
-        }
-      ]
-    },
-    {
       "productId": 11562,
       "brand": "dmBio",
       "isCountryExtreme": true,
-      "overallPercentDiff": 101.05,
+      "overallPercentDiff": 102.11,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1504,9 +1388,9 @@
           "observedAt": "2026-11-27T21:11:54.258Z",
           "lastSeenAt": "2026-12-27T15:17:33.460Z",
           "currentPriceCents": 69900,
-          "currentPriceEurCents": 191,
+          "currentPriceEurCents": 192,
           "referencePriceCents": 69900,
-          "referencePriceEurCents": 191
+          "referencePriceEurCents": 192
         }
       ]
     },
@@ -1514,7 +1398,7 @@
       "productId": 21938,
       "brand": "Denkmit",
       "isCountryExtreme": true,
-      "overallPercentDiff": 101.05,
+      "overallPercentDiff": 102.11,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1555,9 +1439,362 @@
           "observedAt": "2026-09-01T12:31:07.865Z",
           "lastSeenAt": "2026-12-05T17:09:51.918Z",
           "currentPriceCents": 69900,
-          "currentPriceEurCents": 191,
+          "currentPriceEurCents": 192,
           "referencePriceCents": 69900,
-          "referencePriceEurCents": 191
+          "referencePriceEurCents": 192
+        }
+      ]
+    },
+    {
+      "productId": 16954,
+      "brand": "sundance",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 101.69,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Sonnencreme Alpin sensitiv mit Kälteschutz, LSF 50, 50 ml",
+          "url": "https://www.dm.at/p/d/3106472/sundance-sonnencreme-alpin-sensitiv-mit-kaelteschutz-lsf-50",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:08.243Z",
+          "lastSeenAt": "2026-12-05T17:09:43.093Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Sonnencreme Alpin sensitiv mit Kälteschutz, LSF 50, 50 ml",
+          "url": "https://www.dm.de/p/d/3106472/sundance-sonnencreme-alpin-sensitiv-mit-kaelteschutz-lsf-50",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:48.945Z",
+          "lastSeenAt": "2026-12-05T17:09:43.961Z",
+          "currentPriceCents": 595,
+          "currentPriceEurCents": 595,
+          "referencePriceCents": 595,
+          "referencePriceEurCents": 595
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Szenzitív alpesi napozókrém, FF50 magas..., 50 ml",
+          "url": "https://www.dm.hu/p/d/3106472/sundance-szenzitiv-alpesi-napozokrem-ff50-magas-fenyvedelem",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:31:32.921Z",
+          "lastSeenAt": "2026-12-05T17:09:54.356Z",
+          "currentPriceCents": 109900,
+          "currentPriceEurCents": 302,
+          "referencePriceCents": 109900,
+          "referencePriceEurCents": 302
+        }
+      ]
+    },
+    {
+      "productId": 2780,
+      "brand": "Balea",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 101.33,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Hydrogel maska za oči s hijaluronom, ekstraktom..., 2 kom.",
+          "url": "https://www.dm.hr/p/d/1635779/balea-hydrogel-maska-za-oci-s-hijaluronom-ekstraktom-magnolije-i-vitaminom-e",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:01:08.867Z",
+          "lastSeenAt": "2026-12-20T14:28:39.535Z",
+          "currentPriceCents": 85,
+          "currentPriceEurCents": 85,
+          "referencePriceCents": 85,
+          "referencePriceEurCents": 85
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Blazinice iz hidrogela z bleščicami in izvlečkom..., 2 kos",
+          "url": "https://www.dm.si/p/d/1635779/balea-blazinice-iz-hidrogela-z-blescicami-in-izvleckom-magnolije",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:04:18.923Z",
+          "lastSeenAt": "2026-12-20T14:28:44.003Z",
+          "currentPriceCents": 80,
+          "currentPriceEurCents": 80,
+          "referencePriceCents": 80,
+          "referencePriceEurCents": 80
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Augenpads Hydrogel mit Glitzer-Effekt (1 Paar), 2 St",
+          "url": "https://www.dm.at/p/d/1635779/balea-augenpads-hydrogel-mit-glitzer-effekt-1-paar",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:53:04.672Z",
+          "lastSeenAt": "2026-12-20T14:28:47.037Z",
+          "currentPriceCents": 75,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 75,
+          "referencePriceEurCents": 75
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Augenpads Hydrogel Glitzer (1 Paar), 2 St",
+          "url": "https://www.dm.de/p/d/1635779/balea-augenpads-hydrogel-glitzer-1-paar",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:21.148Z",
+          "lastSeenAt": "2026-12-20T14:28:54.466Z",
+          "currentPriceCents": 75,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 75,
+          "referencePriceEurCents": 75
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Hidratáló zselés párnák szemkörnyékre..., 2 db",
+          "url": "https://www.dm.hu/p/d/1635779/balea-hidratalo-zseles-parnak-szemkornyekre-hialuronnal-magnoliakivonattal-es-e-vitaminnal",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:41.384Z",
+          "lastSeenAt": "2026-12-20T14:28:57.562Z",
+          "currentPriceCents": 54900,
+          "currentPriceEurCents": 151,
+          "referencePriceCents": 54900,
+          "referencePriceEurCents": 151
+        }
+      ]
+    },
+    {
+      "productId": 3661,
+      "brand": "Balea",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 101.33,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Hidrogel maska za oči, s vodom kaktusa i..., 2 kom.",
+          "url": "https://www.dm.hr/p/d/1598900/balea-hidrogel-maska-za-oci-s-vodom-kaktusa-i-hijaluronom",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:07:29.389Z",
+          "lastSeenAt": "2026-12-04T10:14:57.089Z",
+          "currentPriceCents": 85,
+          "currentPriceEurCents": 85,
+          "referencePriceCents": 85,
+          "referencePriceEurCents": 85
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Augenpads Hydrogel erfrischend (1 Paar), 2 St",
+          "url": "https://www.dm.at/p/d/1598900/balea-augenpads-hydrogel-erfrischend-1-paar",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:50:03.802Z",
+          "lastSeenAt": "2026-12-04T10:15:00.121Z",
+          "currentPriceCents": 75,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 75,
+          "referencePriceEurCents": 75
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Hidrogelne blazinice za oči s hialuronom in..., 2 kos",
+          "url": "https://www.dm.si/p/d/1598900/balea-hidrogelne-blazinice-za-oci-s-hialuronom-in-kaktusovo-vodo",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:08.864Z",
+          "lastSeenAt": "2026-12-04T10:14:53.395Z",
+          "currentPriceCents": 80,
+          "currentPriceEurCents": 80,
+          "referencePriceCents": 80,
+          "referencePriceEurCents": 80
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Augenpads Hydrogel Kaktuswasser (1 Paar), 2 St",
+          "url": "https://www.dm.de/p/d/1598900/balea-augenpads-hydrogel-kaktuswasser-1-paar",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:34.304Z",
+          "lastSeenAt": "2026-12-04T10:15:09.299Z",
+          "currentPriceCents": 75,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 75,
+          "referencePriceEurCents": 75
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Hidratáló zselés párnák szemkörnyékre,..., 2 db",
+          "url": "https://www.dm.hu/p/d/1598900/balea-hidratalo-zseles-parnak-szemkornyekre-hialuronnal-es-kaktuszvizzel",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:50.931Z",
+          "lastSeenAt": "2026-12-04T10:15:12.899Z",
+          "currentPriceCents": 54900,
+          "currentPriceEurCents": 151,
+          "referencePriceCents": 54900,
+          "referencePriceEurCents": 151
+        }
+      ]
+    },
+    {
+      "productId": 4802,
+      "brand": "Balea",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 101.33,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Augenpads Hydrogel mit Holo-Effekt (1 Paar), 2 St",
+          "url": "https://www.dm.at/p/d/1626187/balea-augenpads-hydrogel-mit-holo-effekt-1-paar",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:49:44.377Z",
+          "lastSeenAt": "2026-12-19T14:05:48.829Z",
+          "currentPriceCents": 75,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 75,
+          "referencePriceEurCents": 75
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Hydrogel maska za oči – hijaluron, pitaja i..., 2 kom.",
+          "url": "https://www.dm.hr/p/d/1626187/balea-hydrogel-maska-za-oci-hijaluron-pitaja-i-vitamin-c",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:40.566Z",
+          "lastSeenAt": "2026-12-19T14:05:45.098Z",
+          "currentPriceCents": 85,
+          "currentPriceEurCents": 85,
+          "referencePriceCents": 85,
+          "referencePriceEurCents": 85
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Blazinice iz hidrogela za nego kože pod očmi s..., 2 kos",
+          "url": "https://www.dm.si/p/d/1626187/balea-blazinice-iz-hidrogela-za-nego-koze-pod-ocmi-s-holografskim-efektom",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:19.593Z",
+          "lastSeenAt": "2026-12-19T14:05:42.649Z",
+          "currentPriceCents": 80,
+          "currentPriceEurCents": 80,
+          "referencePriceCents": 80,
+          "referencePriceEurCents": 80
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Augenpads Hydrogel Holo (1 Paar), 2 St",
+          "url": "https://www.dm.de/p/d/1626187/balea-augenpads-hydrogel-holo-1-paar",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:41:43.104Z",
+          "lastSeenAt": "2026-12-19T14:05:53.770Z",
+          "currentPriceCents": 75,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 75,
+          "referencePriceEurCents": 75
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Hidratáló zselés párnák szemkörnyékre..., 2 db",
+          "url": "https://www.dm.hu/p/d/1626187/balea-hidratalo-zseles-parnak-szemkornyekre-holografikus-hatassal",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:30.838Z",
+          "lastSeenAt": "2026-12-19T14:05:57.371Z",
+          "currentPriceCents": 54900,
+          "currentPriceEurCents": 151,
+          "referencePriceCents": 54900,
+          "referencePriceEurCents": 151
+        }
+      ]
+    },
+    {
+      "productId": 4953,
+      "brand": "Balea",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 101.33,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Augenpads Hydrogel Regenbogen (1 Paar), 2 St",
+          "url": "https://www.dm.at/p/d/1710098/balea-augenpads-hydrogel-regenbogen-1-paar",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:52:22.017Z",
+          "lastSeenAt": "2026-12-30T16:01:42.436Z",
+          "currentPriceCents": 75,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 75,
+          "referencePriceEurCents": 75
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Hidrogel jastučići za oči, 2 kom.",
+          "url": "https://www.dm.hr/p/d/1710098/balea-hidrogel-jastucici-za-oci",
+          "isPromo": false,
+          "observedAt": "2026-08-30T21:47:42.847Z",
+          "lastSeenAt": "2026-12-30T16:01:38.480Z",
+          "currentPriceCents": 85,
+          "currentPriceEurCents": 85,
+          "referencePriceCents": 85,
+          "referencePriceEurCents": 85
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Blazinice iz hidrogela za nego kože pod očmi s..., 2 kos",
+          "url": "https://www.dm.si/p/d/1710098/balea-blazinice-iz-hidrogela-za-nego-koze-pod-ocmi-s-hialuronom-izvleckom-planike-in-niacinamidom",
+          "isPromo": false,
+          "observedAt": "2026-08-30T21:47:44.606Z",
+          "lastSeenAt": "2026-12-30T16:01:35.547Z",
+          "currentPriceCents": 80,
+          "currentPriceEurCents": 80,
+          "referencePriceCents": 80,
+          "referencePriceEurCents": 80
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Hidratáló zselés párnák szemkörnyékre, 2 db",
+          "url": "https://www.dm.hu/p/d/1710098/balea-hidratalo-zseles-parnak-szemkornyekre",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:01.877Z",
+          "lastSeenAt": "2026-12-30T16:01:52.905Z",
+          "currentPriceCents": 54900,
+          "currentPriceEurCents": 151,
+          "referencePriceCents": 54900,
+          "referencePriceEurCents": 151
         }
       ]
     },
@@ -1595,131 +1832,6 @@
           "currentPriceEurCents": 795,
           "referencePriceCents": 795,
           "referencePriceEurCents": 795
-        }
-      ]
-    },
-    {
-      "productId": 7264,
-      "brand": "Weißer Riese",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 100.63,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Floral Sensation kapsule za pranje rublja Lotus, 40 kom.",
-          "url": "https://www.dm.hr/p/d/1898766/wei-er-riese-floral-sensation-kapsule-za-pranje-rublja-lotus",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:42.747Z",
-          "lastSeenAt": "2026-12-17T15:02:50.455Z",
-          "currentPriceCents": 1595,
-          "currentPriceEurCents": 1595,
-          "referencePriceCents": 1595,
-          "referencePriceEurCents": 1595
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Kapsule za pranje perila Universal Floral..., 40 pranj",
-          "url": "https://www.dm.si/p/d/1898766/wei-er-riese-kapsule-za-pranje-perila-universal-floral-sensation",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:48.431Z",
-          "lastSeenAt": "2026-12-17T15:02:47.642Z",
-          "currentPriceCents": 1295,
-          "currentPriceEurCents": 1295,
-          "referencePriceCents": 1295,
-          "referencePriceEurCents": 1295
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Universalwaschmittel Caps, 40 Wl",
-          "url": "https://www.dm.at/p/d/1898766/weisser-riese-universalwaschmittel-caps",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:03.865Z",
-          "lastSeenAt": "2026-12-17T15:02:54.640Z",
-          "currentPriceCents": 795,
-          "currentPriceEurCents": 795,
-          "referencePriceCents": 795,
-          "referencePriceEurCents": 795
-        }
-      ]
-    },
-    {
-      "productId": 66666,
-      "brand": "JOOP!",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 100.25,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Darilni set za moške Homme, 2-delni, 1 kos",
-          "url": "https://www.dm.si/p/d/3146615/joop-darilni-set-za-moske-homme-2-delni",
-          "isPromo": false,
-          "observedAt": "2026-10-27T14:27:10.751Z",
-          "lastSeenAt": "2026-12-26T14:52:50.924Z",
-          "currentPriceCents": 3995,
-          "currentPriceEurCents": 3995,
-          "referencePriceCents": 3995,
-          "referencePriceEurCents": 3995
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Geschenkset Homme, 1 St",
-          "url": "https://www.dm.at/p/d/3146615/joop-geschenkset-homme",
-          "isPromo": false,
-          "observedAt": "2026-10-27T14:27:14.810Z",
-          "lastSeenAt": "2026-12-26T14:52:59.808Z",
-          "currentPriceCents": 1995,
-          "currentPriceEurCents": 1995,
-          "referencePriceCents": 1995,
-          "referencePriceEurCents": 1995
-        }
-      ]
-    },
-    {
-      "productId": 2589,
-      "brand": "Calvin Klein",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 100,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Unisex toaletna voda ck one, 100 ml",
-          "url": "https://www.dm.si/p/d/1489430/calvin-klein-unisex-toaletna-voda-ck-one",
-          "isPromo": false,
-          "observedAt": "2026-08-28T15:59:54.180Z",
-          "lastSeenAt": "2026-12-27T15:17:19.786Z",
-          "currentPriceCents": 3990,
-          "currentPriceEurCents": 3990,
-          "referencePriceCents": 3990,
-          "referencePriceEurCents": 3990
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Eau de Toilette ck one, 100 ml",
-          "url": "https://www.dm.at/p/d/1489430/calvin-klein-eau-de-toilette-ck-one",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:47.183Z",
-          "lastSeenAt": "2026-12-27T15:17:22.468Z",
-          "currentPriceCents": 1995,
-          "currentPriceEurCents": 1995,
-          "referencePriceCents": 1995,
-          "referencePriceEurCents": 1995
         }
       ]
     }

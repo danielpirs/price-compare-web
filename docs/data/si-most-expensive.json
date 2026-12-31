@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-30T12:38:20.475Z",
+  "generatedAt": "2026-12-31T12:55:18.773Z",
   "fx": {
-    "asOf": "2026-12-29",
+    "asOf": "2026-12-30",
     "rates": {
-      "USD": 1.0662,
-      "JPY": 173.57,
-      "CZK": 24.544,
+      "USD": 1.0597,
+      "JPY": 172.23,
+      "CZK": 24.489,
       "DKK": 7.4758,
-      "GBP": 0.83415,
-      "HUF": 365.35,
-      "PLN": 4.435,
-      "RON": 5.3496,
-      "SEK": 11.238,
-      "CHF": 0.9242,
-      "ISK": 135.6,
-      "NOK": 10.6435,
-      "TRY": 55.0983,
-      "AUD": 1.6385,
-      "BRL": 6.0564,
-      "CAD": 1.5336,
-      "CNY": 7.1143,
-      "HKD": 8.3566,
-      "IDR": 19694.42,
-      "ILS": 3.5393,
-      "INR": 99.767,
-      "KRW": 1419.4,
-      "MXN": 21.2143,
-      "MYR": 4.4349,
-      "NZD": 1.9868,
-      "PHP": 68.513,
-      "SGD": 1.3864,
-      "THB": 36.224,
-      "ZAR": 19.0686
+      "GBP": 0.83448,
+      "HUF": 363.48,
+      "PLN": 4.4395,
+      "RON": 5.3497,
+      "SEK": 11.2325,
+      "CHF": 0.921,
+      "ISK": 135.2,
+      "NOK": 10.6225,
+      "TRY": 54.7889,
+      "AUD": 1.637,
+      "BRL": 6.0104,
+      "CAD": 1.5303,
+      "CNY": 7.0598,
+      "HKD": 8.3097,
+      "IDR": 19604.82,
+      "ILS": 3.5211,
+      "INR": 99.2725,
+      "KRW": 1413,
+      "MXN": 21.1184,
+      "MYR": 4.4163,
+      "NZD": 1.9809,
+      "PHP": 68.175,
+      "SGD": 1.38,
+      "THB": 36.035,
+      "ZAR": 19.0109
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -70,9 +70,9 @@
           "observedAt": "2026-10-17T12:10:22.820Z",
           "lastSeenAt": "2026-12-16T15:20:55.566Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 821,
+          "currentPriceEurCents": 825,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 821
+          "referencePriceEurCents": 825
         },
         {
           "countryCode": "DE",
@@ -251,9 +251,9 @@
           "observedAt": "2026-09-01T12:30:17.495Z",
           "lastSeenAt": "2026-12-27T15:17:32.298Z",
           "currentPriceCents": 89900,
-          "currentPriceEurCents": 246,
+          "currentPriceEurCents": 247,
           "referencePriceCents": 89900,
-          "referencePriceEurCents": 246
+          "referencePriceEurCents": 247
         }
       ]
     },
@@ -261,7 +261,7 @@
       "productId": 5466,
       "brand": "Jordan",
       "isCountryExtreme": true,
-      "overallPercentDiff": 180.61,
+      "overallPercentDiff": 177.78,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -288,9 +288,9 @@
           "observedAt": "2026-09-01T12:30:01.877Z",
           "lastSeenAt": "2026-12-22T11:29:47.069Z",
           "currentPriceCents": 35900,
-          "currentPriceEurCents": 98,
+          "currentPriceEurCents": 99,
           "referencePriceCents": 35900,
-          "referencePriceEurCents": 98
+          "referencePriceEurCents": 99
         }
       ]
     },
@@ -562,9 +562,9 @@
           "observedAt": "2026-09-01T12:32:09.419Z",
           "lastSeenAt": "2026-12-16T03:42:08.433Z",
           "currentPriceCents": 74900,
-          "currentPriceEurCents": 205,
+          "currentPriceEurCents": 206,
           "referencePriceCents": 74900,
-          "referencePriceEurCents": 205
+          "referencePriceEurCents": 206
         }
       ]
     },
@@ -572,7 +572,7 @@
       "productId": 7970,
       "brand": "Gillette Venus",
       "isCountryExtreme": true,
-      "overallPercentDiff": 154.17,
+      "overallPercentDiff": 152.77,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -613,9 +613,9 @@
           "observedAt": "2026-09-01T12:30:13.724Z",
           "lastSeenAt": "2026-12-08T23:30:34.393Z",
           "currentPriceCents": 196900,
-          "currentPriceEurCents": 539,
+          "currentPriceEurCents": 542,
           "referencePriceCents": 196900,
-          "referencePriceEurCents": 539
+          "referencePriceEurCents": 542
         }
       ]
     },
@@ -653,71 +653,6 @@
           "currentPriceEurCents": 1595,
           "referencePriceCents": 1595,
           "referencePriceEurCents": 1595
-        }
-      ]
-    },
-    {
-      "productId": 7293,
-      "brand": "BIC",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 150,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Miss Soleil jednokratne britvice colour collection, 4 kom.",
-          "url": "https://www.dm.hr/p/d/1869333/bic-miss-soleil-jednokratne-britvice-colour-collection",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:42.747Z",
-          "lastSeenAt": "2026-12-29T12:26:24.925Z",
-          "currentPriceCents": 450,
-          "currentPriceEurCents": 450,
-          "referencePriceCents": 450,
-          "referencePriceEurCents": 450
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Damski brivnik za enkratno uporabo Miss Soleil, 4 kos",
-          "url": "https://www.dm.si/p/d/1869333/bic-damski-brivnik-za-enkratno-uporabo-miss-soleil",
-          "isPromo": false,
-          "observedAt": "2026-11-29T13:18:36.695Z",
-          "lastSeenAt": "2026-12-29T12:26:21.393Z",
-          "currentPriceCents": 520,
-          "currentPriceEurCents": 520,
-          "referencePriceCents": 520,
-          "referencePriceEurCents": 520
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Einwegrasierer colour collection, 4 St",
-          "url": "https://www.dm.at/p/d/1869333/bic-einwegrasierer-colour-collection",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:41.260Z",
-          "lastSeenAt": "2026-12-29T12:26:28.018Z",
-          "currentPriceCents": 345,
-          "currentPriceEurCents": 345,
-          "referencePriceCents": 345,
-          "referencePriceEurCents": 345
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Női eldobható borotva Miss Soleil Colour..., 4 db",
-          "url": "https://www.dm.hu/p/d/1869333/bic-noi-eldobhato-borotva-miss-soleil-colour-collection-3-penges",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:59.257Z",
-          "lastSeenAt": "2026-12-29T12:26:42.620Z",
-          "currentPriceCents": 75900,
-          "currentPriceEurCents": 208,
-          "referencePriceCents": 75900,
-          "referencePriceEurCents": 208
         }
       ]
     },
@@ -773,10 +708,205 @@
       ]
     },
     {
+      "productId": 7293,
+      "brand": "BIC",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 148.8,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Miss Soleil jednokratne britvice colour collection, 4 kom.",
+          "url": "https://www.dm.hr/p/d/1869333/bic-miss-soleil-jednokratne-britvice-colour-collection",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:32:42.747Z",
+          "lastSeenAt": "2026-12-29T12:26:24.925Z",
+          "currentPriceCents": 450,
+          "currentPriceEurCents": 450,
+          "referencePriceCents": 450,
+          "referencePriceEurCents": 450
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Damski brivnik za enkratno uporabo Miss Soleil, 4 kos",
+          "url": "https://www.dm.si/p/d/1869333/bic-damski-brivnik-za-enkratno-uporabo-miss-soleil",
+          "isPromo": false,
+          "observedAt": "2026-11-29T13:18:36.695Z",
+          "lastSeenAt": "2026-12-29T12:26:21.393Z",
+          "currentPriceCents": 520,
+          "currentPriceEurCents": 520,
+          "referencePriceCents": 520,
+          "referencePriceEurCents": 520
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Einwegrasierer colour collection, 4 St",
+          "url": "https://www.dm.at/p/d/1869333/bic-einwegrasierer-colour-collection",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:41.260Z",
+          "lastSeenAt": "2026-12-29T12:26:28.018Z",
+          "currentPriceCents": 345,
+          "currentPriceEurCents": 345,
+          "referencePriceCents": 345,
+          "referencePriceEurCents": 345
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Női eldobható borotva Miss Soleil Colour..., 4 db",
+          "url": "https://www.dm.hu/p/d/1869333/bic-noi-eldobhato-borotva-miss-soleil-colour-collection-3-penges",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:59.257Z",
+          "lastSeenAt": "2026-12-29T12:26:42.620Z",
+          "currentPriceCents": 75900,
+          "currentPriceEurCents": 209,
+          "referencePriceCents": 75900,
+          "referencePriceEurCents": 209
+        }
+      ]
+    },
+    {
+      "productId": 10884,
+      "brand": "WILKINSON SWORD",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 140.85,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Extra 2 Beauty jednokratni brijač, 7 kom.",
+          "url": "https://www.dm.hr/p/d/2030477/wilkinson-sword-extra-2-beauty-jednokratni-brijac",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:04.766Z",
+          "lastSeenAt": "2026-12-29T12:26:24.925Z",
+          "currentPriceCents": 350,
+          "currentPriceEurCents": 350,
+          "referencePriceCents": 350,
+          "referencePriceEurCents": 350
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Damski brivnik za enkratno uporabo Extra2 My..., 7 kos",
+          "url": "https://www.dm.si/p/d/2030477/wilkinson-sword-damski-brivnik-za-enkratno-uporabo-extra2-my-intuition",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:06.418Z",
+          "lastSeenAt": "2026-12-29T12:26:18.064Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Eldobható borotva Xtra 2 My Intuition Essentials, 5 db",
+          "url": "https://www.dm.hu/p/d/2030477/wilkinson-sword-eldobhato-borotva-xtra-2-my-intuition-essentials",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:45.278Z",
+          "lastSeenAt": "2026-12-29T12:26:42.620Z",
+          "currentPriceCents": 59500,
+          "currentPriceEurCents": 164,
+          "referencePriceCents": 59500,
+          "referencePriceEurCents": 164
+        }
+      ]
+    },
+    {
+      "productId": 26541,
+      "brand": "s.Oliver",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 140.7,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Eau de Toilette Simply Us Women, 30 ml",
+          "url": "https://www.dm.at/p/d/3121429/s-oliver-eau-de-toilette-simply-us-women",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:35:52.153Z",
+          "lastSeenAt": "2026-12-18T14:58:48.686Z",
+          "currentPriceCents": 1495,
+          "currentPriceEurCents": 1495,
+          "referencePriceCents": 1495,
+          "referencePriceEurCents": 1495
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Női EdT SIMPLY US, 30 ml",
+          "url": "https://www.dm.hu/p/d/3121429/s-oliver-noi-edt-simply-us",
+          "isPromo": false,
+          "observedAt": "2026-10-19T15:34:35.501Z",
+          "lastSeenAt": "2026-12-18T14:58:55.247Z",
+          "currentPriceCents": 599900,
+          "currentPriceEurCents": 1650,
+          "referencePriceCents": 599900,
+          "referencePriceEurCents": 1650
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Toaletna voda za ženske Simply Us, 30 ml",
+          "url": "https://www.dm.si/p/d/3121429/s-oliver-toaletna-voda-za-zenske-simply-us",
+          "isPromo": false,
+          "observedAt": "2026-10-19T15:34:09.260Z",
+          "lastSeenAt": "2026-12-18T14:58:38.187Z",
+          "currentPriceCents": 2395,
+          "currentPriceEurCents": 2395,
+          "referencePriceCents": 2395,
+          "referencePriceEurCents": 2395
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Simply Us Women Eau de Toilette, 30 ml",
+          "url": "https://www.dm.de/p/d/3121429/s-oliver-simply-us-women-eau-de-toilette",
+          "isPromo": false,
+          "observedAt": "2026-10-19T15:34:28.669Z",
+          "lastSeenAt": "2026-12-18T14:58:49.824Z",
+          "currentPriceCents": 995,
+          "currentPriceEurCents": 995,
+          "referencePriceCents": 995,
+          "referencePriceEurCents": 995
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Simply Us edt, 30 ml",
+          "url": "https://www.dm.hr/p/d/3121429/s-oliver-simply-us-edt",
+          "isPromo": false,
+          "observedAt": "2026-11-18T17:13:05.561Z",
+          "lastSeenAt": "2026-12-18T14:58:42.033Z",
+          "currentPriceCents": 1450,
+          "currentPriceEurCents": 1450,
+          "referencePriceCents": 1450,
+          "referencePriceEurCents": 1450
+        }
+      ]
+    },
+    {
       "productId": 7521,
       "brand": "Balea MEN",
       "isCountryExtreme": true,
-      "overallPercentDiff": 143.42,
+      "overallPercentDiff": 140.26,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -845,60 +975,9 @@
           "observedAt": "2026-09-01T12:32:02.558Z",
           "lastSeenAt": "2026-12-04T10:15:11.213Z",
           "currentPriceCents": 27900,
-          "currentPriceEurCents": 76,
+          "currentPriceEurCents": 77,
           "referencePriceCents": 27900,
-          "referencePriceEurCents": 76
-        }
-      ]
-    },
-    {
-      "productId": 10884,
-      "brand": "WILKINSON SWORD",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 142.33,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Extra 2 Beauty jednokratni brijač, 7 kom.",
-          "url": "https://www.dm.hr/p/d/2030477/wilkinson-sword-extra-2-beauty-jednokratni-brijac",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:04.766Z",
-          "lastSeenAt": "2026-12-29T12:26:24.925Z",
-          "currentPriceCents": 350,
-          "currentPriceEurCents": 350,
-          "referencePriceCents": 350,
-          "referencePriceEurCents": 350
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Damski brivnik za enkratno uporabo Extra2 My..., 7 kos",
-          "url": "https://www.dm.si/p/d/2030477/wilkinson-sword-damski-brivnik-za-enkratno-uporabo-extra2-my-intuition",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:06.418Z",
-          "lastSeenAt": "2026-12-29T12:26:18.064Z",
-          "currentPriceCents": 395,
-          "currentPriceEurCents": 395,
-          "referencePriceCents": 395,
-          "referencePriceEurCents": 395
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Eldobható borotva Xtra 2 My Intuition Essentials, 5 db",
-          "url": "https://www.dm.hu/p/d/2030477/wilkinson-sword-eldobhato-borotva-xtra-2-my-intuition-essentials",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:45.278Z",
-          "lastSeenAt": "2026-12-29T12:26:42.620Z",
-          "currentPriceCents": 59500,
-          "currentPriceEurCents": 163,
-          "referencePriceCents": 59500,
-          "referencePriceEurCents": 163
+          "referencePriceEurCents": 77
         }
       ]
     },
@@ -906,7 +985,7 @@
       "productId": 6347,
       "brand": "ebelin",
       "isCountryExtreme": true,
-      "overallPercentDiff": 140.85,
+      "overallPercentDiff": 139.39,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -975,88 +1054,9 @@
           "observedAt": "2026-09-01T12:30:55.609Z",
           "lastSeenAt": "2026-12-28T18:58:08.120Z",
           "currentPriceCents": 59900,
-          "currentPriceEurCents": 164,
+          "currentPriceEurCents": 165,
           "referencePriceCents": 59900,
-          "referencePriceEurCents": 164
-        }
-      ]
-    },
-    {
-      "productId": 26541,
-      "brand": "s.Oliver",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 140.7,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Eau de Toilette Simply Us Women, 30 ml",
-          "url": "https://www.dm.at/p/d/3121429/s-oliver-eau-de-toilette-simply-us-women",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:35:52.153Z",
-          "lastSeenAt": "2026-12-18T14:58:48.686Z",
-          "currentPriceCents": 1495,
-          "currentPriceEurCents": 1495,
-          "referencePriceCents": 1495,
-          "referencePriceEurCents": 1495
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Női EdT SIMPLY US, 30 ml",
-          "url": "https://www.dm.hu/p/d/3121429/s-oliver-noi-edt-simply-us",
-          "isPromo": false,
-          "observedAt": "2026-10-19T15:34:35.501Z",
-          "lastSeenAt": "2026-12-18T14:58:55.247Z",
-          "currentPriceCents": 599900,
-          "currentPriceEurCents": 1642,
-          "referencePriceCents": 599900,
-          "referencePriceEurCents": 1642
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Toaletna voda za ženske Simply Us, 30 ml",
-          "url": "https://www.dm.si/p/d/3121429/s-oliver-toaletna-voda-za-zenske-simply-us",
-          "isPromo": false,
-          "observedAt": "2026-10-19T15:34:09.260Z",
-          "lastSeenAt": "2026-12-18T14:58:38.187Z",
-          "currentPriceCents": 2395,
-          "currentPriceEurCents": 2395,
-          "referencePriceCents": 2395,
-          "referencePriceEurCents": 2395
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Simply Us Women Eau de Toilette, 30 ml",
-          "url": "https://www.dm.de/p/d/3121429/s-oliver-simply-us-women-eau-de-toilette",
-          "isPromo": false,
-          "observedAt": "2026-10-19T15:34:28.669Z",
-          "lastSeenAt": "2026-12-18T14:58:49.824Z",
-          "currentPriceCents": 995,
-          "currentPriceEurCents": 995,
-          "referencePriceCents": 995,
-          "referencePriceEurCents": 995
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Simply Us edt, 30 ml",
-          "url": "https://www.dm.hr/p/d/3121429/s-oliver-simply-us-edt",
-          "isPromo": false,
-          "observedAt": "2026-11-18T17:13:05.561Z",
-          "lastSeenAt": "2026-12-18T14:58:42.033Z",
-          "currentPriceCents": 1450,
-          "currentPriceEurCents": 1450,
-          "referencePriceCents": 1450,
-          "referencePriceEurCents": 1450
+          "referencePriceEurCents": 165
         }
       ]
     },
@@ -1277,9 +1277,9 @@
           "observedAt": "2026-09-01T12:30:45.278Z",
           "lastSeenAt": "2026-12-18T14:58:56.546Z",
           "currentPriceCents": 119900,
-          "currentPriceEurCents": 328,
+          "currentPriceEurCents": 330,
           "referencePriceCents": 119900,
-          "referencePriceEurCents": 328
+          "referencePriceEurCents": 330
         }
       ]
     },
@@ -1372,43 +1372,6 @@
       ]
     },
     {
-      "productId": 17313,
-      "brand": "Gillette Venus",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 131.87,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Damski brivnik za enkratno uporabo Extra Comfort..., 3 kos",
-          "url": "https://www.dm.si/p/d/2105007/gillette-venus-damski-brivnik-za-enkratno-uporabo-extra-comfort-sensitive",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:34:11.741Z",
-          "lastSeenAt": "2026-12-05T17:09:33.850Z",
-          "currentPriceCents": 895,
-          "currentPriceEurCents": 895,
-          "referencePriceCents": 895,
-          "referencePriceEurCents": 895
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Sensitive női eldobható borotva, 3 db",
-          "url": "https://www.dm.hu/p/d/2105007/gillette-venus-sensitive-noi-eldobhato-borotva",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:11.497Z",
-          "lastSeenAt": "2026-12-05T17:09:54.356Z",
-          "currentPriceCents": 140900,
-          "currentPriceEurCents": 386,
-          "referencePriceCents": 140900,
-          "referencePriceEurCents": 386
-        }
-      ]
-    },
-    {
       "productId": 9815,
       "brand": "MAX FACTOR",
       "isCountryExtreme": true,
@@ -1467,9 +1430,46 @@
           "observedAt": "2026-09-01T12:33:07.322Z",
           "lastSeenAt": "2026-12-19T14:05:56.120Z",
           "currentPriceCents": 459900,
-          "currentPriceEurCents": 1259,
+          "currentPriceEurCents": 1265,
           "referencePriceCents": 459900,
-          "referencePriceEurCents": 1259
+          "referencePriceEurCents": 1265
+        }
+      ]
+    },
+    {
+      "productId": 17313,
+      "brand": "Gillette Venus",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 130.67,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Damski brivnik za enkratno uporabo Extra Comfort..., 3 kos",
+          "url": "https://www.dm.si/p/d/2105007/gillette-venus-damski-brivnik-za-enkratno-uporabo-extra-comfort-sensitive",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:11.741Z",
+          "lastSeenAt": "2026-12-05T17:09:33.850Z",
+          "currentPriceCents": 895,
+          "currentPriceEurCents": 895,
+          "referencePriceCents": 895,
+          "referencePriceEurCents": 895
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Sensitive női eldobható borotva, 3 db",
+          "url": "https://www.dm.hu/p/d/2105007/gillette-venus-sensitive-noi-eldobhato-borotva",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:11.497Z",
+          "lastSeenAt": "2026-12-05T17:09:54.356Z",
+          "currentPriceCents": 140900,
+          "currentPriceEurCents": 388,
+          "referencePriceCents": 140900,
+          "referencePriceEurCents": 388
         }
       ]
     },
@@ -1553,7 +1553,7 @@
           "url": "https://www.dm.si/p/d/3070015/profissimo-scetka-za-ciscenje-wc-skoljke-vec-razlicic",
           "isPromo": false,
           "observedAt": "2026-08-28T15:51:49.097Z",
-          "lastSeenAt": "2026-11-30T21:21:40.786Z",
+          "lastSeenAt": "2026-12-30T16:01:32.705Z",
           "currentPriceCents": 195,
           "currentPriceEurCents": 195,
           "referencePriceCents": 195,
@@ -1567,7 +1567,7 @@
           "url": "https://www.dm.hr/p/d/3070015/profissimo-cetka-za-wc-vise-vrsta",
           "isPromo": false,
           "observedAt": "2026-08-30T22:32:39.340Z",
-          "lastSeenAt": "2026-11-30T21:21:44.792Z",
+          "lastSeenAt": "2026-12-30T16:01:36.982Z",
           "currentPriceCents": 125,
           "currentPriceEurCents": 125,
           "referencePriceCents": 125,
@@ -1581,7 +1581,7 @@
           "url": "https://www.dm.de/p/d/3070015/profissimo-wc-buerste-grau-creme",
           "isPromo": false,
           "observedAt": "2026-08-31T20:41:45.137Z",
-          "lastSeenAt": "2026-11-30T21:21:52.516Z",
+          "lastSeenAt": "2026-12-30T16:01:45.233Z",
           "currentPriceCents": 85,
           "currentPriceEurCents": 85,
           "referencePriceCents": 85,
@@ -1595,11 +1595,11 @@
           "url": "https://www.dm.hu/p/d/3070015/profissimo-wc-tisztito-kefe-peremtisztito-resszel-tobbfele",
           "isPromo": false,
           "observedAt": "2026-09-01T12:32:07.099Z",
-          "lastSeenAt": "2026-11-30T21:22:00.001Z",
+          "lastSeenAt": "2026-12-30T16:01:52.905Z",
           "currentPriceCents": 59900,
-          "currentPriceEurCents": 164,
+          "currentPriceEurCents": 165,
           "referencePriceCents": 59900,
-          "referencePriceEurCents": 164
+          "referencePriceEurCents": 165
         }
       ]
     },
@@ -1607,7 +1607,7 @@
       "productId": 11353,
       "brand": "BIC",
       "isCountryExtreme": true,
-      "overallPercentDiff": 128.93,
+      "overallPercentDiff": 128.29,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1648,9 +1648,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-12-27T15:17:32.298Z",
           "currentPriceCents": 129900,
-          "currentPriceEurCents": 356,
+          "currentPriceEurCents": 357,
           "referencePriceCents": 129900,
-          "referencePriceEurCents": 356
+          "referencePriceEurCents": 357
         }
       ]
     },
@@ -1750,9 +1750,9 @@
           "observedAt": "2026-09-01T12:32:11.497Z",
           "lastSeenAt": "2026-12-20T14:28:56.004Z",
           "currentPriceCents": 339900,
-          "currentPriceEurCents": 930,
+          "currentPriceEurCents": 935,
           "referencePriceCents": 339900,
-          "referencePriceEurCents": 930
+          "referencePriceEurCents": 935
         }
       ]
     },
