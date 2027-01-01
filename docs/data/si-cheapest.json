@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-31T12:55:18.773Z",
+  "generatedAt": "2027-01-01T13:28:09.870Z",
   "fx": {
-    "asOf": "2026-12-30",
+    "asOf": "2026-12-31",
     "rates": {
-      "USD": 1.0597,
-      "JPY": 172.23,
-      "CZK": 24.489,
-      "DKK": 7.4758,
-      "GBP": 0.83448,
-      "HUF": 363.48,
-      "PLN": 4.4395,
-      "RON": 5.3497,
-      "SEK": 11.2325,
-      "CHF": 0.921,
-      "ISK": 135.2,
-      "NOK": 10.6225,
-      "TRY": 54.7889,
-      "AUD": 1.637,
-      "BRL": 6.0104,
-      "CAD": 1.5303,
-      "CNY": 7.0598,
-      "HKD": 8.3097,
-      "IDR": 19604.82,
-      "ILS": 3.5211,
-      "INR": 99.2725,
-      "KRW": 1413,
-      "MXN": 21.1184,
-      "MYR": 4.4163,
-      "NZD": 1.9809,
-      "PHP": 68.175,
-      "SGD": 1.38,
-      "THB": 36.035,
-      "ZAR": 19.0109
+      "USD": 1.0585,
+      "JPY": 172.11,
+      "CZK": 24.504,
+      "DKK": 7.4757,
+      "GBP": 0.833,
+      "HUF": 364.45,
+      "PLN": 4.4463,
+      "RON": 5.349,
+      "SEK": 11.2275,
+      "CHF": 0.9209,
+      "ISK": 135,
+      "NOK": 10.593,
+      "TRY": 54.8701,
+      "AUD": 1.633,
+      "BRL": 6.0522,
+      "CAD": 1.5278,
+      "CNY": 7.0565,
+      "HKD": 8.302,
+      "IDR": 19605.54,
+      "ILS": 3.5756,
+      "INR": 99.0043,
+      "KRW": 1406.06,
+      "MXN": 21.2019,
+      "MYR": 4.4245,
+      "NZD": 1.9824,
+      "PHP": 68.035,
+      "SGD": 1.3794,
+      "THB": 36.084,
+      "ZAR": 19.1336
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -43,7 +43,7 @@
       "productId": 2140,
       "brand": "ebelin",
       "isCountryExtreme": true,
-      "overallPercentDiff": 236.11,
+      "overallPercentDiff": 235,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -112,9 +112,9 @@
           "observedAt": "2026-09-01T12:31:00.665Z",
           "lastSeenAt": "2026-12-15T05:00:33.625Z",
           "currentPriceCents": 219900,
-          "currentPriceEurCents": 605,
+          "currentPriceEurCents": 603,
           "referencePriceCents": 219900,
-          "referencePriceEurCents": 605
+          "referencePriceEurCents": 603
         }
       ]
     },
@@ -279,88 +279,9 @@
           "observedAt": "2026-12-13T00:01:52.775Z",
           "lastSeenAt": "2026-12-13T00:01:52.775Z",
           "currentPriceCents": 64900,
-          "currentPriceEurCents": 179,
+          "currentPriceEurCents": 178,
           "referencePriceCents": 64900,
-          "referencePriceEurCents": 179
-        }
-      ]
-    },
-    {
-      "productId": 10277,
-      "brand": "Erdal",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 144.44,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Sredstvo za popravak bijele boje, 75 ml",
-          "url": "https://www.dm.hr/p/d/1713492/erdal-sredstvo-za-popravak-bijele-boje",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:01.290Z",
-          "lastSeenAt": "2026-12-17T15:02:50.455Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Sredstvo za obnovitev barve čevljev, 75 ml",
-          "url": "https://www.dm.si/p/d/1713492/erdal-sredstvo-za-obnovitev-barve-cevljev",
-          "isPromo": false,
-          "observedAt": "2026-10-18T12:35:45.638Z",
-          "lastSeenAt": "2026-12-17T15:02:44.682Z",
-          "currentPriceCents": 225,
-          "currentPriceEurCents": 225,
-          "referencePriceCents": 225,
-          "referencePriceEurCents": 225
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Schuhcreme Deckweiß, 75 ml",
-          "url": "https://www.dm.at/p/d/1713492/erdal-schuhcreme-deckweiss",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:45.712Z",
-          "lastSeenAt": "2026-12-17T15:02:54.640Z",
-          "currentPriceCents": 445,
-          "currentPriceEurCents": 445,
-          "referencePriceCents": 445,
-          "referencePriceEurCents": 445
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Schuhcreme Sneaker Farbreparatur Deckweiß, 75 ml",
-          "url": "https://www.dm.de/p/d/1713492/erdal-schuhcreme-sneaker-farbreparatur-deckweiss",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:44:23.453Z",
-          "lastSeenAt": "2026-12-17T15:03:04.694Z",
-          "currentPriceCents": 275,
-          "currentPriceEurCents": 275,
-          "referencePriceCents": 275,
-          "referencePriceEurCents": 275
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Színfrissítő fedőkrém fehér cipőkhöz, 0,075 l",
-          "url": "https://www.dm.hu/p/d/1713492/erdal-szinfrissito-fedokrem-feher-cipokhoz",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:32:51.781Z",
-          "lastSeenAt": "2026-12-17T15:02:58.585Z",
-          "currentPriceCents": 199900,
-          "currentPriceEurCents": 550,
-          "referencePriceCents": 199900,
-          "referencePriceEurCents": 550
+          "referencePriceEurCents": 178
         }
       ]
     },
@@ -435,6 +356,85 @@
           "currentPriceEurCents": 195,
           "referencePriceCents": 295,
           "referencePriceEurCents": 295
+        }
+      ]
+    },
+    {
+      "productId": 10277,
+      "brand": "Erdal",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 143.56,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Sredstvo za popravak bijele boje, 75 ml",
+          "url": "https://www.dm.hr/p/d/1713492/erdal-sredstvo-za-popravak-bijele-boje",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:01.290Z",
+          "lastSeenAt": "2026-12-17T15:02:50.455Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Sredstvo za obnovitev barve čevljev, 75 ml",
+          "url": "https://www.dm.si/p/d/1713492/erdal-sredstvo-za-obnovitev-barve-cevljev",
+          "isPromo": false,
+          "observedAt": "2026-10-18T12:35:45.638Z",
+          "lastSeenAt": "2026-12-17T15:02:44.682Z",
+          "currentPriceCents": 225,
+          "currentPriceEurCents": 225,
+          "referencePriceCents": 225,
+          "referencePriceEurCents": 225
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Schuhcreme Deckweiß, 75 ml",
+          "url": "https://www.dm.at/p/d/1713492/erdal-schuhcreme-deckweiss",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:45.712Z",
+          "lastSeenAt": "2026-12-17T15:02:54.640Z",
+          "currentPriceCents": 445,
+          "currentPriceEurCents": 445,
+          "referencePriceCents": 445,
+          "referencePriceEurCents": 445
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Schuhcreme Sneaker Farbreparatur Deckweiß, 75 ml",
+          "url": "https://www.dm.de/p/d/1713492/erdal-schuhcreme-sneaker-farbreparatur-deckweiss",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:44:23.453Z",
+          "lastSeenAt": "2026-12-17T15:03:04.694Z",
+          "currentPriceCents": 275,
+          "currentPriceEurCents": 275,
+          "referencePriceCents": 275,
+          "referencePriceEurCents": 275
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Színfrissítő fedőkrém fehér cipőkhöz, 0,075 l",
+          "url": "https://www.dm.hu/p/d/1713492/erdal-szinfrissito-fedokrem-feher-cipokhoz",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:51.781Z",
+          "lastSeenAt": "2026-12-17T15:02:58.585Z",
+          "currentPriceCents": 199900,
+          "currentPriceEurCents": 548,
+          "referencePriceCents": 199900,
+          "referencePriceEurCents": 548
         }
       ]
     },
@@ -651,7 +651,7 @@
       "productId": 12161,
       "brand": "meridol",
       "isCountryExtreme": true,
-      "overallPercentDiff": 135.87,
+      "overallPercentDiff": 135.24,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -706,9 +706,9 @@
           "observedAt": "2026-09-01T12:32:32.640Z",
           "lastSeenAt": "2026-12-27T15:17:32.298Z",
           "currentPriceCents": 269900,
-          "currentPriceEurCents": 743,
+          "currentPriceEurCents": 741,
           "referencePriceCents": 269900,
-          "referencePriceEurCents": 743
+          "referencePriceEurCents": 741
         }
       ]
     },
@@ -953,7 +953,7 @@
       "productId": 2250,
       "brand": "dmBio",
       "isCountryExtreme": true,
-      "overallPercentDiff": 117.93,
+      "overallPercentDiff": 117.24,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1022,9 +1022,9 @@
           "observedAt": "2026-12-21T17:52:56.503Z",
           "lastSeenAt": "2026-12-21T17:52:56.503Z",
           "currentPriceCents": 114900,
-          "currentPriceEurCents": 316,
+          "currentPriceEurCents": 315,
           "referencePriceCents": 114900,
-          "referencePriceEurCents": 316
+          "referencePriceEurCents": 315
         }
       ]
     },
@@ -1097,7 +1097,7 @@
       "productId": 16164,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 114.24,
+      "overallPercentDiff": 113.9,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1124,9 +1124,9 @@
           "observedAt": "2026-09-01T12:30:10.466Z",
           "lastSeenAt": "2026-12-13T00:01:52.775Z",
           "currentPriceCents": 229900,
-          "currentPriceEurCents": 632,
+          "currentPriceEurCents": 631,
           "referencePriceCents": 229900,
-          "referencePriceEurCents": 632
+          "referencePriceEurCents": 631
         }
       ]
     },
@@ -1134,7 +1134,7 @@
       "productId": 22665,
       "brand": "Fascino",
       "isCountryExtreme": true,
-      "overallPercentDiff": 114.24,
+      "overallPercentDiff": 113.9,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1175,9 +1175,9 @@
           "observedAt": "2026-09-01T12:30:10.466Z",
           "lastSeenAt": "2026-12-16T15:20:55.566Z",
           "currentPriceCents": 229900,
-          "currentPriceEurCents": 632,
+          "currentPriceEurCents": 631,
           "referencePriceCents": 229900,
-          "referencePriceEurCents": 632
+          "referencePriceEurCents": 631
         }
       ]
     },
@@ -1257,85 +1257,6 @@
           "currentPriceEurCents": 192,
           "referencePriceCents": 69900,
           "referencePriceEurCents": 192
-        }
-      ]
-    },
-    {
-      "productId": 3252,
-      "brand": "Sanft&Sicher",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 111.28,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Vlažni toaletni robčki Ultra Sensitive (2x50..., 100 kos",
-          "url": "https://www.dm.si/p/d/1541990/sanft-sicher-vlazni-toaletni-robcki-ultra-sensitive-2x50-listicev",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:04:24.767Z",
-          "lastSeenAt": "2026-12-03T18:07:39.498Z",
-          "currentPriceCents": 195,
-          "currentPriceEurCents": 195,
-          "referencePriceCents": 195,
-          "referencePriceEurCents": 195
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Ultra Sensitive vlažni toaletni papir,  2 x 50..., 100 kom.",
-          "url": "https://www.dm.hr/p/d/1541990/sanft-sicher-ultra-sensitive-vlazni-toaletni-papir-2-x-50-listova",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:06:50.604Z",
-          "lastSeenAt": "2026-12-03T18:07:45.299Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Feuchtes Toilettenpapier Ultra Sensitive (2x50..., 100 St",
-          "url": "https://www.dm.at/p/d/1541990/sanft-und-sicher-feuchtes-toilettenpapier-ultra-sensitive-2x50-blatt",
-          "isPromo": false,
-          "observedAt": "2026-08-28T16:40:36.311Z",
-          "lastSeenAt": "2026-12-03T18:07:51.507Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Feuchtes Toilettenpapier Ultra Sensitiv (2x50..., 100 St",
-          "url": "https://www.dm.de/p/d/1541990/sanft-und-sicher-feuchtes-toilettenpapier-ultra-sensitiv-2x50-stueck",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:40:20.964Z",
-          "lastSeenAt": "2026-12-03T18:07:57.668Z",
-          "currentPriceCents": 295,
-          "currentPriceEurCents": 295,
-          "referencePriceCents": 295,
-          "referencePriceEurCents": 295
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Nedves toalettpapír Ultra Sensitive (2x50 db), 100 db",
-          "url": "https://www.dm.hu/p/d/1541990/sanft-sicher-nedves-toalettpapir-ultra-sensitive-2x50-db",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:30:41.384Z",
-          "lastSeenAt": "2026-12-03T18:08:00.775Z",
-          "currentPriceCents": 149900,
-          "currentPriceEurCents": 412,
-          "referencePriceCents": 149900,
-          "referencePriceEurCents": 412
         }
       ]
     },
@@ -1449,9 +1370,9 @@
           "observedAt": "2026-11-13T12:09:04.712Z",
           "lastSeenAt": "2026-12-14T06:24:05.416Z",
           "currentPriceCents": 32900,
-          "currentPriceEurCents": 91,
+          "currentPriceEurCents": 90,
           "referencePriceCents": 32900,
-          "referencePriceEurCents": 91
+          "referencePriceEurCents": 90
         },
         {
           "countryCode": "HR",
@@ -1466,6 +1387,85 @@
           "currentPriceEurCents": 90,
           "referencePriceCents": 90,
           "referencePriceEurCents": 90
+        }
+      ]
+    },
+    {
+      "productId": 3252,
+      "brand": "Sanft&Sicher",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 110.77,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Vlažni toaletni robčki Ultra Sensitive (2x50..., 100 kos",
+          "url": "https://www.dm.si/p/d/1541990/sanft-sicher-vlazni-toaletni-robcki-ultra-sensitive-2x50-listicev",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:04:24.767Z",
+          "lastSeenAt": "2026-12-03T18:07:39.498Z",
+          "currentPriceCents": 195,
+          "currentPriceEurCents": 195,
+          "referencePriceCents": 195,
+          "referencePriceEurCents": 195
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Ultra Sensitive vlažni toaletni papir,  2 x 50..., 100 kom.",
+          "url": "https://www.dm.hr/p/d/1541990/sanft-sicher-ultra-sensitive-vlazni-toaletni-papir-2-x-50-listova",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:06:50.604Z",
+          "lastSeenAt": "2026-12-03T18:07:45.299Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Feuchtes Toilettenpapier Ultra Sensitive (2x50..., 100 St",
+          "url": "https://www.dm.at/p/d/1541990/sanft-und-sicher-feuchtes-toilettenpapier-ultra-sensitive-2x50-blatt",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:40:36.311Z",
+          "lastSeenAt": "2026-12-03T18:07:51.507Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Feuchtes Toilettenpapier Ultra Sensitiv (2x50..., 100 St",
+          "url": "https://www.dm.de/p/d/1541990/sanft-und-sicher-feuchtes-toilettenpapier-ultra-sensitiv-2x50-stueck",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:40:20.964Z",
+          "lastSeenAt": "2026-12-03T18:07:57.668Z",
+          "currentPriceCents": 295,
+          "currentPriceEurCents": 295,
+          "referencePriceCents": 295,
+          "referencePriceEurCents": 295
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Nedves toalettpapír Ultra Sensitive (2x50 db), 100 db",
+          "url": "https://www.dm.hu/p/d/1541990/sanft-sicher-nedves-toalettpapir-ultra-sensitive-2x50-db",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:41.384Z",
+          "lastSeenAt": "2026-12-03T18:08:00.775Z",
+          "currentPriceCents": 149900,
+          "currentPriceEurCents": 411,
+          "referencePriceCents": 149900,
+          "referencePriceEurCents": 411
         }
       ]
     },
@@ -1737,9 +1737,9 @@
           "observedAt": "2026-09-01T12:30:58.541Z",
           "lastSeenAt": "2026-12-26T14:53:13.285Z",
           "currentPriceCents": 59900,
-          "currentPriceEurCents": 165,
+          "currentPriceEurCents": 164,
           "referencePriceCents": 59900,
-          "referencePriceEurCents": 165
+          "referencePriceEurCents": 164
         }
       ]
     },
@@ -1747,7 +1747,7 @@
       "productId": 10674,
       "brand": "Frosch baby",
       "isCountryExtreme": true,
-      "overallPercentDiff": 105.08,
+      "overallPercentDiff": 104.41,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1802,88 +1802,9 @@
           "observedAt": "2026-09-01T12:31:55.494Z",
           "lastSeenAt": "2026-12-03T18:08:00.775Z",
           "currentPriceCents": 219900,
-          "currentPriceEurCents": 605,
+          "currentPriceEurCents": 603,
           "referencePriceCents": 219900,
-          "referencePriceEurCents": 605
-        }
-      ]
-    },
-    {
-      "productId": 16407,
-      "brand": "dmBio",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 104,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Bio krhko pecivo z vaniljo, 100 g",
-          "url": "https://www.dm.si/p/d/1582720/dmbio-bio-krhko-pecivo-z-vaniljo",
-          "isPromo": false,
-          "observedAt": "2026-12-27T15:17:21.226Z",
-          "lastSeenAt": "2026-12-27T15:17:21.226Z",
-          "currentPriceCents": 175,
-          "currentPriceEurCents": 175,
-          "referencePriceCents": 175,
-          "referencePriceEurCents": 175
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Vanille Kipferl, 100 g",
-          "url": "https://www.dm.de/p/d/1582720/dmbio-vanille-kipferl",
-          "isPromo": false,
-          "observedAt": "2026-09-28T16:44:18.547Z",
-          "lastSeenAt": "2026-12-27T15:17:27.111Z",
-          "currentPriceCents": 225,
-          "currentPriceEurCents": 225,
-          "referencePriceCents": 225,
-          "referencePriceEurCents": 225
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Vanilin kiflice od pira, 100 g",
-          "url": "https://www.dm.hr/p/d/1582720/dmbio-vanilin-kiflice-od-pira",
-          "isPromo": true,
-          "observedAt": "2026-12-27T15:17:15.693Z",
-          "lastSeenAt": "2026-12-27T15:17:15.693Z",
-          "currentPriceCents": 145,
-          "currentPriceEurCents": 145,
-          "referencePriceCents": 275,
-          "referencePriceEurCents": 275
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Vanillekipferl fein, 100 g",
-          "url": "https://www.dm.at/p/d/1582720/dmbio-vanillekipferl-fein",
-          "isPromo": true,
-          "observedAt": "2026-12-27T15:17:22.468Z",
-          "lastSeenAt": "2026-12-27T15:17:22.468Z",
-          "currentPriceCents": 185,
-          "currentPriceEurCents": 185,
-          "referencePriceCents": 245,
-          "referencePriceEurCents": 245
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Bio vaníliás kifli, 100 g",
-          "url": "https://www.dm.hu/p/d/1582720/dmbio-bio-vanilias-kifli",
-          "isPromo": false,
-          "observedAt": "2026-10-28T15:05:18.088Z",
-          "lastSeenAt": "2026-12-27T15:17:31.049Z",
-          "currentPriceCents": 129900,
-          "currentPriceEurCents": 357,
-          "referencePriceCents": 129900,
-          "referencePriceEurCents": 357
+          "referencePriceEurCents": 603
         }
       ]
     },
@@ -1960,9 +1881,88 @@
           "observedAt": "2026-12-26T14:53:11.620Z",
           "lastSeenAt": "2026-12-26T14:53:11.620Z",
           "currentPriceCents": 55900,
-          "currentPriceEurCents": 154,
+          "currentPriceEurCents": 153,
           "referencePriceCents": 55900,
-          "referencePriceEurCents": 154
+          "referencePriceEurCents": 153
+        }
+      ]
+    },
+    {
+      "productId": 16407,
+      "brand": "dmBio",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 103.43,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Bio krhko pecivo z vaniljo, 100 g",
+          "url": "https://www.dm.si/p/d/1582720/dmbio-bio-krhko-pecivo-z-vaniljo",
+          "isPromo": false,
+          "observedAt": "2026-12-27T15:17:21.226Z",
+          "lastSeenAt": "2026-12-27T15:17:21.226Z",
+          "currentPriceCents": 175,
+          "currentPriceEurCents": 175,
+          "referencePriceCents": 175,
+          "referencePriceEurCents": 175
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Vanille Kipferl, 100 g",
+          "url": "https://www.dm.de/p/d/1582720/dmbio-vanille-kipferl",
+          "isPromo": false,
+          "observedAt": "2026-09-28T16:44:18.547Z",
+          "lastSeenAt": "2026-12-27T15:17:27.111Z",
+          "currentPriceCents": 225,
+          "currentPriceEurCents": 225,
+          "referencePriceCents": 225,
+          "referencePriceEurCents": 225
+        },
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Vanilin kiflice od pira, 100 g",
+          "url": "https://www.dm.hr/p/d/1582720/dmbio-vanilin-kiflice-od-pira",
+          "isPromo": true,
+          "observedAt": "2026-12-27T15:17:15.693Z",
+          "lastSeenAt": "2026-12-27T15:17:15.693Z",
+          "currentPriceCents": 145,
+          "currentPriceEurCents": 145,
+          "referencePriceCents": 275,
+          "referencePriceEurCents": 275
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Vanillekipferl fein, 100 g",
+          "url": "https://www.dm.at/p/d/1582720/dmbio-vanillekipferl-fein",
+          "isPromo": true,
+          "observedAt": "2026-12-27T15:17:22.468Z",
+          "lastSeenAt": "2026-12-27T15:17:22.468Z",
+          "currentPriceCents": 185,
+          "currentPriceEurCents": 185,
+          "referencePriceCents": 245,
+          "referencePriceEurCents": 245
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Bio vaníliás kifli, 100 g",
+          "url": "https://www.dm.hu/p/d/1582720/dmbio-bio-vanilias-kifli",
+          "isPromo": false,
+          "observedAt": "2026-10-28T15:05:18.088Z",
+          "lastSeenAt": "2026-12-27T15:17:31.049Z",
+          "currentPriceCents": 129900,
+          "currentPriceEurCents": 356,
+          "referencePriceCents": 129900,
+          "referencePriceEurCents": 356
         }
       ]
     },

@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-31T12:55:18.773Z",
+  "generatedAt": "2027-01-01T13:28:09.870Z",
   "fx": {
-    "asOf": "2026-12-30",
+    "asOf": "2026-12-31",
     "rates": {
-      "USD": 1.0597,
-      "JPY": 172.23,
-      "CZK": 24.489,
-      "DKK": 7.4758,
-      "GBP": 0.83448,
-      "HUF": 363.48,
-      "PLN": 4.4395,
-      "RON": 5.3497,
-      "SEK": 11.2325,
-      "CHF": 0.921,
-      "ISK": 135.2,
-      "NOK": 10.6225,
-      "TRY": 54.7889,
-      "AUD": 1.637,
-      "BRL": 6.0104,
-      "CAD": 1.5303,
-      "CNY": 7.0598,
-      "HKD": 8.3097,
-      "IDR": 19604.82,
-      "ILS": 3.5211,
-      "INR": 99.2725,
-      "KRW": 1413,
-      "MXN": 21.1184,
-      "MYR": 4.4163,
-      "NZD": 1.9809,
-      "PHP": 68.175,
-      "SGD": 1.38,
-      "THB": 36.035,
-      "ZAR": 19.0109
+      "USD": 1.0585,
+      "JPY": 172.11,
+      "CZK": 24.504,
+      "DKK": 7.4757,
+      "GBP": 0.833,
+      "HUF": 364.45,
+      "PLN": 4.4463,
+      "RON": 5.349,
+      "SEK": 11.2275,
+      "CHF": 0.9209,
+      "ISK": 135,
+      "NOK": 10.593,
+      "TRY": 54.8701,
+      "AUD": 1.633,
+      "BRL": 6.0522,
+      "CAD": 1.5278,
+      "CNY": 7.0565,
+      "HKD": 8.302,
+      "IDR": 19605.54,
+      "ILS": 3.5756,
+      "INR": 99.0043,
+      "KRW": 1406.06,
+      "MXN": 21.2019,
+      "MYR": 4.4245,
+      "NZD": 1.9824,
+      "PHP": 68.035,
+      "SGD": 1.3794,
+      "THB": 36.084,
+      "ZAR": 19.1336
     },
     "source": "ECB eurofxref-daily",
     "fallback": false
@@ -170,6 +170,85 @@
       ]
     },
     {
+      "productId": 3966,
+      "brand": "Balea",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 229.33,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "currency": "EUR",
+          "name": "Koncentrat za njegu usana i područja oko očiju, 7 kom.",
+          "url": "https://www.dm.hr/p/d/1708624/balea-koncentrat-za-njegu-usana-i-podrucja-oko-ociju",
+          "isPromo": false,
+          "observedAt": "2026-08-28T16:09:34.867Z",
+          "lastSeenAt": "2027-01-01T12:44:12.760Z",
+          "currentPriceCents": 115,
+          "currentPriceEurCents": 115,
+          "referencePriceCents": 115,
+          "referencePriceEurCents": 115
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "currency": "EUR",
+          "name": "Koncentrat za oči in ustnice, 7 kos",
+          "url": "https://www.dm.si/p/d/1708624/balea-koncentrat-za-oci-in-ustnice",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:34:15.799Z",
+          "lastSeenAt": "2027-01-01T12:44:07.924Z",
+          "currentPriceCents": 135,
+          "currentPriceEurCents": 135,
+          "referencePriceCents": 135,
+          "referencePriceEurCents": 135
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Konzentrat Augen & Lippen, 7 St",
+          "url": "https://www.dm.at/p/d/1708624/balea-konzentrat-augen-und-lippen",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:06.799Z",
+          "lastSeenAt": "2027-01-01T12:44:17.497Z",
+          "currentPriceCents": 145,
+          "currentPriceEurCents": 145,
+          "referencePriceCents": 145,
+          "referencePriceEurCents": 145
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Augen und Lippen Konzentrat, 7 St",
+          "url": "https://www.dm.de/p/d/1708624/balea-augen-und-lippen-konzentrat",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:04.229Z",
+          "lastSeenAt": "2027-01-01T12:44:23.651Z",
+          "currentPriceCents": 75,
+          "currentPriceEurCents": 75,
+          "referencePriceCents": 75,
+          "referencePriceEurCents": 75
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Szem- és szájkörnyékápoló koncentrátum, 7..., 7 db",
+          "url": "https://www.dm.hu/p/d/1708624/balea-szem-es-szajkornyekapolo-koncentratum-7-alkalomra",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:30:17.495Z",
+          "lastSeenAt": "2027-01-01T12:44:30.778Z",
+          "currentPriceCents": 89900,
+          "currentPriceEurCents": 247,
+          "referencePriceCents": 89900,
+          "referencePriceEurCents": 247
+        }
+      ]
+    },
+    {
       "productId": 15471,
       "brand": "Balea",
       "isCountryExtreme": true,
@@ -252,7 +331,7 @@
       "productId": 7017,
       "brand": "Balea",
       "isCountryExtreme": true,
-      "overallPercentDiff": 223.53,
+      "overallPercentDiff": 222.35,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -321,9 +400,9 @@
           "observedAt": "2026-09-01T12:31:46.773Z",
           "lastSeenAt": "2026-12-23T11:26:10.819Z",
           "currentPriceCents": 99900,
-          "currentPriceEurCents": 275,
+          "currentPriceEurCents": 274,
           "referencePriceCents": 99900,
-          "referencePriceEurCents": 275
+          "referencePriceEurCents": 274
         }
       ]
     },
@@ -331,7 +410,7 @@
       "productId": 10916,
       "brand": "Denkmit",
       "isCountryExtreme": true,
-      "overallPercentDiff": 223.53,
+      "overallPercentDiff": 222.35,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -400,9 +479,9 @@
           "observedAt": "2026-09-01T12:32:54.339Z",
           "lastSeenAt": "2026-12-16T15:20:54.152Z",
           "currentPriceCents": 99900,
-          "currentPriceEurCents": 275,
+          "currentPriceEurCents": 274,
           "referencePriceCents": 99900,
-          "referencePriceEurCents": 275
+          "referencePriceEurCents": 274
         }
       ]
     },
@@ -479,9 +558,9 @@
           "observedAt": "2026-10-18T12:36:09.737Z",
           "lastSeenAt": "2026-12-17T15:02:58.585Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 825,
+          "currentPriceEurCents": 823,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 825
+          "referencePriceEurCents": 823
         }
       ]
     },
@@ -590,9 +669,9 @@
           "observedAt": "2026-10-17T12:10:22.820Z",
           "lastSeenAt": "2026-12-16T15:20:55.566Z",
           "currentPriceCents": 299900,
-          "currentPriceEurCents": 825,
+          "currentPriceEurCents": 823,
           "referencePriceCents": 299900,
-          "referencePriceEurCents": 825
+          "referencePriceEurCents": 823
         },
         {
           "countryCode": "DE",
@@ -787,7 +866,7 @@
           "url": "https://www.dm.hr/p/d/1291053/denkmit-maramice-za-dezinfekciju",
           "isPromo": false,
           "observedAt": "2026-08-28T15:53:35.169Z",
-          "lastSeenAt": "2026-12-02T13:50:25.378Z",
+          "lastSeenAt": "2026-12-31T16:21:37.102Z",
           "currentPriceCents": 95,
           "currentPriceEurCents": 95,
           "referencePriceCents": 95,
@@ -801,7 +880,7 @@
           "url": "https://www.dm.at/p/d/1291053/denkmit-desinfektionstuecher",
           "isPromo": false,
           "observedAt": "2026-08-30T22:36:36.315Z",
-          "lastSeenAt": "2026-12-02T13:50:36.341Z",
+          "lastSeenAt": "2026-12-31T16:21:44.919Z",
           "currentPriceCents": 225,
           "currentPriceEurCents": 225,
           "referencePriceCents": 225,
@@ -815,7 +894,7 @@
           "url": "https://www.dm.de/p/d/1291053/denkmit-desinfektionstuecher-reisegroesse",
           "isPromo": false,
           "observedAt": "2026-08-31T20:42:59.460Z",
-          "lastSeenAt": "2026-12-02T13:50:42.356Z",
+          "lastSeenAt": "2026-12-31T16:21:49.792Z",
           "currentPriceCents": 75,
           "currentPriceEurCents": 75,
           "referencePriceCents": 75,
@@ -829,7 +908,7 @@
           "url": "https://www.dm.hu/p/d/1291053/denkmit-fertotlenito-kendo",
           "isPromo": false,
           "observedAt": "2026-09-01T12:31:05.211Z",
-          "lastSeenAt": "2026-12-02T13:50:45.329Z",
+          "lastSeenAt": "2026-12-31T16:21:52.456Z",
           "currentPriceCents": 49900,
           "currentPriceEurCents": 137,
           "referencePriceCents": 49900,
@@ -1298,10 +1377,61 @@
       ]
     },
     {
+      "productId": 27818,
+      "brand": "Finish",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 189.09,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Klarspüler Glanz & Klar, 800 ml",
+          "url": "https://www.dm.at/p/d/1638064/finish-klarspueler-glanz-und-klar",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:06.799Z",
+          "lastSeenAt": "2027-01-01T12:44:20.224Z",
+          "currentPriceCents": 395,
+          "currentPriceEurCents": 395,
+          "referencePriceCents": 395,
+          "referencePriceEurCents": 395
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Klarspüler Glanz & Klarspüler, 800 ml",
+          "url": "https://www.dm.de/p/d/1638064/finish-klarspueler-glanz-und-klarspueler",
+          "isPromo": false,
+          "observedAt": "2026-08-31T20:42:04.229Z",
+          "lastSeenAt": "2027-01-01T12:44:27.376Z",
+          "currentPriceCents": 275,
+          "currentPriceEurCents": 275,
+          "referencePriceCents": 275,
+          "referencePriceEurCents": 275
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "currency": "HUF",
+          "name": "Gépi öblítőszer Rinse & Shine, 800 ml",
+          "url": "https://www.dm.hu/p/d/1638064/finish-gepi-oblitoszer-rinse-shine",
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:40.208Z",
+          "lastSeenAt": "2027-01-01T12:44:32.452Z",
+          "currentPriceCents": 289900,
+          "currentPriceEurCents": 795,
+          "referencePriceCents": 289900,
+          "referencePriceEurCents": 795
+        }
+      ]
+    },
+    {
       "productId": 2456,
       "brand": "Denkmit",
       "isCountryExtreme": true,
-      "overallPercentDiff": 189.47,
+      "overallPercentDiff": 188.42,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1370,9 +1500,9 @@
           "observedAt": "2026-09-01T12:32:16.800Z",
           "lastSeenAt": "2026-12-12T05:49:46.649Z",
           "currentPriceCents": 99900,
-          "currentPriceEurCents": 275,
+          "currentPriceEurCents": 274,
           "referencePriceCents": 99900,
-          "referencePriceEurCents": 275
+          "referencePriceEurCents": 274
         }
       ]
     },
@@ -1380,7 +1510,7 @@
       "productId": 11162,
       "brand": "Denkmit",
       "isCountryExtreme": true,
-      "overallPercentDiff": 189.47,
+      "overallPercentDiff": 188.42,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1449,9 +1579,9 @@
           "observedAt": "2026-11-06T12:04:37.247Z",
           "lastSeenAt": "2026-12-06T13:23:57.452Z",
           "currentPriceCents": 99900,
-          "currentPriceEurCents": 275,
+          "currentPriceEurCents": 274,
           "referencePriceCents": 99900,
-          "referencePriceEurCents": 275
+          "referencePriceEurCents": 274
         }
       ]
     },
@@ -1459,7 +1589,7 @@
       "productId": 11969,
       "brand": "Denkmit",
       "isCountryExtreme": true,
-      "overallPercentDiff": 189.47,
+      "overallPercentDiff": 188.42,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1528,9 +1658,9 @@
           "observedAt": "2026-11-10T12:35:05.271Z",
           "lastSeenAt": "2026-12-10T19:36:37.124Z",
           "currentPriceCents": 99900,
-          "currentPriceEurCents": 275,
+          "currentPriceEurCents": 274,
           "referencePriceCents": 99900,
-          "referencePriceEurCents": 275
+          "referencePriceEurCents": 274
         }
       ]
     },
@@ -1538,7 +1668,7 @@
       "productId": 66551,
       "brand": "Denkmit",
       "isCountryExtreme": true,
-      "overallPercentDiff": 189.47,
+      "overallPercentDiff": 188.42,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1607,9 +1737,9 @@
           "observedAt": "2026-12-24T15:40:25.394Z",
           "lastSeenAt": "2026-12-24T15:40:25.394Z",
           "currentPriceCents": 99900,
-          "currentPriceEurCents": 275,
+          "currentPriceEurCents": 274,
           "referencePriceCents": 99900,
-          "referencePriceEurCents": 275
+          "referencePriceEurCents": 274
         }
       ]
     },
@@ -1617,7 +1747,7 @@
       "productId": 66631,
       "brand": "Denkmit",
       "isCountryExtreme": true,
-      "overallPercentDiff": 189.47,
+      "overallPercentDiff": 188.42,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1686,9 +1816,9 @@
           "observedAt": "2026-11-25T14:15:57.962Z",
           "lastSeenAt": "2026-12-25T15:41:15.823Z",
           "currentPriceCents": 99900,
-          "currentPriceEurCents": 275,
+          "currentPriceEurCents": 274,
           "referencePriceCents": 99900,
-          "referencePriceEurCents": 275
+          "referencePriceEurCents": 274
         }
       ]
     },
@@ -1696,7 +1826,7 @@
       "productId": 11362,
       "brand": "MAX FACTOR",
       "isCountryExtreme": true,
-      "overallPercentDiff": 189.15,
+      "overallPercentDiff": 188.14,
       "gapToExtremePercent": 0,
       "countries": [
         {
@@ -1751,9 +1881,9 @@
           "observedAt": "2026-09-01T12:31:26.625Z",
           "lastSeenAt": "2026-12-22T11:29:47.069Z",
           "currentPriceCents": 309900,
-          "currentPriceEurCents": 853,
+          "currentPriceEurCents": 850,
           "referencePriceCents": 309900,
-          "referencePriceEurCents": 853
+          "referencePriceEurCents": 850
         },
         {
           "countryCode": "DE",
@@ -1768,6 +1898,43 @@
           "currentPriceEurCents": 295,
           "referencePriceCents": 295,
           "referencePriceEurCents": 295
+        }
+      ]
+    },
+    {
+      "productId": 27695,
+      "brand": "Tabac Original",
+      "isCountryExtreme": true,
+      "overallPercentDiff": 187.63,
+      "gapToExtremePercent": 0,
+      "countries": [
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "currency": "EUR",
+          "name": "Deodorant Stick, 75 ml",
+          "url": "https://www.dm.at/p/d/1011575/tabac-original-deodorant-stick",
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:05.271Z",
+          "lastSeenAt": "2027-01-01T12:44:20.224Z",
+          "currentPriceCents": 1395,
+          "currentPriceEurCents": 1395,
+          "referencePriceCents": 1395,
+          "referencePriceEurCents": 1395
+        },
+        {
+          "countryCode": "DE",
+          "shopId": "dm-de",
+          "currency": "EUR",
+          "name": "Deostick, 75 ml",
+          "url": "https://www.dm.de/p/d/1011575/tabac-original-deostick",
+          "isPromo": false,
+          "observedAt": "2027-01-01T12:44:27.376Z",
+          "lastSeenAt": "2027-01-01T12:44:27.376Z",
+          "currentPriceCents": 485,
+          "currentPriceEurCents": 485,
+          "referencePriceCents": 485,
+          "referencePriceEurCents": 485
         }
       ]
     },
@@ -1805,201 +1972,6 @@
           "currentPriceEurCents": 485,
           "referencePriceCents": 485,
           "referencePriceEurCents": 485
-        }
-      ]
-    },
-    {
-      "productId": 66287,
-      "brand": "Paradies",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 185.6,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Batterien Power Alkaline Mignon AA, 8 St",
-          "url": "https://www.dm.de/p/d/3161547/paradies-batterien-power-alkaline-mignon-aa",
-          "isPromo": false,
-          "observedAt": "2026-10-22T13:45:59.982Z",
-          "lastSeenAt": "2026-12-21T17:52:46.617Z",
-          "currentPriceCents": 125,
-          "currentPriceEurCents": 125,
-          "referencePriceCents": 125,
-          "referencePriceEurCents": 125
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Alkalne baterije AA Mignon Power Alkaline, 8 kos",
-          "url": "https://www.dm.si/p/d/3161547/paradies-alkalne-baterije-aa-mignon-power-alkaline",
-          "isPromo": false,
-          "observedAt": "2026-12-21T17:52:32.711Z",
-          "lastSeenAt": "2026-12-21T17:52:32.711Z",
-          "currentPriceCents": 185,
-          "currentPriceEurCents": 185,
-          "referencePriceCents": 185,
-          "referencePriceEurCents": 185
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "AA baterije Power Alkaline, 8 kom.",
-          "url": "https://www.dm.hr/p/d/3161547/paradies-aa-baterije-power-alkaline",
-          "isPromo": false,
-          "observedAt": "2026-12-21T17:52:37.142Z",
-          "lastSeenAt": "2026-12-21T17:52:37.142Z",
-          "currentPriceCents": 165,
-          "currentPriceEurCents": 165,
-          "referencePriceCents": 165,
-          "referencePriceEurCents": 165
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Batterien AA Power Alkaline, 8 St",
-          "url": "https://www.dm.at/p/d/3161547/paradies-batterien-aa-power-alkaline",
-          "isPromo": false,
-          "observedAt": "2026-12-21T17:52:41.694Z",
-          "lastSeenAt": "2026-12-21T17:52:41.694Z",
-          "currentPriceCents": 195,
-          "currentPriceEurCents": 195,
-          "referencePriceCents": 195,
-          "referencePriceEurCents": 195
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Alkáli ceruzaelem AA LR 6 1,5 V mignon elem, 8 db",
-          "url": "https://www.dm.hu/p/d/3161547/paradies-alkali-ceruzaelem-aa-lr-6-1-5-v-mignon-elem",
-          "isPromo": false,
-          "observedAt": "2026-12-21T17:52:54.765Z",
-          "lastSeenAt": "2026-12-21T17:52:54.765Z",
-          "currentPriceCents": 129900,
-          "currentPriceEurCents": 357,
-          "referencePriceCents": 129900,
-          "referencePriceEurCents": 357
-        }
-      ]
-    },
-    {
-      "productId": 9912,
-      "brand": "L'ORÉAL PARiS",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 178.48,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "currency": "EUR",
-          "name": "Lip Liner Couture by Color Riche olovka za usne –..., 1,2 g",
-          "url": "https://www.dm.hr/p/d/1487235/l-oreal-paris-lip-liner-couture-by-color-riche-olovka-za-usne-630-beige-a-nu",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:32:59.050Z",
-          "lastSeenAt": "2026-12-13T00:01:38.402Z",
-          "currentPriceCents": 735,
-          "currentPriceEurCents": 735,
-          "referencePriceCents": 735,
-          "referencePriceEurCents": 735
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "currency": "EUR",
-          "name": "Črtalo za ustnice Color Riche, 630 Café de Flore, 1,2 g",
-          "url": "https://www.dm.si/p/d/1487235/l-oreal-paris-crtalo-za-ustnice-color-riche-630-cafe-de-flore",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:55.159Z",
-          "lastSeenAt": "2026-12-13T00:01:32.557Z",
-          "currentPriceCents": 785,
-          "currentPriceEurCents": 785,
-          "referencePriceCents": 785,
-          "referencePriceEurCents": 785
-        },
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Lipliner Couture 630 Beige À Nu, 1,2 g",
-          "url": "https://www.dm.at/p/d/1487235/l-oreal-paris-lipliner-couture-630-beige-a-nu",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:21.239Z",
-          "lastSeenAt": "2026-12-13T00:01:41.289Z",
-          "currentPriceCents": 895,
-          "currentPriceEurCents": 895,
-          "referencePriceCents": 895,
-          "referencePriceEurCents": 895
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Lipliner  Color Riche 630 Café de Flore, 1,2 g",
-          "url": "https://www.dm.de/p/d/1487235/l-oreal-paris-lipliner-color-riche-630-cafe-de-flore",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:42:16.762Z",
-          "lastSeenAt": "2026-12-13T00:01:46.181Z",
-          "currentPriceCents": 395,
-          "currentPriceEurCents": 395,
-          "referencePriceCents": 395,
-          "referencePriceEurCents": 395
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "currency": "HUF",
-          "name": "Szájkontúrceruza Color Riche Lip Liner Couture,..., 1,2 g",
-          "url": "https://www.dm.hu/p/d/1487235/l-oreal-paris-szajkonturceruza-color-riche-lip-liner-couture-beige-a-nu-630",
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:30.809Z",
-          "lastSeenAt": "2026-12-13T00:01:54.325Z",
-          "currentPriceCents": 399900,
-          "currentPriceEurCents": 1100,
-          "referencePriceCents": 399900,
-          "referencePriceEurCents": 1100
-        }
-      ]
-    },
-    {
-      "productId": 28843,
-      "brand": "GUHL",
-      "isCountryExtreme": true,
-      "overallPercentDiff": 172.55,
-      "gapToExtremePercent": 0,
-      "countries": [
-        {
-          "countryCode": "AT",
-          "shopId": "dm-at",
-          "currency": "EUR",
-          "name": "Schaumtönungsfestiger 30 Dunkelbraun, 100 ml",
-          "url": "https://www.dm.at/p/d/1703500/guhl-schaumtoenungsfestiger-30-dunkelbraun",
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:36:21.239Z",
-          "lastSeenAt": "2026-12-30T16:01:42.436Z",
-          "currentPriceCents": 695,
-          "currentPriceEurCents": 695,
-          "referencePriceCents": 695,
-          "referencePriceEurCents": 695
-        },
-        {
-          "countryCode": "DE",
-          "shopId": "dm-de",
-          "currency": "EUR",
-          "name": "Haartönung Schaumfestiger 30 Dunkelbraun, 100 ml",
-          "url": "https://www.dm.de/p/d/1703500/guhl-haartoenung-schaumfestiger-30-dunkelbraun",
-          "isPromo": false,
-          "observedAt": "2026-08-31T20:44:31.956Z",
-          "lastSeenAt": "2026-12-30T16:01:45.233Z",
-          "currentPriceCents": 255,
-          "currentPriceEurCents": 255,
-          "referencePriceCents": 255,
-          "referencePriceEurCents": 255
         }
       ]
     }
