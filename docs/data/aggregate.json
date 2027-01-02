@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:28:09.870Z",
+  "generatedAt": "2027-01-02T11:59:27.758Z",
   "fx": {
     "asOf": "2026-12-31",
     "rates": {
@@ -3308,24 +3308,6 @@
         "observedAt": "2026-09-01T12:31:43.995Z"
       },
       "countries": [
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 199,
-          "currency": "EUR",
-          "priceEurCents": 199,
-          "isPromo": true,
-          "observedAt": "2026-11-01T15:04:27.004Z"
-        },
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 180,
-          "currency": "EUR",
-          "priceEurCents": 180,
-          "isPromo": true,
-          "observedAt": "2026-10-02T14:42:57.066Z"
-        },
         {
           "countryCode": "DE",
           "shopId": "dm-de",
@@ -7914,59 +7896,6 @@
       ]
     },
     {
-      "productId": 6933,
-      "name": "Moonlights Petals mirisna vodica, 250 ml",
-      "brand": "women'secret",
-      "percentDiff": 144.37,
-      "cheapest": {
-        "countryCode": "HR",
-        "shopId": "dm-hr",
-        "priceCents": 595,
-        "currency": "EUR",
-        "priceEurCents": 595,
-        "isPromo": true,
-        "observedAt": "2026-12-02T13:50:28.026Z"
-      },
-      "mostExpensive": {
-        "countryCode": "HU",
-        "shopId": "dm-hu",
-        "priceCents": 529900,
-        "currency": "HUF",
-        "priceEurCents": 1454,
-        "isPromo": false,
-        "observedAt": "2026-09-01T12:31:12.182Z"
-      },
-      "countries": [
-        {
-          "countryCode": "HR",
-          "shopId": "dm-hr",
-          "priceCents": 595,
-          "currency": "EUR",
-          "priceEurCents": 595,
-          "isPromo": true,
-          "observedAt": "2026-12-02T13:50:28.026Z"
-        },
-        {
-          "countryCode": "SI",
-          "shopId": "dm-si",
-          "priceCents": 1100,
-          "currency": "EUR",
-          "priceEurCents": 1100,
-          "isPromo": false,
-          "observedAt": "2026-08-30T22:33:55.159Z"
-        },
-        {
-          "countryCode": "HU",
-          "shopId": "dm-hu",
-          "priceCents": 529900,
-          "currency": "HUF",
-          "priceEurCents": 1454,
-          "isPromo": false,
-          "observedAt": "2026-09-01T12:31:12.182Z"
-        }
-      ]
-    },
-    {
       "productId": 6934,
       "name": "Over Rose mirisna vodica, 250 ml",
       "brand": "women'secret",
@@ -11858,6 +11787,68 @@
           "priceEurCents": 730,
           "isPromo": false,
           "observedAt": "2026-08-30T22:34:19.947Z"
+        }
+      ]
+    },
+    {
+      "productId": 12161,
+      "name": "Vodica za ispiranje usta, 400 ml",
+      "brand": "meridol",
+      "percentDiff": 135.24,
+      "cheapest": {
+        "countryCode": "SI",
+        "shopId": "dm-si",
+        "priceCents": 315,
+        "currency": "EUR",
+        "priceEurCents": 315,
+        "isPromo": false,
+        "observedAt": "2026-09-28T16:44:03.713Z"
+      },
+      "mostExpensive": {
+        "countryCode": "HU",
+        "shopId": "dm-hu",
+        "priceCents": 269900,
+        "currency": "HUF",
+        "priceEurCents": 741,
+        "isPromo": false,
+        "observedAt": "2026-09-01T12:32:32.640Z"
+      },
+      "countries": [
+        {
+          "countryCode": "HR",
+          "shopId": "dm-hr",
+          "priceCents": 595,
+          "currency": "EUR",
+          "priceEurCents": 595,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:33:13.032Z"
+        },
+        {
+          "countryCode": "SI",
+          "shopId": "dm-si",
+          "priceCents": 315,
+          "currency": "EUR",
+          "priceEurCents": 315,
+          "isPromo": false,
+          "observedAt": "2026-09-28T16:44:03.713Z"
+        },
+        {
+          "countryCode": "AT",
+          "shopId": "dm-at",
+          "priceCents": 645,
+          "currency": "EUR",
+          "priceEurCents": 645,
+          "isPromo": false,
+          "observedAt": "2026-08-30T22:36:18.966Z"
+        },
+        {
+          "countryCode": "HU",
+          "shopId": "dm-hu",
+          "priceCents": 269900,
+          "currency": "HUF",
+          "priceEurCents": 741,
+          "isPromo": false,
+          "observedAt": "2026-09-01T12:32:32.640Z"
         }
       ]
     }
